@@ -1,0 +1,865 @@
+model,level_nom,level,commodity,mkt_name,horizon,n,coverage,miss_up,miss_lo,width_pct,interval_score,budget_extra_pct
+benchmark,0.8,aggregate,garri,Abuja,1,64.0,85.938,7.812,6.25,20.437,0.325,13.165
+benchmark,0.8,aggregate,garri,Abuja,3,62.0,80.645,6.452,12.903,63.572,0.785,47.377
+benchmark,0.8,aggregate,garri,Abuja,6,59.0,69.492,15.254,15.254,168.446,1.687,158.07
+benchmark,0.8,aggregate,garri,North Central,1,64.0,90.625,4.688,4.688,20.437,0.353,13.165
+benchmark,0.8,aggregate,garri,North Central,3,62.0,80.645,4.839,14.516,63.572,0.892,47.377
+benchmark,0.8,aggregate,garri,North Central,6,59.0,77.966,11.864,10.169,168.446,2.026,158.07
+benchmark,0.8,aggregate,garri,North West,1,64.0,85.938,6.25,7.812,20.437,0.373,13.165
+benchmark,0.8,aggregate,garri,North West,3,62.0,80.645,6.452,12.903,63.572,0.802,47.377
+benchmark,0.8,aggregate,garri,North West,6,59.0,76.271,11.864,11.864,168.446,1.821,158.07
+benchmark,0.8,aggregate,garri,South East,1,64.0,87.5,4.688,7.812,20.437,0.304,13.165
+benchmark,0.8,aggregate,garri,South East,3,62.0,82.258,8.065,9.677,63.572,0.68,47.377
+benchmark,0.8,aggregate,garri,South East,6,59.0,69.492,6.78,23.729,168.446,1.513,158.07
+benchmark,0.8,aggregate,garri,South South,1,64.0,84.375,6.25,9.375,20.437,0.288,13.165
+benchmark,0.8,aggregate,garri,South South,3,62.0,80.645,6.452,12.903,63.572,0.749,47.377
+benchmark,0.8,aggregate,garri,South South,6,59.0,61.017,11.864,27.119,168.446,1.725,158.07
+benchmark,0.8,aggregate,garri,South West,1,64.0,81.25,7.812,10.938,20.437,0.307,13.165
+benchmark,0.8,aggregate,garri,South West,3,62.0,79.032,8.065,12.903,63.572,0.741,47.377
+benchmark,0.8,aggregate,garri,South West,6,59.0,62.712,13.559,23.729,168.446,1.703,158.07
+benchmark,0.8,aggregate,maize,Abuja,1,64.0,93.75,3.125,3.125,23.482,0.311,15.115
+benchmark,0.8,aggregate,maize,Abuja,3,62.0,87.097,4.839,8.065,78.281,0.831,63.354
+benchmark,0.8,aggregate,maize,Abuja,6,59.0,88.136,0.0,11.864,112.265,1.071,101.649
+benchmark,0.8,aggregate,maize,North Central,1,64.0,84.375,4.688,10.938,23.482,0.406,15.115
+benchmark,0.8,aggregate,maize,North Central,3,62.0,79.032,6.452,14.516,78.281,0.969,63.354
+benchmark,0.8,aggregate,maize,North Central,6,59.0,83.051,0.0,16.949,112.265,1.164,101.649
+benchmark,0.8,aggregate,maize,North West,1,64.0,89.062,6.25,4.688,23.482,0.367,15.115
+benchmark,0.8,aggregate,maize,North West,3,62.0,90.323,4.839,4.839,78.281,0.977,63.354
+benchmark,0.8,aggregate,maize,North West,6,59.0,81.356,6.78,11.864,112.265,1.075,101.649
+benchmark,0.8,aggregate,maize,South East,1,64.0,87.5,3.125,9.375,23.482,0.303,15.115
+benchmark,0.8,aggregate,maize,South East,3,62.0,88.71,3.226,8.065,78.281,0.76,63.354
+benchmark,0.8,aggregate,maize,South East,6,59.0,79.661,0.0,20.339,112.265,1.093,101.649
+benchmark,0.8,aggregate,maize,South South,1,64.0,98.438,0.0,1.562,23.482,0.259,15.115
+benchmark,0.8,aggregate,maize,South South,3,62.0,93.548,3.226,3.226,78.281,0.693,63.354
+benchmark,0.8,aggregate,maize,South South,6,59.0,86.441,0.0,13.559,112.265,1.035,101.649
+benchmark,0.8,aggregate,maize,South West,1,64.0,89.062,3.125,7.812,23.482,0.34,15.115
+benchmark,0.8,aggregate,maize,South West,3,62.0,83.871,4.839,11.29,78.281,0.85,63.354
+benchmark,0.8,aggregate,maize,South West,6,59.0,79.661,0.0,20.339,112.265,1.173,101.649
+benchmark,0.8,market,beans,Abba Gamaram,1,48.0,85.417,4.167,10.417,45.473,0.613,28.23
+benchmark,0.8,market,beans,Abba Gamaram,3,42.0,92.857,0.0,7.143,113.886,1.011,84.025
+benchmark,0.8,market,beans,Abba Gamaram,6,36.0,88.889,0.0,11.111,276.807,1.752,265.484
+benchmark,0.8,market,beans,Bade (Gashua),1,52.0,82.692,7.692,9.615,44.022,0.623,28.23
+benchmark,0.8,market,beans,Bade (Gashua),3,48.0,77.083,8.333,14.583,110.43,1.141,84.126
+benchmark,0.8,market,beans,Bade (Gashua),6,45.0,80.0,2.222,17.778,276.807,1.969,265.484
+benchmark,0.8,market,beans,Custom,1,48.0,79.167,6.25,14.583,45.473,0.701,27.807
+benchmark,0.8,market,beans,Custom,3,42.0,88.095,0.0,11.905,113.886,1.137,84.025
+benchmark,0.8,market,beans,Custom,6,35.0,77.143,0.0,22.857,276.807,2.025,265.484
+benchmark,0.8,market,beans,Geidam,1,47.0,82.979,10.638,6.383,42.311,0.662,26.923
+benchmark,0.8,market,beans,Geidam,3,43.0,88.372,2.326,9.302,122.803,1.315,84.377
+benchmark,0.8,market,beans,Geidam,6,39.0,82.051,2.564,15.385,205.482,1.966,184.919
+benchmark,0.8,market,beans,Gujba (Buni Yadi),1,58.0,81.034,8.621,10.345,42.607,0.739,26.923
+benchmark,0.8,market,beans,Gujba (Buni Yadi),3,54.0,77.778,7.407,14.815,109.053,1.307,84.126
+benchmark,0.8,market,beans,Gujba (Buni Yadi),6,50.0,78.0,2.0,20.0,276.807,2.32,265.484
+benchmark,0.8,market,beans,Monday,1,50.0,86.0,6.0,8.0,45.473,0.715,27.807
+benchmark,0.8,market,beans,Monday,3,44.0,86.364,2.273,11.364,113.886,1.222,84.025
+benchmark,0.8,market,beans,Monday,6,38.0,84.211,2.632,13.158,276.807,2.065,265.484
+benchmark,0.8,market,beans,Potiskum,1,53.0,84.906,7.547,7.547,43.469,0.693,28.23
+benchmark,0.8,market,beans,Potiskum,3,49.0,79.592,4.082,16.327,111.7,1.294,84.126
+benchmark,0.8,market,beans,Potiskum,6,46.0,73.913,2.174,23.913,276.807,2.291,265.484
+benchmark,0.8,market,beans,Tashan Bama,1,45.0,84.444,6.667,8.889,46.923,0.793,27.385
+benchmark,0.8,market,beans,Tashan Bama,3,39.0,87.179,2.564,10.256,118.358,1.182,84.126
+benchmark,0.8,market,beans,Tashan Bama,6,32.0,84.375,3.125,12.5,290.752,2.022,265.484
+benchmark,0.8,market,beans,Yusufari,1,47.0,82.979,8.511,8.511,42.311,0.674,26.923
+benchmark,0.8,market,beans,Yusufari,3,43.0,79.07,9.302,11.628,122.803,1.251,84.308
+benchmark,0.8,market,beans,Yusufari,6,39.0,82.051,2.564,15.385,203.568,1.777,184.919
+benchmark,0.8,market,garri,Giwa,1,46.0,71.739,15.217,13.043,18.027,0.422,11.827
+benchmark,0.8,market,garri,Giwa,3,44.0,79.545,6.818,13.636,42.998,0.717,32.7
+benchmark,0.8,market,garri,Giwa,6,41.0,73.171,9.756,17.073,154.052,1.614,158.07
+benchmark,0.8,market,garri,Gombe,1,64.0,82.812,7.812,9.375,20.437,0.347,13.165
+benchmark,0.8,market,garri,Gombe,3,62.0,75.806,8.065,16.129,63.572,0.847,47.377
+benchmark,0.8,market,garri,Gombe,6,59.0,74.576,11.864,13.559,168.446,1.925,158.07
+benchmark,0.8,market,garri,Ibadan,1,56.0,62.5,19.643,17.857,18.805,0.522,11.375
+benchmark,0.8,market,garri,Ibadan,3,52.0,71.154,11.538,17.308,56.214,0.987,39.563
+benchmark,0.8,market,garri,Ibadan,6,46.0,67.391,13.043,19.565,156.557,2.325,158.07
+benchmark,0.8,market,garri,Kano,1,56.0,69.643,12.5,17.857,18.805,0.37,11.375
+benchmark,0.8,market,garri,Kano,3,52.0,78.846,7.692,13.462,56.214,0.795,39.563
+benchmark,0.8,market,garri,Kano,6,46.0,78.261,8.696,13.043,156.557,1.545,158.07
+benchmark,0.8,market,garri,Kaura Namoda,1,56.0,76.786,12.5,10.714,18.805,0.367,11.375
+benchmark,0.8,market,garri,Kaura Namoda,3,52.0,73.077,9.615,17.308,56.214,0.783,39.563
+benchmark,0.8,market,garri,Kaura Namoda,6,46.0,67.391,15.217,17.391,156.557,1.764,158.07
+benchmark,0.8,market,garri,Lagos,1,46.0,80.435,8.696,10.87,18.027,0.451,11.827
+benchmark,0.8,market,garri,Lagos,3,44.0,72.727,9.091,18.182,42.998,1.04,32.7
+benchmark,0.8,market,garri,Lagos,6,41.0,58.537,17.073,24.39,154.052,1.896,158.07
+benchmark,0.8,market,garri,Monday,1,56.0,75.0,5.357,19.643,18.805,0.47,11.375
+benchmark,0.8,market,garri,Monday,3,52.0,75.0,5.769,19.231,56.214,0.784,39.563
+benchmark,0.8,market,garri,Monday,6,46.0,76.087,8.696,15.217,156.557,1.572,158.07
+benchmark,0.8,market,maize,Giwa,1,46.0,56.522,21.739,21.739,20.526,0.722,13.589
+benchmark,0.8,market,maize,Giwa,3,44.0,61.364,11.364,27.273,74.346,1.361,70.901
+benchmark,0.8,market,maize,Giwa,6,41.0,63.415,7.317,29.268,129.93,1.582,101.649
+benchmark,0.8,market,maize,Gombe,1,64.0,76.562,10.938,12.5,23.482,0.504,15.115
+benchmark,0.8,market,maize,Gombe,3,62.0,80.645,4.839,14.516,78.281,1.02,63.354
+benchmark,0.8,market,maize,Gombe,6,59.0,84.746,0.0,15.254,112.265,1.4,101.649
+benchmark,0.8,market,maize,Ibadan,1,56.0,78.571,12.5,8.929,21.018,0.451,13.079
+benchmark,0.8,market,maize,Ibadan,3,52.0,78.846,7.692,13.462,78.281,0.908,50.358
+benchmark,0.8,market,maize,Ibadan,6,46.0,80.435,0.0,19.565,121.53,1.298,101.649
+benchmark,0.8,market,maize,Kano,1,56.0,69.643,14.286,16.071,21.018,0.475,13.079
+benchmark,0.8,market,maize,Kano,3,52.0,73.077,7.692,19.231,78.281,0.938,50.358
+benchmark,0.8,market,maize,Kano,6,46.0,76.087,0.0,23.913,121.53,1.199,101.649
+benchmark,0.8,market,maize,Kaura Namoda,1,56.0,71.429,10.714,17.857,21.018,0.48,13.079
+benchmark,0.8,market,maize,Kaura Namoda,3,52.0,69.231,9.615,21.154,78.281,1.014,50.358
+benchmark,0.8,market,maize,Kaura Namoda,6,46.0,73.913,2.174,23.913,121.53,1.243,101.649
+benchmark,0.8,market,maize,Lagos,1,46.0,82.609,4.348,13.043,20.526,0.447,13.589
+benchmark,0.8,market,maize,Lagos,3,44.0,77.273,6.818,15.909,74.346,0.968,70.901
+benchmark,0.8,market,maize,Lagos,6,41.0,73.171,2.439,24.39,129.93,1.186,101.649
+benchmark,0.8,market,maize,Monday,1,56.0,78.571,10.714,10.714,21.018,0.514,13.079
+benchmark,0.8,market,maize,Monday,3,52.0,75.0,9.615,15.385,78.281,1.112,50.358
+benchmark,0.8,market,maize,Monday,6,46.0,78.261,4.348,17.391,121.53,1.184,101.649
+benchmark,0.8,market,rice,Bade (Gashua),1,51.0,82.353,7.843,9.804,26.002,0.511,18.144
+benchmark,0.8,market,rice,Bade (Gashua),3,47.0,78.723,8.511,12.766,75.444,1.072,44.169
+benchmark,0.8,market,rice,Bade (Gashua),6,45.0,68.889,13.333,17.778,178.517,1.401,178.444
+benchmark,0.8,market,rice,Geidam,1,31.0,70.968,9.677,19.355,28.144,0.533,18.574
+benchmark,0.8,market,rice,Geidam,3,31.0,70.968,12.903,16.129,75.444,0.953,49.558
+benchmark,0.8,market,rice,Geidam,6,29.0,51.724,17.241,31.034,176.904,1.556,178.444
+benchmark,0.8,market,rice,Gujba (Buni Yadi),1,45.0,68.889,15.556,15.556,28.222,0.947,18.222
+benchmark,0.8,market,rice,Gujba (Buni Yadi),3,43.0,74.419,9.302,16.279,94.644,1.377,46.004
+benchmark,0.8,market,rice,Gujba (Buni Yadi),6,41.0,53.659,14.634,31.707,178.517,1.865,178.444
+benchmark,0.8,market,rice,Monday,1,49.0,89.796,4.082,6.122,21.637,0.417,14.973
+benchmark,0.8,market,rice,Monday,3,43.0,81.395,4.651,13.953,42.284,0.858,32.694
+benchmark,0.8,market,rice,Monday,6,37.0,75.676,5.405,18.919,176.904,1.427,178.444
+benchmark,0.8,market,rice,Potiskum,1,63.0,84.127,7.937,7.937,22.122,0.415,15.064
+benchmark,0.8,market,rice,Potiskum,3,61.0,77.049,11.475,11.475,40.624,0.904,32.694
+benchmark,0.8,market,rice,Potiskum,6,58.0,67.241,17.241,15.517,50.814,1.39,46.093
+benchmark,0.8,market,yam,Abba Gamaram,1,48.0,83.333,4.167,12.5,46.168,0.792,25.416
+benchmark,0.8,market,yam,Abba Gamaram,3,42.0,71.429,9.524,19.048,90.777,1.5,53.083
+benchmark,0.8,market,yam,Abba Gamaram,6,36.0,77.778,11.111,11.111,479.509,2.456,469.599
+benchmark,0.8,market,yam,Bade (Gashua),1,52.0,92.308,3.846,3.846,47.918,0.648,26.057
+benchmark,0.8,market,yam,Bade (Gashua),3,48.0,89.583,4.167,6.25,144.255,1.163,111.15
+benchmark,0.8,market,yam,Bade (Gashua),6,45.0,84.444,6.667,8.889,484.48,1.826,469.599
+benchmark,0.8,market,yam,Custom,1,48.0,75.0,12.5,12.5,46.168,0.911,25.416
+benchmark,0.8,market,yam,Custom,3,42.0,71.429,9.524,19.048,90.777,1.313,53.083
+benchmark,0.8,market,yam,Custom,6,35.0,62.857,17.143,20.0,479.083,2.123,469.599
+benchmark,0.8,market,yam,Geidam,1,47.0,70.213,10.638,19.149,52.838,0.877,33.471
+benchmark,0.8,market,yam,Geidam,3,43.0,79.07,11.628,9.302,155.763,1.509,129.513
+benchmark,0.8,market,yam,Geidam,6,39.0,82.051,10.256,7.692,474.696,2.127,469.599
+benchmark,0.8,market,yam,Gujba (Buni Yadi),1,57.0,82.456,8.772,8.772,50.207,0.762,26.801
+benchmark,0.8,market,yam,Gujba (Buni Yadi),3,53.0,84.906,3.774,11.321,144.332,1.4,114.529
+benchmark,0.8,market,yam,Gujba (Buni Yadi),6,49.0,79.592,6.122,14.286,481.175,2.259,469.599
+benchmark,0.8,market,yam,Monday,1,50.0,84.0,6.0,10.0,46.772,0.74,25.933
+benchmark,0.8,market,yam,Monday,3,44.0,79.545,9.091,11.364,94.496,1.315,57.585
+benchmark,0.8,market,yam,Monday,6,38.0,81.579,13.158,5.263,479.27,2.331,469.599
+benchmark,0.8,market,yam,Potiskum,1,63.0,84.127,7.937,7.937,50.207,0.838,29.252
+benchmark,0.8,market,yam,Potiskum,3,61.0,78.689,9.836,11.475,95.92,1.338,61.05
+benchmark,0.8,market,yam,Potiskum,6,58.0,72.414,12.069,15.517,374.478,1.882,359.17
+benchmark,0.8,market,yam,Tashan Bama,1,45.0,71.111,11.111,17.778,46.273,1.001,25.0
+benchmark,0.8,market,yam,Tashan Bama,3,39.0,74.359,10.256,15.385,98.798,1.226,63.079
+benchmark,0.8,market,yam,Tashan Bama,6,32.0,62.5,15.625,21.875,487.179,2.11,469.599
+benchmark,0.95,aggregate,garri,Abuja,1,64.0,96.875,0.0,3.125,43.106,0.572,28.574
+benchmark,0.95,aggregate,garri,Abuja,3,62.0,95.161,0.0,4.839,119.502,1.256,96.256
+benchmark,0.95,aggregate,garri,Abuja,6,59.0,89.831,0.0,10.169,189.22,2.167,158.07
+benchmark,0.95,aggregate,garri,North Central,1,64.0,98.438,0.0,1.562,43.106,0.77,28.574
+benchmark,0.95,aggregate,garri,North Central,3,62.0,95.161,0.0,4.839,119.502,1.918,96.256
+benchmark,0.95,aggregate,garri,North Central,6,59.0,89.831,0.0,10.169,189.22,3.278,158.07
+benchmark,0.95,aggregate,garri,North West,1,64.0,95.312,1.562,3.125,43.106,0.612,28.574
+benchmark,0.95,aggregate,garri,North West,3,62.0,93.548,0.0,6.452,119.502,1.377,96.256
+benchmark,0.95,aggregate,garri,North West,6,59.0,88.136,0.0,11.864,189.22,2.787,158.07
+benchmark,0.95,aggregate,garri,South East,1,64.0,95.312,1.562,3.125,43.106,0.496,28.574
+benchmark,0.95,aggregate,garri,South East,3,62.0,96.774,0.0,3.226,119.502,1.055,96.256
+benchmark,0.95,aggregate,garri,South East,6,59.0,93.22,0.0,6.78,189.22,1.537,158.07
+benchmark,0.95,aggregate,garri,South South,1,64.0,98.438,1.562,0.0,43.106,0.49,28.574
+benchmark,0.95,aggregate,garri,South South,3,62.0,98.387,0.0,1.613,119.502,1.063,96.256
+benchmark,0.95,aggregate,garri,South South,6,59.0,94.915,0.0,5.085,189.22,1.392,158.07
+benchmark,0.95,aggregate,garri,South West,1,64.0,98.438,0.0,1.562,43.106,0.483,28.574
+benchmark,0.95,aggregate,garri,South West,3,62.0,98.387,0.0,1.613,119.502,1.067,96.256
+benchmark,0.95,aggregate,garri,South West,6,59.0,89.831,1.695,8.475,189.22,1.396,158.07
+benchmark,0.95,aggregate,maize,Abuja,1,64.0,98.438,1.562,0.0,76.86,0.826,46.138
+benchmark,0.95,aggregate,maize,Abuja,3,62.0,100.0,0.0,0.0,130.434,0.951,116.152
+benchmark,0.95,aggregate,maize,Abuja,6,59.0,96.61,0.0,3.39,129.93,1.268,101.649
+benchmark,0.95,aggregate,maize,North Central,1,64.0,96.875,3.125,0.0,76.86,0.923,46.138
+benchmark,0.95,aggregate,maize,North Central,3,62.0,93.548,4.839,1.613,130.434,1.065,116.152
+benchmark,0.95,aggregate,maize,North Central,6,59.0,88.136,0.0,11.864,129.93,1.469,101.649
+benchmark,0.95,aggregate,maize,North West,1,64.0,98.438,1.562,0.0,76.86,1.034,46.138
+benchmark,0.95,aggregate,maize,North West,3,62.0,95.161,4.839,0.0,130.434,1.351,116.152
+benchmark,0.95,aggregate,maize,North West,6,59.0,91.525,6.78,1.695,129.93,1.394,101.649
+benchmark,0.95,aggregate,maize,South East,1,64.0,100.0,0.0,0.0,76.86,0.718,46.138
+benchmark,0.95,aggregate,maize,South East,3,62.0,100.0,0.0,0.0,130.434,0.951,116.152
+benchmark,0.95,aggregate,maize,South East,6,59.0,91.525,0.0,8.475,129.93,1.493,101.649
+benchmark,0.95,aggregate,maize,South South,1,64.0,100.0,0.0,0.0,76.86,0.718,46.138
+benchmark,0.95,aggregate,maize,South South,3,62.0,100.0,0.0,0.0,130.434,0.951,116.152
+benchmark,0.95,aggregate,maize,South South,6,59.0,100.0,0.0,0.0,129.93,1.208,101.649
+benchmark,0.95,aggregate,maize,South West,1,64.0,98.438,1.562,0.0,76.86,0.819,46.138
+benchmark,0.95,aggregate,maize,South West,3,62.0,100.0,0.0,0.0,130.434,0.951,116.152
+benchmark,0.95,aggregate,maize,South West,6,59.0,91.525,0.0,8.475,129.93,1.41,101.649
+benchmark,0.95,market,beans,Abba Gamaram,1,48.0,95.833,2.083,2.083,104.099,1.182,68.961
+benchmark,0.95,market,beans,Abba Gamaram,3,42.0,100.0,0.0,0.0,158.496,1.314,125.182
+benchmark,0.95,market,beans,Abba Gamaram,6,36.0,97.222,0.0,2.778,292.585,1.858,265.484
+benchmark,0.95,market,beans,Bade (Gashua),1,52.0,98.077,0.0,1.923,104.099,1.024,68.961
+benchmark,0.95,market,beans,Bade (Gashua),3,48.0,93.75,0.0,6.25,159.688,1.703,125.182
+benchmark,0.95,market,beans,Bade (Gashua),6,45.0,88.889,2.222,8.889,292.489,2.197,265.484
+benchmark,0.95,market,beans,Custom,1,48.0,95.833,2.083,2.083,104.099,1.115,68.961
+benchmark,0.95,market,beans,Custom,3,42.0,95.238,0.0,4.762,158.496,1.475,125.182
+benchmark,0.95,market,beans,Custom,6,35.0,94.286,0.0,5.714,292.585,2.144,265.484
+benchmark,0.95,market,beans,Geidam,1,47.0,95.745,2.128,2.128,90.346,1.304,59.885
+benchmark,0.95,market,beans,Geidam,3,43.0,93.023,0.0,6.977,162.11,2.327,129.798
+benchmark,0.95,market,beans,Geidam,6,39.0,87.179,2.564,10.256,228.492,2.705,184.919
+benchmark,0.95,market,beans,Gujba (Buni Yadi),1,58.0,94.828,1.724,3.448,96.56,1.253,59.952
+benchmark,0.95,market,beans,Gujba (Buni Yadi),3,54.0,90.741,1.852,7.407,159.544,1.671,125.182
+benchmark,0.95,market,beans,Gujba (Buni Yadi),6,50.0,84.0,2.0,14.0,292.489,3.438,265.484
+benchmark,0.95,market,beans,Monday,1,50.0,98.0,2.0,0.0,101.066,1.486,66.454
+benchmark,0.95,market,beans,Monday,3,44.0,93.182,2.273,4.545,158.496,1.755,125.182
+benchmark,0.95,market,beans,Monday,6,38.0,92.105,2.632,5.263,292.585,2.824,265.484
+benchmark,0.95,market,beans,Potiskum,1,53.0,94.34,1.887,3.774,99.734,1.158,66.454
+benchmark,0.95,market,beans,Potiskum,3,49.0,93.878,0.0,6.122,159.695,1.927,125.182
+benchmark,0.95,market,beans,Potiskum,6,46.0,84.783,2.174,13.043,292.489,2.954,265.484
+benchmark,0.95,market,beans,Tashan Bama,1,45.0,93.333,6.667,0.0,111.391,1.361,71.468
+benchmark,0.95,market,beans,Tashan Bama,3,39.0,92.308,2.564,5.128,159.221,1.53,125.182
+benchmark,0.95,market,beans,Tashan Bama,6,32.0,93.75,3.125,3.125,304.321,2.084,265.484
+benchmark,0.95,market,beans,Yusufari,1,47.0,93.617,4.255,2.128,90.346,1.09,59.885
+benchmark,0.95,market,beans,Yusufari,3,43.0,90.698,2.326,6.977,160.914,1.833,129.767
+benchmark,0.95,market,beans,Yusufari,6,39.0,89.744,2.564,7.692,228.492,1.986,184.919
+benchmark,0.95,market,garri,Giwa,1,46.0,93.478,4.348,2.174,39.229,0.466,23.919
+benchmark,0.95,market,garri,Giwa,3,44.0,95.455,0.0,4.545,170.438,1.123,156.892
+benchmark,0.95,market,garri,Giwa,6,41.0,95.122,0.0,4.878,175.927,1.52,158.07
+benchmark,0.95,market,garri,Gombe,1,64.0,98.438,0.0,1.562,43.106,0.616,28.574
+benchmark,0.95,market,garri,Gombe,3,62.0,95.161,0.0,4.839,119.502,1.61,96.256
+benchmark,0.95,market,garri,Gombe,6,59.0,89.831,0.0,10.169,189.22,2.783,158.07
+benchmark,0.95,market,garri,Ibadan,1,56.0,83.929,7.143,8.929,40.42,0.767,26.675
+benchmark,0.95,market,garri,Ibadan,3,52.0,88.462,1.923,9.615,145.627,1.672,96.256
+benchmark,0.95,market,garri,Ibadan,6,46.0,76.087,8.696,15.217,177.839,2.686,158.07
+benchmark,0.95,market,garri,Kano,1,56.0,96.429,1.786,1.786,40.42,0.591,26.675
+benchmark,0.95,market,garri,Kano,3,52.0,96.154,0.0,3.846,145.627,1.195,96.256
+benchmark,0.95,market,garri,Kano,6,46.0,100.0,0.0,0.0,177.839,1.321,158.07
+benchmark,0.95,market,garri,Kaura Namoda,1,56.0,92.857,5.357,1.786,40.42,0.646,26.675
+benchmark,0.95,market,garri,Kaura Namoda,3,52.0,96.154,0.0,3.846,145.627,1.139,96.256
+benchmark,0.95,market,garri,Kaura Namoda,6,46.0,95.652,0.0,4.348,177.839,1.567,158.07
+benchmark,0.95,market,garri,Lagos,1,46.0,93.478,2.174,4.348,39.229,0.809,23.919
+benchmark,0.95,market,garri,Lagos,3,44.0,86.364,4.545,9.091,170.438,1.594,156.892
+benchmark,0.95,market,garri,Lagos,6,41.0,85.366,2.439,12.195,175.927,1.526,158.07
+benchmark,0.95,market,garri,Monday,1,56.0,85.714,3.571,10.714,40.42,0.93,26.675
+benchmark,0.95,market,garri,Monday,3,52.0,96.154,0.0,3.846,145.627,1.161,96.256
+benchmark,0.95,market,garri,Monday,6,46.0,91.304,4.348,4.348,177.839,1.614,158.07
+benchmark,0.95,market,maize,Giwa,1,46.0,82.609,8.696,8.696,45.097,1.278,25.163
+benchmark,0.95,market,maize,Giwa,3,44.0,86.364,4.545,9.091,91.218,1.588,70.901
+benchmark,0.95,market,maize,Giwa,6,41.0,82.927,7.317,9.756,129.93,1.967,101.649
+benchmark,0.95,market,maize,Gombe,1,64.0,98.438,1.562,0.0,76.86,0.846,46.138
+benchmark,0.95,market,maize,Gombe,3,62.0,91.935,1.613,6.452,130.434,1.031,116.152
+benchmark,0.95,market,maize,Gombe,6,59.0,88.136,0.0,11.864,129.93,2.422,101.649
+benchmark,0.95,market,maize,Ibadan,1,56.0,94.643,1.786,3.571,51.29,0.929,29.031
+benchmark,0.95,market,maize,Ibadan,3,52.0,92.308,0.0,7.692,96.923,1.304,70.901
+benchmark,0.95,market,maize,Ibadan,6,46.0,86.957,0.0,13.043,129.93,1.457,101.649
+benchmark,0.95,market,maize,Kano,1,56.0,92.857,3.571,3.571,51.29,0.881,29.031
+benchmark,0.95,market,maize,Kano,3,52.0,94.231,0.0,5.769,96.923,1.078,70.901
+benchmark,0.95,market,maize,Kano,6,46.0,95.652,0.0,4.348,129.93,1.266,101.649
+benchmark,0.95,market,maize,Kaura Namoda,1,56.0,89.286,5.357,5.357,51.29,0.879,29.031
+benchmark,0.95,market,maize,Kaura Namoda,3,52.0,88.462,1.923,9.615,96.923,1.209,70.901
+benchmark,0.95,market,maize,Kaura Namoda,6,46.0,93.478,2.174,4.348,129.93,1.379,101.649
+benchmark,0.95,market,maize,Lagos,1,46.0,93.478,2.174,4.348,45.097,0.916,25.163
+benchmark,0.95,market,maize,Lagos,3,44.0,93.182,4.545,2.273,91.218,1.119,70.901
+benchmark,0.95,market,maize,Lagos,6,41.0,95.122,2.439,2.439,129.93,1.273,101.649
+benchmark,0.95,market,maize,Monday,1,56.0,91.071,3.571,5.357,51.29,1.055,29.031
+benchmark,0.95,market,maize,Monday,3,52.0,90.385,1.923,7.692,96.923,1.526,70.901
+benchmark,0.95,market,maize,Monday,6,46.0,86.957,4.348,8.696,129.93,1.421,101.649
+benchmark,0.95,market,rice,Bade (Gashua),1,51.0,94.118,3.922,1.961,149.762,1.894,131.579
+benchmark,0.95,market,rice,Bade (Gashua),3,47.0,85.106,4.255,10.638,140.471,2.008,131.504
+benchmark,0.95,market,rice,Bade (Gashua),6,45.0,95.556,2.222,2.222,186.756,1.656,178.444
+benchmark,0.95,market,rice,Geidam,1,31.0,93.548,0.0,6.452,149.762,1.544,131.579
+benchmark,0.95,market,rice,Geidam,3,31.0,83.871,0.0,16.129,140.471,1.775,131.504
+benchmark,0.95,market,rice,Geidam,6,29.0,93.103,0.0,6.897,186.756,1.558,178.444
+benchmark,0.95,market,rice,Gujba (Buni Yadi),1,45.0,88.889,4.444,6.667,178.234,3.173,131.579
+benchmark,0.95,market,rice,Gujba (Buni Yadi),3,43.0,83.721,2.326,13.953,144.2,2.855,131.504
+benchmark,0.95,market,rice,Gujba (Buni Yadi),6,41.0,85.366,0.0,14.634,201.388,2.745,178.444
+benchmark,0.95,market,rice,Monday,1,49.0,97.959,2.041,0.0,108.607,1.764,50.0
+benchmark,0.95,market,rice,Monday,3,43.0,93.023,2.326,4.651,117.843,1.705,49.147
+benchmark,0.95,market,rice,Monday,6,37.0,89.189,5.405,5.405,186.756,2.12,178.444
+benchmark,0.95,market,rice,Potiskum,1,63.0,95.238,3.175,1.587,116.667,1.608,50.0
+benchmark,0.95,market,rice,Potiskum,3,61.0,93.443,1.639,4.918,117.843,1.62,49.147
+benchmark,0.95,market,rice,Potiskum,6,58.0,87.931,5.172,6.897,132.184,1.841,78.564
+benchmark,0.95,market,yam,Abba Gamaram,1,48.0,93.75,2.083,4.167,107.022,1.632,78.44
+benchmark,0.95,market,yam,Abba Gamaram,3,42.0,88.095,7.143,4.762,202.446,2.582,167.117
+benchmark,0.95,market,yam,Abba Gamaram,6,36.0,86.111,11.111,2.778,517.745,4.367,469.599
+benchmark,0.95,market,yam,Bade (Gashua),1,52.0,96.154,1.923,1.923,112.104,1.317,80.672
+benchmark,0.95,market,yam,Bade (Gashua),3,48.0,93.75,4.167,2.083,209.732,1.635,169.032
+benchmark,0.95,market,yam,Bade (Gashua),6,45.0,93.333,4.444,2.222,517.269,2.506,469.599
+benchmark,0.95,market,yam,Custom,1,48.0,91.667,2.083,6.25,107.022,1.727,78.44
+benchmark,0.95,market,yam,Custom,3,42.0,95.238,0.0,4.762,202.446,1.42,167.117
+benchmark,0.95,market,yam,Custom,6,35.0,97.143,0.0,2.857,518.221,2.497,469.599
+benchmark,0.95,market,yam,Geidam,1,47.0,97.872,0.0,2.128,122.735,1.204,94.045
+benchmark,0.95,market,yam,Geidam,3,43.0,90.698,9.302,0.0,208.89,3.029,169.032
+benchmark,0.95,market,yam,Geidam,6,39.0,89.744,10.256,0.0,517.269,4.256,469.599
+benchmark,0.95,market,yam,Gujba (Buni Yadi),1,57.0,96.491,1.754,1.754,114.56,1.4,85.714
+benchmark,0.95,market,yam,Gujba (Buni Yadi),3,53.0,90.566,3.774,5.66,209.732,2.146,169.032
+benchmark,0.95,market,yam,Gujba (Buni Yadi),6,49.0,93.878,2.041,4.082,517.269,2.844,469.599
+benchmark,0.95,market,yam,Monday,1,50.0,96.0,2.0,2.0,108.405,1.476,80.672
+benchmark,0.95,market,yam,Monday,3,44.0,90.909,6.818,2.273,203.862,2.453,169.032
+benchmark,0.95,market,yam,Monday,6,38.0,84.211,13.158,2.632,517.269,4.748,469.599
+benchmark,0.95,market,yam,Potiskum,1,63.0,92.063,3.175,4.762,140.933,1.885,100.287
+benchmark,0.95,market,yam,Potiskum,3,61.0,95.082,3.279,1.639,203.862,2.328,169.032
+benchmark,0.95,market,yam,Potiskum,6,58.0,91.379,3.448,5.172,517.269,3.134,469.599
+benchmark,0.95,market,yam,Tashan Bama,1,45.0,95.556,2.222,2.222,104.779,1.67,76.208
+benchmark,0.95,market,yam,Tashan Bama,3,39.0,92.308,2.564,5.128,208.89,1.684,169.032
+benchmark,0.95,market,yam,Tashan Bama,6,32.0,93.75,3.125,3.125,518.221,2.697,469.599
+combination,0.8,aggregate,garri,Abuja,1,64.0,89.062,6.25,4.688,17.91,0.293,11.125
+combination,0.8,aggregate,garri,Abuja,3,62.0,80.645,6.452,12.903,50.575,0.679,36.134
+combination,0.8,aggregate,garri,Abuja,6,59.0,72.881,8.475,18.644,167.951,1.575,136.816
+combination,0.8,aggregate,garri,North Central,1,64.0,93.75,3.125,3.125,17.91,0.319,11.125
+combination,0.8,aggregate,garri,North Central,3,62.0,83.871,6.452,9.677,50.575,0.759,36.134
+combination,0.8,aggregate,garri,North Central,6,59.0,74.576,10.169,15.254,167.951,1.945,136.816
+combination,0.8,aggregate,garri,North West,1,64.0,82.812,7.812,9.375,17.91,0.357,11.125
+combination,0.8,aggregate,garri,North West,3,62.0,83.871,4.839,11.29,50.575,0.672,36.134
+combination,0.8,aggregate,garri,North West,6,59.0,81.356,6.78,11.864,167.951,1.789,136.816
+combination,0.8,aggregate,garri,South East,1,64.0,87.5,3.125,9.375,17.91,0.275,11.125
+combination,0.8,aggregate,garri,South East,3,62.0,80.645,8.065,11.29,50.575,0.62,36.134
+combination,0.8,aggregate,garri,South East,6,59.0,77.966,6.78,15.254,167.951,1.409,136.816
+combination,0.8,aggregate,garri,South South,1,64.0,84.375,6.25,9.375,17.91,0.26,11.125
+combination,0.8,aggregate,garri,South South,3,62.0,80.645,4.839,14.516,50.575,0.671,36.134
+combination,0.8,aggregate,garri,South South,6,59.0,64.407,11.864,23.729,167.951,1.551,136.816
+combination,0.8,aggregate,garri,South West,1,64.0,84.375,4.688,10.938,17.91,0.272,11.125
+combination,0.8,aggregate,garri,South West,3,62.0,80.645,8.065,11.29,50.575,0.671,36.134
+combination,0.8,aggregate,garri,South West,6,59.0,71.186,10.169,18.644,167.951,1.534,136.816
+combination,0.8,aggregate,maize,Abuja,1,64.0,95.312,1.562,3.125,24.104,0.297,14.16
+combination,0.8,aggregate,maize,Abuja,3,62.0,87.097,4.839,8.065,79.439,0.848,70.015
+combination,0.8,aggregate,maize,Abuja,6,59.0,84.746,0.0,15.254,105.349,1.083,107.782
+combination,0.8,aggregate,maize,North Central,1,64.0,85.938,6.25,7.812,24.104,0.391,14.16
+combination,0.8,aggregate,maize,North Central,3,62.0,82.258,4.839,12.903,79.439,1.004,70.015
+combination,0.8,aggregate,maize,North Central,6,59.0,83.051,0.0,16.949,105.349,1.142,107.782
+combination,0.8,aggregate,maize,North West,1,64.0,89.062,4.688,6.25,24.104,0.357,14.16
+combination,0.8,aggregate,maize,North West,3,62.0,90.323,4.839,4.839,79.439,0.996,70.015
+combination,0.8,aggregate,maize,North West,6,59.0,88.136,0.0,11.864,105.349,0.997,107.782
+combination,0.8,aggregate,maize,South East,1,64.0,87.5,3.125,9.375,24.104,0.282,14.16
+combination,0.8,aggregate,maize,South East,3,62.0,85.484,3.226,11.29,79.439,0.779,70.015
+combination,0.8,aggregate,maize,South East,6,59.0,79.661,0.0,20.339,105.349,1.184,107.782
+combination,0.8,aggregate,maize,South South,1,64.0,98.438,0.0,1.562,24.104,0.249,14.16
+combination,0.8,aggregate,maize,South South,3,62.0,93.548,3.226,3.226,79.439,0.706,70.015
+combination,0.8,aggregate,maize,South South,6,59.0,79.661,0.0,20.339,105.349,1.014,107.782
+combination,0.8,aggregate,maize,South West,1,64.0,87.5,3.125,9.375,24.104,0.328,14.16
+combination,0.8,aggregate,maize,South West,3,62.0,85.484,4.839,9.677,79.439,0.87,70.015
+combination,0.8,aggregate,maize,South West,6,59.0,81.356,0.0,18.644,105.349,1.096,107.782
+combination,0.8,market,beans,Abba Gamaram,1,48.0,85.417,2.083,12.5,42.566,0.575,26.123
+combination,0.8,market,beans,Abba Gamaram,3,42.0,90.476,0.0,9.524,93.42,0.93,71.4
+combination,0.8,market,beans,Abba Gamaram,6,36.0,86.111,0.0,13.889,236.699,1.97,227.849
+combination,0.8,market,beans,Bade (Gashua),1,52.0,82.692,7.692,9.615,41.352,0.615,26.116
+combination,0.8,market,beans,Bade (Gashua),3,48.0,79.167,4.167,16.667,87.252,1.168,65.383
+combination,0.8,market,beans,Bade (Gashua),6,45.0,82.222,0.0,17.778,230.061,2.302,227.849
+combination,0.8,market,beans,Custom,1,48.0,79.167,6.25,14.583,42.566,0.653,26.07
+combination,0.8,market,beans,Custom,3,42.0,88.095,2.381,9.524,94.698,0.964,71.331
+combination,0.8,market,beans,Custom,6,35.0,82.857,0.0,17.143,237.284,2.025,227.849
+combination,0.8,market,beans,Geidam,1,47.0,87.234,6.383,6.383,40.265,0.656,26.07
+combination,0.8,market,beans,Geidam,3,43.0,79.07,6.977,13.953,86.759,1.268,75.441
+combination,0.8,market,beans,Geidam,6,39.0,74.359,0.0,25.641,225.091,2.579,216.881
+combination,0.8,market,beans,Gujba (Buni Yadi),1,58.0,84.483,6.897,8.621,40.335,0.712,25.968
+combination,0.8,market,beans,Gujba (Buni Yadi),3,54.0,75.926,5.556,18.519,88.364,1.302,66.18
+combination,0.8,market,beans,Gujba (Buni Yadi),6,50.0,80.0,0.0,20.0,229.11,2.577,227.849
+combination,0.8,market,beans,Monday,1,50.0,86.0,6.0,8.0,42.412,0.709,25.968
+combination,0.8,market,beans,Monday,3,44.0,84.091,4.545,11.364,93.42,1.205,70.343
+combination,0.8,market,beans,Monday,6,38.0,84.211,2.632,13.158,236.699,2.129,227.849
+combination,0.8,market,beans,Potiskum,1,53.0,83.019,9.434,7.547,40.573,0.714,26.07
+combination,0.8,market,beans,Potiskum,3,49.0,77.551,8.163,14.286,89.97,1.292,65.383
+combination,0.8,market,beans,Potiskum,6,46.0,80.435,0.0,19.565,229.11,2.631,227.849
+combination,0.8,market,beans,Tashan Bama,1,45.0,80.0,8.889,11.111,44.005,0.788,23.755
+combination,0.8,market,beans,Tashan Bama,3,39.0,82.051,5.128,12.821,95.812,1.158,65.245
+combination,0.8,market,beans,Tashan Bama,6,32.0,90.625,0.0,9.375,257.016,1.884,227.849
+combination,0.8,market,beans,Yusufari,1,47.0,80.851,8.511,10.638,40.265,0.67,26.07
+combination,0.8,market,beans,Yusufari,3,43.0,81.395,4.651,13.953,86.759,1.125,76.864
+combination,0.8,market,beans,Yusufari,6,39.0,82.051,0.0,17.949,225.091,2.167,216.881
+combination,0.8,market,garri,Giwa,1,46.0,63.043,17.391,19.565,16.681,0.43,10.44
+combination,0.8,market,garri,Giwa,3,44.0,79.545,6.818,13.636,36.305,0.639,25.353
+combination,0.8,market,garri,Giwa,6,41.0,78.049,7.317,14.634,137.202,1.388,136.816
+combination,0.8,market,garri,Gombe,1,64.0,82.812,7.812,9.375,17.91,0.311,11.125
+combination,0.8,market,garri,Gombe,3,62.0,79.032,8.065,12.903,50.575,0.717,36.134
+combination,0.8,market,garri,Gombe,6,59.0,67.797,13.559,18.644,167.951,1.819,136.816
+combination,0.8,market,garri,Ibadan,1,56.0,66.071,17.857,16.071,17.504,0.503,9.642
+combination,0.8,market,garri,Ibadan,3,52.0,73.077,11.538,15.385,43.025,0.976,29.722
+combination,0.8,market,garri,Ibadan,6,46.0,65.217,13.043,21.739,139.135,2.214,136.816
+combination,0.8,market,garri,Kano,1,56.0,67.857,14.286,17.857,17.504,0.347,9.642
+combination,0.8,market,garri,Kano,3,52.0,71.154,11.538,17.308,43.025,0.756,29.722
+combination,0.8,market,garri,Kano,6,46.0,78.261,4.348,17.391,139.135,1.507,136.816
+combination,0.8,market,garri,Kaura Namoda,1,56.0,76.786,12.5,10.714,17.504,0.339,9.642
+combination,0.8,market,garri,Kaura Namoda,3,52.0,71.154,9.615,19.231,43.025,0.702,29.722
+combination,0.8,market,garri,Kaura Namoda,6,46.0,73.913,8.696,17.391,139.135,1.57,136.816
+combination,0.8,market,garri,Lagos,1,46.0,80.435,8.696,10.87,16.681,0.435,10.44
+combination,0.8,market,garri,Lagos,3,44.0,77.273,9.091,13.636,36.305,0.98,25.353
+combination,0.8,market,garri,Lagos,6,41.0,60.976,17.073,21.951,137.202,1.687,136.816
+combination,0.8,market,garri,Monday,1,56.0,75.0,5.357,19.643,17.504,0.437,9.642
+combination,0.8,market,garri,Monday,3,52.0,69.231,7.692,23.077,43.025,0.755,29.722
+combination,0.8,market,garri,Monday,6,46.0,73.913,10.87,15.217,139.135,1.639,136.816
+combination,0.8,market,maize,Giwa,1,46.0,54.348,23.913,21.739,20.015,0.676,13.273
+combination,0.8,market,maize,Giwa,3,44.0,59.091,11.364,29.545,76.697,1.355,70.015
+combination,0.8,market,maize,Giwa,6,41.0,70.732,4.878,24.39,112.572,1.458,107.782
+combination,0.8,market,maize,Gombe,1,64.0,79.688,9.375,10.938,24.104,0.495,14.16
+combination,0.8,market,maize,Gombe,3,62.0,77.419,6.452,16.129,79.439,1.045,70.015
+combination,0.8,market,maize,Gombe,6,59.0,86.441,0.0,13.559,105.349,1.35,107.782
+combination,0.8,market,maize,Ibadan,1,56.0,78.571,12.5,8.929,21.059,0.445,12.099
+combination,0.8,market,maize,Ibadan,3,52.0,76.923,9.615,13.462,78.162,0.923,51.754
+combination,0.8,market,maize,Ibadan,6,46.0,80.435,0.0,19.565,110.423,1.262,107.782
+combination,0.8,market,maize,Kano,1,56.0,66.071,16.071,17.857,21.059,0.465,12.099
+combination,0.8,market,maize,Kano,3,52.0,71.154,9.615,19.231,78.162,0.968,51.754
+combination,0.8,market,maize,Kano,6,46.0,84.783,0.0,15.217,110.423,1.128,107.782
+combination,0.8,market,maize,Kaura Namoda,1,56.0,71.429,10.714,17.857,21.059,0.456,12.099
+combination,0.8,market,maize,Kaura Namoda,3,52.0,71.154,9.615,19.231,78.162,1.031,51.754
+combination,0.8,market,maize,Kaura Namoda,6,46.0,80.435,0.0,19.565,110.423,1.217,107.782
+combination,0.8,market,maize,Lagos,1,46.0,82.609,4.348,13.043,20.015,0.41,13.273
+combination,0.8,market,maize,Lagos,3,44.0,77.273,6.818,15.909,76.697,0.95,70.015
+combination,0.8,market,maize,Lagos,6,41.0,68.293,2.439,29.268,112.572,1.185,107.782
+combination,0.8,market,maize,Monday,1,56.0,76.786,12.5,10.714,21.059,0.505,12.099
+combination,0.8,market,maize,Monday,3,52.0,76.923,9.615,13.462,78.162,1.09,51.754
+combination,0.8,market,maize,Monday,6,46.0,80.435,4.348,15.217,110.423,1.181,107.782
+combination,0.8,market,rice,Bade (Gashua),1,51.0,82.353,7.843,9.804,23.48,0.489,15.555
+combination,0.8,market,rice,Bade (Gashua),3,47.0,78.723,8.511,12.766,69.479,1.003,35.886
+combination,0.8,market,rice,Bade (Gashua),6,45.0,73.333,13.333,13.333,182.108,1.381,178.325
+combination,0.8,market,rice,Geidam,1,31.0,67.742,12.903,19.355,26.754,0.531,17.964
+combination,0.8,market,rice,Geidam,3,31.0,80.645,3.226,16.129,69.479,0.869,40.466
+combination,0.8,market,rice,Geidam,6,29.0,65.517,13.793,20.69,182.108,1.517,178.325
+combination,0.8,market,rice,Gujba (Buni Yadi),1,45.0,73.333,8.889,17.778,26.754,0.928,16.568
+combination,0.8,market,rice,Gujba (Buni Yadi),3,43.0,72.093,9.302,18.605,72.532,1.281,38.472
+combination,0.8,market,rice,Gujba (Buni Yadi),6,41.0,60.976,14.634,24.39,182.108,1.776,178.325
+combination,0.8,market,rice,Monday,1,49.0,91.837,4.082,4.082,21.889,0.41,14.434
+combination,0.8,market,rice,Monday,3,43.0,83.721,4.651,11.628,34.903,0.804,25.873
+combination,0.8,market,rice,Monday,6,37.0,70.27,5.405,24.324,182.108,1.367,178.325
+combination,0.8,market,rice,Potiskum,1,63.0,85.714,7.937,6.349,21.889,0.404,14.434
+combination,0.8,market,rice,Potiskum,3,61.0,77.049,11.475,11.475,34.061,0.836,25.873
+combination,0.8,market,rice,Potiskum,6,58.0,63.793,13.793,22.414,53.604,1.305,34.347
+combination,0.8,market,yam,Abba Gamaram,1,48.0,83.333,4.167,12.5,46.881,0.804,25.306
+combination,0.8,market,yam,Abba Gamaram,3,42.0,73.81,9.524,16.667,94.164,1.633,57.588
+combination,0.8,market,yam,Abba Gamaram,6,36.0,75.0,11.111,13.889,401.883,2.468,394.457
+combination,0.8,market,yam,Bade (Gashua),1,52.0,92.308,3.846,3.846,47.68,0.655,27.481
+combination,0.8,market,yam,Bade (Gashua),3,48.0,85.417,6.25,8.333,154.224,1.203,117.819
+combination,0.8,market,yam,Bade (Gashua),6,45.0,86.667,6.667,6.667,405.805,1.738,394.457
+combination,0.8,market,yam,Custom,1,48.0,75.0,10.417,14.583,46.881,0.916,25.306
+combination,0.8,market,yam,Custom,3,42.0,73.81,7.143,19.048,94.164,1.329,57.588
+combination,0.8,market,yam,Custom,6,35.0,65.714,8.571,25.714,400.913,1.995,394.457
+combination,0.8,market,yam,Geidam,1,47.0,72.34,10.638,17.021,56.34,0.845,37.698
+combination,0.8,market,yam,Geidam,3,43.0,76.744,11.628,11.628,163.167,1.61,137.137
+combination,0.8,market,yam,Geidam,6,39.0,74.359,12.821,12.821,396.909,2.162,394.457
+combination,0.8,market,yam,Gujba (Buni Yadi),1,57.0,82.456,8.772,8.772,51.292,0.742,31.366
+combination,0.8,market,yam,Gujba (Buni Yadi),3,53.0,84.906,5.66,9.434,156.323,1.44,123.04
+combination,0.8,market,yam,Gujba (Buni Yadi),6,49.0,77.551,8.163,14.286,403.04,2.208,394.457
+combination,0.8,market,yam,Monday,1,50.0,86.0,6.0,8.0,47.037,0.746,26.119
+combination,0.8,market,yam,Monday,3,44.0,77.273,9.091,13.636,99.207,1.351,60.535
+combination,0.8,market,yam,Monday,6,38.0,78.947,13.158,7.895,401.178,2.314,394.457
+combination,0.8,market,yam,Potiskum,1,63.0,85.714,6.349,7.937,56.34,0.791,37.698
+combination,0.8,market,yam,Potiskum,3,61.0,75.41,11.475,13.115,101.776,1.369,61.927
+combination,0.8,market,yam,Potiskum,6,58.0,70.69,10.345,18.966,396.408,1.88,394.457
+combination,0.8,market,yam,Tashan Bama,1,45.0,68.889,13.333,17.778,46.84,0.971,24.954
+combination,0.8,market,yam,Tashan Bama,3,39.0,82.051,5.128,12.821,102.624,1.194,62.019
+combination,0.8,market,yam,Tashan Bama,6,32.0,68.75,9.375,21.875,407.183,1.978,394.457
+combination,0.95,aggregate,garri,Abuja,1,64.0,96.875,0.0,3.125,44.034,0.565,26.132
+combination,0.95,aggregate,garri,Abuja,3,62.0,95.161,0.0,4.839,103.152,1.29,82.001
+combination,0.95,aggregate,garri,Abuja,6,59.0,89.831,0.0,10.169,180.992,2.018,136.816
+combination,0.95,aggregate,garri,North Central,1,64.0,98.438,0.0,1.562,44.034,0.759,26.132
+combination,0.95,aggregate,garri,North Central,3,62.0,95.161,0.0,4.839,103.152,1.931,82.001
+combination,0.95,aggregate,garri,North Central,6,59.0,86.441,3.39,10.169,180.992,3.188,136.816
+combination,0.95,aggregate,garri,North West,1,64.0,93.75,3.125,3.125,44.034,0.713,26.132
+combination,0.95,aggregate,garri,North West,3,62.0,95.161,0.0,4.839,103.152,1.339,82.001
+combination,0.95,aggregate,garri,North West,6,59.0,83.051,5.085,11.864,180.992,2.786,136.816
+combination,0.95,aggregate,garri,South East,1,64.0,98.438,0.0,1.562,44.034,0.489,26.132
+combination,0.95,aggregate,garri,South East,3,62.0,95.161,0.0,4.839,103.152,1.163,82.001
+combination,0.95,aggregate,garri,South East,6,59.0,93.22,1.695,5.085,180.992,1.432,136.816
+combination,0.95,aggregate,garri,South South,1,64.0,98.438,1.562,0.0,44.034,0.511,26.132
+combination,0.95,aggregate,garri,South South,3,62.0,96.774,0.0,3.226,103.152,1.183,82.001
+combination,0.95,aggregate,garri,South South,6,59.0,91.525,0.0,8.475,180.992,1.419,136.816
+combination,0.95,aggregate,garri,South West,1,64.0,100.0,0.0,0.0,44.034,0.488,26.132
+combination,0.95,aggregate,garri,South West,3,62.0,98.387,0.0,1.613,103.152,1.125,82.001
+combination,0.95,aggregate,garri,South West,6,59.0,93.22,5.085,1.695,180.992,1.447,136.816
+combination,0.95,aggregate,maize,Abuja,1,64.0,98.438,1.562,0.0,76.996,0.812,46.997
+combination,0.95,aggregate,maize,Abuja,3,62.0,100.0,0.0,0.0,131.545,0.99,114.19
+combination,0.95,aggregate,maize,Abuja,6,59.0,96.61,0.0,3.39,137.943,1.325,107.782
+combination,0.95,aggregate,maize,North Central,1,64.0,96.875,3.125,0.0,76.996,0.897,46.997
+combination,0.95,aggregate,maize,North Central,3,62.0,95.161,3.226,1.613,131.545,1.086,114.19
+combination,0.95,aggregate,maize,North Central,6,59.0,89.831,0.0,10.169,137.943,1.441,107.782
+combination,0.95,aggregate,maize,North West,1,64.0,98.438,1.562,0.0,76.996,1.02,46.997
+combination,0.95,aggregate,maize,North West,3,62.0,95.161,4.839,0.0,131.545,1.367,114.19
+combination,0.95,aggregate,maize,North West,6,59.0,96.61,0.0,3.39,137.943,1.29,107.782
+combination,0.95,aggregate,maize,South East,1,64.0,100.0,0.0,0.0,76.996,0.73,46.997
+combination,0.95,aggregate,maize,South East,3,62.0,100.0,0.0,0.0,131.545,0.99,114.19
+combination,0.95,aggregate,maize,South East,6,59.0,88.136,0.0,11.864,137.943,1.778,107.782
+combination,0.95,aggregate,maize,South South,1,64.0,100.0,0.0,0.0,76.996,0.73,46.997
+combination,0.95,aggregate,maize,South South,3,62.0,100.0,0.0,0.0,131.545,0.99,114.19
+combination,0.95,aggregate,maize,South South,6,59.0,98.305,0.0,1.695,137.943,1.277,107.782
+combination,0.95,aggregate,maize,South West,1,64.0,98.438,1.562,0.0,76.996,0.806,46.997
+combination,0.95,aggregate,maize,South West,3,62.0,100.0,0.0,0.0,131.545,0.99,114.19
+combination,0.95,aggregate,maize,South West,6,59.0,96.61,0.0,3.39,137.943,1.39,107.782
+combination,0.95,market,beans,Abba Gamaram,1,48.0,97.917,0.0,2.083,86.34,1.012,55.092
+combination,0.95,market,beans,Abba Gamaram,3,42.0,100.0,0.0,0.0,157.638,1.246,130.709
+combination,0.95,market,beans,Abba Gamaram,6,36.0,94.444,0.0,5.556,257.745,2.076,227.849
+combination,0.95,market,beans,Bade (Gashua),1,52.0,94.231,1.923,3.846,86.34,0.985,55.534
+combination,0.95,market,beans,Bade (Gashua),3,48.0,89.583,0.0,10.417,163.381,1.838,130.709
+combination,0.95,market,beans,Bade (Gashua),6,45.0,86.667,0.0,13.333,255.16,3.481,227.849
+combination,0.95,market,beans,Custom,1,48.0,95.833,4.167,0.0,86.34,0.931,54.649
+combination,0.95,market,beans,Custom,3,42.0,97.619,0.0,2.381,157.638,1.262,130.709
+combination,0.95,market,beans,Custom,6,35.0,88.571,0.0,11.429,259.211,2.237,227.849
+combination,0.95,market,beans,Geidam,1,47.0,95.745,2.128,2.128,81.834,1.198,52.711
+combination,0.95,market,beans,Geidam,3,43.0,93.023,0.0,6.977,166.59,2.372,130.709
+combination,0.95,market,beans,Geidam,6,39.0,82.051,0.0,17.949,243.01,4.263,216.881
+combination,0.95,market,beans,Gujba (Buni Yadi),1,58.0,91.379,3.448,5.172,82.093,1.135,54.649
+combination,0.95,market,beans,Gujba (Buni Yadi),3,54.0,90.741,1.852,7.407,162.961,1.796,130.709
+combination,0.95,market,beans,Gujba (Buni Yadi),6,50.0,86.0,0.0,14.0,255.55,4.444,227.849
+combination,0.95,market,beans,Monday,1,50.0,98.0,2.0,0.0,86.34,1.404,54.649
+combination,0.95,market,beans,Monday,3,44.0,93.182,2.273,4.545,157.638,1.636,130.709
+combination,0.95,market,beans,Monday,6,38.0,92.105,2.632,5.263,257.745,2.877,227.849
+combination,0.95,market,beans,Potiskum,1,53.0,94.34,1.887,3.774,86.34,1.042,54.649
+combination,0.95,market,beans,Potiskum,3,49.0,89.796,2.041,8.163,163.437,2.138,130.709
+combination,0.95,market,beans,Potiskum,6,46.0,84.783,0.0,15.217,254.446,4.599,227.849
+combination,0.95,market,beans,Tashan Bama,1,45.0,97.778,2.222,0.0,87.962,1.268,54.649
+combination,0.95,market,beans,Tashan Bama,3,39.0,94.872,2.564,2.564,160.304,1.469,130.709
+combination,0.95,market,beans,Tashan Bama,6,32.0,96.875,0.0,3.125,271.412,2.11,227.849
+combination,0.95,market,beans,Yusufari,1,47.0,95.745,4.255,0.0,80.199,0.941,52.711
+combination,0.95,market,beans,Yusufari,3,43.0,90.698,2.326,6.977,163.711,1.772,130.709
+combination,0.95,market,beans,Yusufari,6,39.0,89.744,0.0,10.256,243.01,3.245,216.881
+combination,0.95,market,garri,Giwa,1,46.0,93.478,4.348,2.174,35.666,0.471,22.952
+combination,0.95,market,garri,Giwa,3,44.0,95.455,0.0,4.545,183.063,1.218,157.015
+combination,0.95,market,garri,Giwa,6,41.0,92.683,2.439,4.878,158.18,1.443,136.816
+combination,0.95,market,garri,Gombe,1,64.0,96.875,1.562,1.562,44.034,0.656,26.132
+combination,0.95,market,garri,Gombe,3,62.0,95.161,0.0,4.839,103.152,1.632,82.001
+combination,0.95,market,garri,Gombe,6,59.0,86.441,1.695,11.864,180.992,2.622,136.816
+combination,0.95,market,garri,Ibadan,1,56.0,83.929,7.143,8.929,39.181,0.72,24.855
+combination,0.95,market,garri,Ibadan,3,52.0,86.538,1.923,11.538,122.424,1.848,88.873
+combination,0.95,market,garri,Ibadan,6,46.0,78.261,8.696,13.043,158.991,3.105,136.816
+combination,0.95,market,garri,Kano,1,56.0,94.643,1.786,3.571,39.181,0.628,24.855
+combination,0.95,market,garri,Kano,3,52.0,96.154,0.0,3.846,122.424,1.336,88.873
+combination,0.95,market,garri,Kano,6,46.0,93.478,2.174,4.348,158.991,1.483,136.816
+combination,0.95,market,garri,Kaura Namoda,1,56.0,92.857,3.571,3.571,39.181,0.646,24.855
+combination,0.95,market,garri,Kaura Namoda,3,52.0,100.0,0.0,0.0,122.424,1.173,88.873
+combination,0.95,market,garri,Kaura Namoda,6,46.0,91.304,4.348,4.348,158.991,1.555,136.816
+combination,0.95,market,garri,Lagos,1,46.0,91.304,4.348,4.348,35.666,0.856,22.952
+combination,0.95,market,garri,Lagos,3,44.0,86.364,2.273,11.364,183.063,1.65,157.015
+combination,0.95,market,garri,Lagos,6,41.0,80.488,7.317,12.195,158.18,1.752,136.816
+combination,0.95,market,garri,Monday,1,56.0,87.5,3.571,8.929,39.181,0.941,24.855
+combination,0.95,market,garri,Monday,3,52.0,100.0,0.0,0.0,122.424,1.173,88.873
+combination,0.95,market,garri,Monday,6,46.0,91.304,6.522,2.174,158.991,2.036,136.816
+combination,0.95,market,maize,Giwa,1,46.0,84.783,6.522,8.696,42.316,1.048,24.309
+combination,0.95,market,maize,Giwa,3,44.0,84.091,4.545,11.364,103.026,1.457,70.015
+combination,0.95,market,maize,Giwa,6,41.0,85.366,4.878,9.756,137.943,2.024,107.782
+combination,0.95,market,maize,Gombe,1,64.0,98.438,1.562,0.0,76.996,0.827,46.997
+combination,0.95,market,maize,Gombe,3,62.0,93.548,1.613,4.839,131.545,1.027,114.19
+combination,0.95,market,maize,Gombe,6,59.0,91.525,0.0,8.475,137.943,2.367,107.782
+combination,0.95,market,maize,Ibadan,1,56.0,92.857,1.786,5.357,58.008,0.913,31.49
+combination,0.95,market,maize,Ibadan,3,52.0,92.308,0.0,7.692,108.401,1.394,70.015
+combination,0.95,market,maize,Ibadan,6,46.0,89.13,0.0,10.87,137.943,1.529,107.782
+combination,0.95,market,maize,Kano,1,56.0,94.643,1.786,3.571,58.008,0.741,31.49
+combination,0.95,market,maize,Kano,3,52.0,94.231,0.0,5.769,108.401,1.133,70.015
+combination,0.95,market,maize,Kano,6,46.0,95.652,0.0,4.348,137.943,1.446,107.782
+combination,0.95,market,maize,Kaura Namoda,1,56.0,91.071,3.571,5.357,58.008,0.789,31.49
+combination,0.95,market,maize,Kaura Namoda,3,52.0,90.385,1.923,7.692,108.401,1.224,70.015
+combination,0.95,market,maize,Kaura Namoda,6,46.0,93.478,0.0,6.522,137.943,1.57,107.782
+combination,0.95,market,maize,Lagos,1,46.0,95.652,2.174,2.174,42.316,0.741,24.309
+combination,0.95,market,maize,Lagos,3,44.0,93.182,4.545,2.273,103.026,1.118,70.015
+combination,0.95,market,maize,Lagos,6,41.0,87.805,2.439,9.756,137.943,1.363,107.782
+combination,0.95,market,maize,Monday,1,56.0,89.286,5.357,5.357,58.008,1.023,31.49
+combination,0.95,market,maize,Monday,3,52.0,90.385,1.923,7.692,108.401,1.439,70.015
+combination,0.95,market,maize,Monday,6,46.0,86.957,2.174,10.87,137.943,1.583,107.782
+combination,0.95,market,rice,Bade (Gashua),1,51.0,94.118,3.922,1.961,147.169,1.864,128.915
+combination,0.95,market,rice,Bade (Gashua),3,47.0,89.362,2.128,8.511,136.05,2.087,127.555
+combination,0.95,market,rice,Bade (Gashua),6,45.0,93.333,0.0,6.667,185.058,1.654,178.325
+combination,0.95,market,rice,Geidam,1,31.0,93.548,0.0,6.452,147.169,1.527,128.915
+combination,0.95,market,rice,Geidam,3,31.0,87.097,0.0,12.903,136.05,1.933,127.555
+combination,0.95,market,rice,Geidam,6,29.0,93.103,0.0,6.897,185.058,1.68,178.325
+combination,0.95,market,rice,Gujba (Buni Yadi),1,45.0,88.889,4.444,6.667,175.398,3.159,128.915
+combination,0.95,market,rice,Gujba (Buni Yadi),3,43.0,86.047,0.0,13.953,140.725,2.97,127.555
+combination,0.95,market,rice,Gujba (Buni Yadi),6,41.0,87.805,0.0,12.195,204.531,2.67,178.325
+combination,0.95,market,rice,Monday,1,49.0,97.959,2.041,0.0,108.44,1.748,51.397
+combination,0.95,market,rice,Monday,3,43.0,93.023,2.326,4.651,116.175,1.794,47.663
+combination,0.95,market,rice,Monday,6,37.0,89.189,5.405,5.405,185.058,2.249,178.325
+combination,0.95,market,rice,Potiskum,1,63.0,95.238,3.175,1.587,117.811,1.583,51.397
+combination,0.95,market,rice,Potiskum,3,61.0,93.443,1.639,4.918,116.175,1.783,47.663
+combination,0.95,market,rice,Potiskum,6,58.0,89.655,3.448,6.897,133.694,1.73,75.498
+combination,0.95,market,yam,Abba Gamaram,1,48.0,93.75,2.083,4.167,123.992,1.673,94.402
+combination,0.95,market,yam,Abba Gamaram,3,42.0,85.714,9.524,4.762,230.242,2.721,188.902
+combination,0.95,market,yam,Abba Gamaram,6,36.0,80.556,11.111,8.333,443.551,3.757,394.457
+combination,0.95,market,yam,Bade (Gashua),1,52.0,96.154,1.923,1.923,126.56,1.293,97.642
+combination,0.95,market,yam,Bade (Gashua),3,48.0,97.917,0.0,2.083,230.242,1.573,188.902
+combination,0.95,market,yam,Bade (Gashua),6,45.0,100.0,0.0,0.0,443.551,2.145,394.457
+combination,0.95,market,yam,Custom,1,48.0,91.667,2.083,6.25,123.941,1.739,94.402
+combination,0.95,market,yam,Custom,3,42.0,92.857,0.0,7.143,230.242,1.653,188.902
+combination,0.95,market,yam,Custom,6,35.0,94.286,0.0,5.714,443.551,2.388,394.457
+combination,0.95,market,yam,Geidam,1,47.0,93.617,2.128,4.255,131.048,1.22,99.71
+combination,0.95,market,yam,Geidam,3,43.0,90.698,9.302,0.0,230.242,3.198,188.902
+combination,0.95,market,yam,Geidam,6,39.0,89.744,10.256,0.0,436.271,3.736,394.457
+combination,0.95,market,yam,Gujba (Buni Yadi),1,57.0,98.246,1.754,0.0,127.78,1.329,99.71
+combination,0.95,market,yam,Gujba (Buni Yadi),3,53.0,90.566,3.774,5.66,230.242,2.349,188.902
+combination,0.95,market,yam,Gujba (Buni Yadi),6,49.0,93.878,2.041,4.082,443.551,2.58,394.457
+combination,0.95,market,yam,Monday,1,50.0,96.0,2.0,2.0,124.691,1.514,94.989
+combination,0.95,market,yam,Monday,3,44.0,88.636,9.091,2.273,230.242,2.511,188.902
+combination,0.95,market,yam,Monday,6,38.0,84.211,13.158,2.632,443.551,4.153,394.457
+combination,0.95,market,yam,Potiskum,1,63.0,92.063,3.175,4.762,135.259,1.805,99.786
+combination,0.95,market,yam,Potiskum,3,61.0,95.082,3.279,1.639,230.242,2.159,188.902
+combination,0.95,market,yam,Potiskum,6,58.0,89.655,5.172,5.172,436.271,2.563,394.457
+combination,0.95,market,yam,Tashan Bama,1,45.0,93.333,4.444,2.222,118.142,1.703,89.511
+combination,0.95,market,yam,Tashan Bama,3,39.0,94.872,2.564,2.564,233.729,1.799,188.902
+combination,0.95,market,yam,Tashan Bama,6,32.0,93.75,3.125,3.125,443.551,2.465,394.457
+gbm_no_market,0.8,aggregate,garri,Abuja,1,64.0,87.5,6.25,6.25,17.633,0.286,10.831
+gbm_no_market,0.8,aggregate,garri,Abuja,3,62.0,79.032,6.452,14.516,43.67,0.683,27.56
+gbm_no_market,0.8,aggregate,garri,Abuja,6,59.0,76.271,5.085,18.644,151.199,1.592,127.528
+gbm_no_market,0.8,aggregate,garri,North Central,1,64.0,90.625,4.688,4.688,17.633,0.313,10.831
+gbm_no_market,0.8,aggregate,garri,North Central,3,62.0,87.097,3.226,9.677,43.67,0.758,27.56
+gbm_no_market,0.8,aggregate,garri,North Central,6,59.0,69.492,10.169,20.339,151.199,1.942,127.528
+gbm_no_market,0.8,aggregate,garri,North West,1,64.0,85.938,6.25,7.812,17.633,0.356,10.831
+gbm_no_market,0.8,aggregate,garri,North West,3,62.0,82.258,6.452,11.29,43.67,0.648,27.56
+gbm_no_market,0.8,aggregate,garri,North West,6,59.0,79.661,6.78,13.559,151.199,1.78,127.528
+gbm_no_market,0.8,aggregate,garri,South East,1,64.0,87.5,3.125,9.375,17.633,0.265,10.831
+gbm_no_market,0.8,aggregate,garri,South East,3,62.0,82.258,6.452,11.29,43.67,0.616,27.56
+gbm_no_market,0.8,aggregate,garri,South East,6,59.0,76.271,6.78,16.949,151.199,1.4,127.528
+gbm_no_market,0.8,aggregate,garri,South South,1,64.0,92.188,4.688,3.125,17.633,0.253,10.831
+gbm_no_market,0.8,aggregate,garri,South South,3,62.0,83.871,4.839,11.29,43.67,0.645,27.56
+gbm_no_market,0.8,aggregate,garri,South South,6,59.0,71.186,5.085,23.729,151.199,1.531,127.528
+gbm_no_market,0.8,aggregate,garri,South West,1,64.0,87.5,4.688,7.812,17.633,0.257,10.831
+gbm_no_market,0.8,aggregate,garri,South West,3,62.0,80.645,8.065,11.29,43.67,0.639,27.56
+gbm_no_market,0.8,aggregate,garri,South West,6,59.0,69.492,8.475,22.034,151.199,1.51,127.528
+gbm_no_market,0.8,aggregate,maize,Abuja,1,64.0,93.75,1.562,4.688,22.898,0.305,12.431
+gbm_no_market,0.8,aggregate,maize,Abuja,3,62.0,88.71,4.839,6.452,79.914,0.85,66.122
+gbm_no_market,0.8,aggregate,maize,Abuja,6,59.0,89.831,0.0,10.169,114.587,1.028,88.998
+gbm_no_market,0.8,aggregate,maize,North Central,1,64.0,85.938,6.25,7.812,22.898,0.389,12.431
+gbm_no_market,0.8,aggregate,maize,North Central,3,62.0,83.871,4.839,11.29,79.914,1.0,66.122
+gbm_no_market,0.8,aggregate,maize,North Central,6,59.0,84.746,1.695,13.559,114.587,1.05,88.998
+gbm_no_market,0.8,aggregate,maize,North West,1,64.0,90.625,4.688,4.688,22.898,0.366,12.431
+gbm_no_market,0.8,aggregate,maize,North West,3,62.0,90.323,4.839,4.839,79.914,0.987,66.122
+gbm_no_market,0.8,aggregate,maize,North West,6,59.0,86.441,1.695,11.864,114.587,1.021,88.998
+gbm_no_market,0.8,aggregate,maize,South East,1,64.0,89.062,1.562,9.375,22.898,0.287,12.431
+gbm_no_market,0.8,aggregate,maize,South East,3,62.0,83.871,4.839,11.29,79.914,0.776,66.122
+gbm_no_market,0.8,aggregate,maize,South East,6,59.0,86.441,0.0,13.559,114.587,1.183,88.998
+gbm_no_market,0.8,aggregate,maize,South South,1,64.0,95.312,0.0,4.688,22.898,0.258,12.431
+gbm_no_market,0.8,aggregate,maize,South South,3,62.0,90.323,3.226,6.452,79.914,0.708,66.122
+gbm_no_market,0.8,aggregate,maize,South South,6,59.0,86.441,0.0,13.559,114.587,1.043,88.998
+gbm_no_market,0.8,aggregate,maize,South West,1,64.0,89.062,4.688,6.25,22.898,0.332,12.431
+gbm_no_market,0.8,aggregate,maize,South West,3,62.0,82.258,4.839,12.903,79.914,0.87,66.122
+gbm_no_market,0.8,aggregate,maize,South West,6,59.0,88.136,0.0,11.864,114.587,1.015,88.998
+gbm_no_market,0.8,market,beans,Abba Gamaram,1,48.0,85.417,4.167,10.417,44.135,0.578,27.094
+gbm_no_market,0.8,market,beans,Abba Gamaram,3,42.0,90.476,2.381,7.143,89.82,0.928,71.789
+gbm_no_market,0.8,market,beans,Abba Gamaram,6,36.0,83.333,0.0,16.667,257.866,2.054,194.089
+gbm_no_market,0.8,market,beans,Bade (Gashua),1,52.0,84.615,5.769,9.615,42.953,0.634,26.253
+gbm_no_market,0.8,market,beans,Bade (Gashua),3,48.0,81.25,4.167,14.583,87.507,1.28,70.541
+gbm_no_market,0.8,market,beans,Bade (Gashua),6,45.0,75.556,2.222,22.222,257.866,2.687,258.308
+gbm_no_market,0.8,market,beans,Custom,1,48.0,79.167,8.333,12.5,44.135,0.653,27.094
+gbm_no_market,0.8,market,beans,Custom,3,42.0,92.857,4.762,2.381,90.836,0.948,69.79
+gbm_no_market,0.8,market,beans,Custom,6,35.0,88.571,0.0,11.429,257.866,1.877,194.089
+gbm_no_market,0.8,market,beans,Geidam,1,47.0,87.234,6.383,6.383,42.622,0.672,27.647
+gbm_no_market,0.8,market,beans,Geidam,3,43.0,83.721,4.651,11.628,89.515,1.294,83.454
+gbm_no_market,0.8,market,beans,Geidam,6,39.0,76.923,0.0,23.077,253.365,3.007,258.308
+gbm_no_market,0.8,market,beans,Gujba (Buni Yadi),1,58.0,84.483,6.897,8.621,42.323,0.669,26.253
+gbm_no_market,0.8,market,beans,Gujba (Buni Yadi),3,54.0,74.074,7.407,18.519,88.816,1.309,74.465
+gbm_no_market,0.8,market,beans,Gujba (Buni Yadi),6,50.0,80.0,0.0,20.0,257.866,2.712,242.111
+gbm_no_market,0.8,market,beans,Monday,1,50.0,86.0,6.0,8.0,43.752,0.728,27.017
+gbm_no_market,0.8,market,beans,Monday,3,44.0,84.091,4.545,11.364,89.82,1.154,67.959
+gbm_no_market,0.8,market,beans,Monday,6,38.0,78.947,0.0,21.053,257.866,2.223,210.001
+gbm_no_market,0.8,market,beans,Potiskum,1,53.0,83.019,7.547,9.434,42.731,0.738,26.301
+gbm_no_market,0.8,market,beans,Potiskum,3,49.0,73.469,6.122,20.408,88.274,1.378,72.442
+gbm_no_market,0.8,market,beans,Potiskum,6,46.0,80.435,0.0,19.565,257.866,2.916,258.308
+gbm_no_market,0.8,market,beans,Tashan Bama,1,45.0,82.222,11.111,6.667,45.104,0.769,26.301
+gbm_no_market,0.8,market,beans,Tashan Bama,3,39.0,84.615,5.128,10.256,91.743,1.174,52.465
+gbm_no_market,0.8,market,beans,Tashan Bama,6,32.0,87.5,3.125,9.375,257.866,1.957,194.089
+gbm_no_market,0.8,market,beans,Yusufari,1,47.0,78.723,6.383,14.894,41.963,0.68,27.647
+gbm_no_market,0.8,market,beans,Yusufari,3,43.0,79.07,4.651,16.279,89.515,1.12,85.193
+gbm_no_market,0.8,market,beans,Yusufari,6,39.0,79.487,0.0,20.513,253.365,2.459,261.74
+gbm_no_market,0.8,market,garri,Giwa,1,46.0,56.522,19.565,23.913,16.396,0.438,9.412
+gbm_no_market,0.8,market,garri,Giwa,3,44.0,79.545,9.091,11.364,38.351,0.656,23.335
+gbm_no_market,0.8,market,garri,Giwa,6,41.0,78.049,7.317,14.634,133.07,1.313,127.528
+gbm_no_market,0.8,market,garri,Gombe,1,64.0,82.812,7.812,9.375,17.633,0.295,10.831
+gbm_no_market,0.8,market,garri,Gombe,3,62.0,80.645,6.452,12.903,43.67,0.697,27.56
+gbm_no_market,0.8,market,garri,Gombe,6,59.0,71.186,8.475,20.339,151.199,1.797,127.528
+gbm_no_market,0.8,market,garri,Ibadan,1,56.0,60.714,21.429,17.857,16.803,0.495,8.918
+gbm_no_market,0.8,market,garri,Ibadan,3,52.0,69.231,13.462,17.308,42.3,1.026,22.618
+gbm_no_market,0.8,market,garri,Ibadan,6,46.0,71.739,10.87,17.391,135.822,2.113,127.528
+gbm_no_market,0.8,market,garri,Kano,1,56.0,66.071,14.286,19.643,16.803,0.342,8.918
+gbm_no_market,0.8,market,garri,Kano,3,52.0,73.077,13.462,13.462,42.3,0.762,22.618
+gbm_no_market,0.8,market,garri,Kano,6,46.0,78.261,6.522,15.217,135.822,1.52,127.528
+gbm_no_market,0.8,market,garri,Kaura Namoda,1,56.0,76.786,10.714,12.5,16.803,0.334,8.918
+gbm_no_market,0.8,market,garri,Kaura Namoda,3,52.0,75.0,13.462,11.538,42.3,0.72,22.618
+gbm_no_market,0.8,market,garri,Kaura Namoda,6,46.0,73.913,13.043,13.043,135.822,1.458,127.528
+gbm_no_market,0.8,market,garri,Lagos,1,46.0,78.261,10.87,10.87,16.396,0.449,9.412
+gbm_no_market,0.8,market,garri,Lagos,3,44.0,72.727,13.636,13.636,38.351,1.015,23.335
+gbm_no_market,0.8,market,garri,Lagos,6,41.0,63.415,19.512,17.073,133.07,1.652,127.528
+gbm_no_market,0.8,market,garri,Monday,1,56.0,76.786,5.357,17.857,16.803,0.427,8.918
+gbm_no_market,0.8,market,garri,Monday,3,52.0,67.308,7.692,25.0,42.3,0.769,22.618
+gbm_no_market,0.8,market,garri,Monday,6,46.0,69.565,13.043,17.391,135.822,1.721,127.528
+gbm_no_market,0.8,market,maize,Giwa,1,46.0,54.348,23.913,21.739,19.718,0.629,12.033
+gbm_no_market,0.8,market,maize,Giwa,3,44.0,56.818,11.364,31.818,77.643,1.313,69.635
+gbm_no_market,0.8,market,maize,Giwa,6,41.0,63.415,12.195,24.39,120.092,1.378,117.028
+gbm_no_market,0.8,market,maize,Gombe,1,64.0,79.688,9.375,10.938,22.898,0.458,12.431
+gbm_no_market,0.8,market,maize,Gombe,3,62.0,75.806,8.065,16.129,79.914,1.022,66.122
+gbm_no_market,0.8,market,maize,Gombe,6,59.0,84.746,1.695,13.559,114.587,1.233,88.998
+gbm_no_market,0.8,market,maize,Ibadan,1,56.0,76.786,12.5,10.714,20.504,0.439,11.392
+gbm_no_market,0.8,market,maize,Ibadan,3,52.0,78.846,9.615,11.538,79.03,0.96,47.202
+gbm_no_market,0.8,market,maize,Ibadan,6,46.0,78.261,4.348,17.391,117.195,1.233,117.028
+gbm_no_market,0.8,market,maize,Kano,1,56.0,66.071,16.071,17.857,20.504,0.456,11.392
+gbm_no_market,0.8,market,maize,Kano,3,52.0,73.077,9.615,17.308,79.03,0.984,47.202
+gbm_no_market,0.8,market,maize,Kano,6,46.0,84.783,0.0,15.217,117.195,1.135,117.028
+gbm_no_market,0.8,market,maize,Kaura Namoda,1,56.0,67.857,12.5,19.643,20.504,0.436,11.392
+gbm_no_market,0.8,market,maize,Kaura Namoda,3,52.0,69.231,9.615,21.154,79.03,1.054,47.202
+gbm_no_market,0.8,market,maize,Kaura Namoda,6,46.0,80.435,2.174,17.391,117.195,1.235,117.028
+gbm_no_market,0.8,market,maize,Lagos,1,46.0,84.783,4.348,10.87,19.718,0.368,12.033
+gbm_no_market,0.8,market,maize,Lagos,3,44.0,84.091,6.818,9.091,77.643,0.949,69.635
+gbm_no_market,0.8,market,maize,Lagos,6,41.0,65.854,7.317,26.829,120.092,1.219,117.028
+gbm_no_market,0.8,market,maize,Monday,1,56.0,80.357,10.714,8.929,20.504,0.487,11.392
+gbm_no_market,0.8,market,maize,Monday,3,52.0,73.077,9.615,17.308,79.03,1.072,47.202
+gbm_no_market,0.8,market,maize,Monday,6,46.0,71.739,13.043,15.217,117.195,1.251,117.028
+gbm_no_market,0.8,market,rice,Bade (Gashua),1,51.0,82.353,5.882,11.765,25.477,0.49,14.112
+gbm_no_market,0.8,market,rice,Bade (Gashua),3,47.0,74.468,6.383,19.149,65.884,0.966,29.126
+gbm_no_market,0.8,market,rice,Bade (Gashua),6,45.0,71.111,13.333,15.556,184.641,1.409,178.205
+gbm_no_market,0.8,market,rice,Geidam,1,31.0,67.742,12.903,19.355,26.457,0.542,16.14
+gbm_no_market,0.8,market,rice,Geidam,3,31.0,80.645,3.226,16.129,65.884,0.828,36.944
+gbm_no_market,0.8,market,rice,Geidam,6,29.0,65.517,13.793,20.69,186.973,1.549,178.205
+gbm_no_market,0.8,market,rice,Gujba (Buni Yadi),1,45.0,73.333,8.889,17.778,26.746,0.935,15.117
+gbm_no_market,0.8,market,rice,Gujba (Buni Yadi),3,43.0,72.093,9.302,18.605,68.714,1.269,33.282
+gbm_no_market,0.8,market,rice,Gujba (Buni Yadi),6,41.0,58.537,17.073,24.39,187.1,1.733,178.205
+gbm_no_market,0.8,market,rice,Monday,1,49.0,91.837,4.082,4.082,22.261,0.427,13.48
+gbm_no_market,0.8,market,rice,Monday,3,43.0,81.395,4.651,13.953,29.582,0.759,21.911
+gbm_no_market,0.8,market,rice,Monday,6,37.0,75.676,5.405,18.919,187.1,1.431,178.205
+gbm_no_market,0.8,market,rice,Potiskum,1,63.0,85.714,7.937,6.349,22.261,0.406,13.48
+gbm_no_market,0.8,market,rice,Potiskum,3,61.0,77.049,11.475,11.475,29.582,0.795,21.911
+gbm_no_market,0.8,market,rice,Potiskum,6,58.0,70.69,10.345,18.966,50.136,1.311,39.397
+gbm_no_market,0.8,market,yam,Abba Gamaram,1,48.0,83.333,4.167,12.5,52.23,0.825,29.363
+gbm_no_market,0.8,market,yam,Abba Gamaram,3,42.0,66.667,11.905,21.429,87.982,1.811,59.809
+gbm_no_market,0.8,market,yam,Abba Gamaram,6,36.0,72.222,11.111,16.667,334.738,2.421,329.227
+gbm_no_market,0.8,market,yam,Bade (Gashua),1,52.0,92.308,3.846,3.846,54.364,0.667,32.761
+gbm_no_market,0.8,market,yam,Bade (Gashua),3,48.0,85.417,6.25,8.333,162.816,1.305,115.566
+gbm_no_market,0.8,market,yam,Bade (Gashua),6,45.0,84.444,8.889,6.667,340.512,1.629,329.227
+gbm_no_market,0.8,market,yam,Custom,1,48.0,75.0,10.417,14.583,52.23,0.93,29.363
+gbm_no_market,0.8,market,yam,Custom,3,42.0,76.19,4.762,19.048,87.982,1.34,59.809
+gbm_no_market,0.8,market,yam,Custom,6,35.0,74.286,5.714,20.0,334.371,1.937,329.227
+gbm_no_market,0.8,market,yam,Geidam,1,47.0,72.34,12.766,14.894,59.778,0.883,38.869
+gbm_no_market,0.8,market,yam,Geidam,3,43.0,72.093,16.279,11.628,172.699,1.779,145.013
+gbm_no_market,0.8,market,yam,Geidam,6,39.0,71.795,15.385,12.821,331.098,2.127,329.227
+gbm_no_market,0.8,market,yam,Gujba (Buni Yadi),1,57.0,85.965,3.509,10.526,55.954,0.744,35.955
+gbm_no_market,0.8,market,yam,Gujba (Buni Yadi),3,53.0,86.792,5.66,7.547,163.069,1.552,117.026
+gbm_no_market,0.8,market,yam,Gujba (Buni Yadi),6,49.0,77.551,8.163,14.286,338.397,2.181,329.227
+gbm_no_market,0.8,market,yam,Monday,1,50.0,86.0,6.0,8.0,53.047,0.778,29.433
+gbm_no_market,0.8,market,yam,Monday,3,44.0,77.273,11.364,11.364,98.261,1.5,60.185
+gbm_no_market,0.8,market,yam,Monday,6,38.0,73.684,13.158,13.158,334.545,2.278,329.227
+gbm_no_market,0.8,market,yam,Potiskum,1,63.0,87.302,4.762,7.937,59.778,0.82,38.869
+gbm_no_market,0.8,market,yam,Potiskum,3,61.0,77.049,9.836,13.115,114.67,1.479,65.708
+gbm_no_market,0.8,market,yam,Potiskum,6,58.0,65.517,10.345,24.138,232.101,1.849,219.415
+gbm_no_market,0.8,market,yam,Tashan Bama,1,45.0,71.111,13.333,15.556,51.558,0.968,29.293
+gbm_no_market,0.8,market,yam,Tashan Bama,3,39.0,82.051,2.564,15.385,114.67,1.199,65.708
+gbm_no_market,0.8,market,yam,Tashan Bama,6,32.0,71.875,6.25,21.875,342.146,1.912,329.227
+gbm_no_market,0.95,aggregate,garri,Abuja,1,64.0,95.312,1.562,3.125,40.916,0.532,24.193
+gbm_no_market,0.95,aggregate,garri,Abuja,3,62.0,96.774,1.613,1.613,92.841,1.004,58.182
+gbm_no_market,0.95,aggregate,garri,Abuja,6,59.0,89.831,0.0,10.169,161.782,1.838,127.528
+gbm_no_market,0.95,aggregate,garri,North Central,1,64.0,98.438,0.0,1.562,40.916,0.72,24.193
+gbm_no_market,0.95,aggregate,garri,North Central,3,62.0,95.161,0.0,4.839,92.841,1.569,58.182
+gbm_no_market,0.95,aggregate,garri,North Central,6,59.0,86.441,3.39,10.169,161.782,2.924,127.528
+gbm_no_market,0.95,aggregate,garri,North West,1,64.0,95.312,1.562,3.125,40.916,0.613,24.193
+gbm_no_market,0.95,aggregate,garri,North West,3,62.0,96.774,0.0,3.226,92.841,0.996,58.182
+gbm_no_market,0.95,aggregate,garri,North West,6,59.0,83.051,5.085,11.864,161.782,2.553,127.528
+gbm_no_market,0.95,aggregate,garri,South East,1,64.0,96.875,1.562,1.562,40.916,0.5,24.193
+gbm_no_market,0.95,aggregate,garri,South East,3,62.0,96.774,0.0,3.226,92.841,1.004,58.182
+gbm_no_market,0.95,aggregate,garri,South East,6,59.0,94.915,1.695,3.39,161.782,1.341,127.528
+gbm_no_market,0.95,aggregate,garri,South South,1,64.0,100.0,0.0,0.0,40.916,0.478,24.193
+gbm_no_market,0.95,aggregate,garri,South South,3,62.0,96.774,0.0,3.226,92.841,1.045,58.182
+gbm_no_market,0.95,aggregate,garri,South South,6,59.0,89.831,0.0,10.169,161.782,1.4,127.528
+gbm_no_market,0.95,aggregate,garri,South West,1,64.0,100.0,0.0,0.0,40.916,0.478,24.193
+gbm_no_market,0.95,aggregate,garri,South West,3,62.0,98.387,0.0,1.613,92.841,0.905,58.182
+gbm_no_market,0.95,aggregate,garri,South West,6,59.0,93.22,5.085,1.695,161.782,1.416,127.528
+gbm_no_market,0.95,aggregate,maize,Abuja,1,64.0,98.438,1.562,0.0,91.834,0.811,46.254
+gbm_no_market,0.95,aggregate,maize,Abuja,3,62.0,100.0,0.0,0.0,131.292,0.998,112.259
+gbm_no_market,0.95,aggregate,maize,Abuja,6,59.0,96.61,0.0,3.39,151.122,1.374,117.028
+gbm_no_market,0.95,aggregate,maize,North Central,1,64.0,98.438,1.562,0.0,91.834,0.896,46.254
+gbm_no_market,0.95,aggregate,maize,North Central,3,62.0,95.161,3.226,1.613,131.292,1.108,112.259
+gbm_no_market,0.95,aggregate,maize,North Central,6,59.0,93.22,0.0,6.78,151.122,1.447,117.028
+gbm_no_market,0.95,aggregate,maize,North West,1,64.0,98.438,1.562,0.0,91.834,1.02,46.254
+gbm_no_market,0.95,aggregate,maize,North West,3,62.0,95.161,4.839,0.0,131.292,1.348,112.259
+gbm_no_market,0.95,aggregate,maize,North West,6,59.0,94.915,0.0,5.085,151.122,1.353,117.028
+gbm_no_market,0.95,aggregate,maize,South East,1,64.0,100.0,0.0,0.0,91.834,0.733,46.254
+gbm_no_market,0.95,aggregate,maize,South East,3,62.0,100.0,0.0,0.0,131.292,0.998,112.259
+gbm_no_market,0.95,aggregate,maize,South East,6,59.0,88.136,0.0,11.864,151.122,1.849,117.028
+gbm_no_market,0.95,aggregate,maize,South South,1,64.0,100.0,0.0,0.0,91.834,0.733,46.254
+gbm_no_market,0.95,aggregate,maize,South South,3,62.0,100.0,0.0,0.0,131.292,0.998,112.259
+gbm_no_market,0.95,aggregate,maize,South South,6,59.0,98.305,0.0,1.695,151.122,1.346,117.028
+gbm_no_market,0.95,aggregate,maize,South West,1,64.0,98.438,1.562,0.0,91.834,0.806,46.254
+gbm_no_market,0.95,aggregate,maize,South West,3,62.0,100.0,0.0,0.0,131.292,0.998,112.259
+gbm_no_market,0.95,aggregate,maize,South West,6,59.0,94.915,0.0,5.085,151.122,1.411,117.028
+gbm_no_market,0.95,market,beans,Abba Gamaram,1,48.0,95.833,2.083,2.083,90.655,1.043,60.82
+gbm_no_market,0.95,market,beans,Abba Gamaram,3,42.0,100.0,0.0,0.0,146.04,1.212,104.334
+gbm_no_market,0.95,market,beans,Abba Gamaram,6,36.0,94.444,0.0,5.556,257.866,2.503,194.089
+gbm_no_market,0.95,market,beans,Bade (Gashua),1,52.0,92.308,3.846,3.846,89.007,1.025,58.383
+gbm_no_market,0.95,market,beans,Bade (Gashua),3,48.0,87.5,2.083,10.417,153.867,2.105,106.121
+gbm_no_market,0.95,market,beans,Bade (Gashua),6,45.0,82.222,2.222,15.556,257.866,5.263,258.308
+gbm_no_market,0.95,market,beans,Custom,1,48.0,97.917,2.083,0.0,90.655,0.981,60.82
+gbm_no_market,0.95,market,beans,Custom,3,42.0,100.0,0.0,0.0,137.946,1.217,104.334
+gbm_no_market,0.95,market,beans,Custom,6,35.0,97.143,0.0,2.857,257.866,1.958,194.089
+gbm_no_market,0.95,market,beans,Geidam,1,47.0,95.745,2.128,2.128,87.018,1.312,53.52
+gbm_no_market,0.95,market,beans,Geidam,3,43.0,93.023,0.0,6.977,135.29,2.348,104.334
+gbm_no_market,0.95,market,beans,Geidam,6,39.0,82.051,0.0,17.949,257.866,6.481,258.308
+gbm_no_market,0.95,market,beans,Gujba (Buni Yadi),1,58.0,94.828,1.724,3.448,87.318,1.138,53.865
+gbm_no_market,0.95,market,beans,Gujba (Buni Yadi),3,54.0,88.889,3.704,7.407,146.04,1.683,104.334
+gbm_no_market,0.95,market,beans,Gujba (Buni Yadi),6,50.0,86.0,0.0,14.0,257.866,4.671,242.111
+gbm_no_market,0.95,market,beans,Monday,1,50.0,98.0,2.0,0.0,90.655,1.441,58.383
+gbm_no_market,0.95,market,beans,Monday,3,44.0,95.455,4.545,0.0,137.946,1.498,104.334
+gbm_no_market,0.95,market,beans,Monday,6,38.0,92.105,0.0,7.895,257.866,2.74,210.001
+gbm_no_market,0.95,market,beans,Potiskum,1,53.0,92.453,1.887,5.66,87.91,1.167,55.945
+gbm_no_market,0.95,market,beans,Potiskum,3,49.0,91.837,2.041,6.122,151.479,2.0,107.907
+gbm_no_market,0.95,market,beans,Potiskum,6,46.0,86.957,0.0,13.043,257.866,5.815,258.308
+gbm_no_market,0.95,market,beans,Tashan Bama,1,45.0,93.333,4.444,2.222,92.357,1.339,60.82
+gbm_no_market,0.95,market,beans,Tashan Bama,3,39.0,92.308,5.128,2.564,151.479,1.418,104.334
+gbm_no_market,0.95,market,beans,Tashan Bama,6,32.0,93.75,3.125,3.125,257.866,2.247,194.089
+gbm_no_market,0.95,market,beans,Yusufari,1,47.0,95.745,4.255,0.0,87.018,0.969,53.52
+gbm_no_market,0.95,market,beans,Yusufari,3,43.0,88.372,0.0,11.628,134.322,1.456,104.334
+gbm_no_market,0.95,market,beans,Yusufari,6,39.0,89.744,0.0,10.256,257.866,4.677,261.74
+gbm_no_market,0.95,market,garri,Giwa,1,46.0,89.13,8.696,2.174,33.873,0.518,21.858
+gbm_no_market,0.95,market,garri,Giwa,3,44.0,93.182,4.545,2.273,89.378,1.035,52.353
+gbm_no_market,0.95,market,garri,Giwa,6,41.0,92.683,4.878,2.439,148.468,1.267,127.528
+gbm_no_market,0.95,market,garri,Gombe,1,64.0,98.438,0.0,1.562,40.916,0.561,24.193
+gbm_no_market,0.95,market,garri,Gombe,3,62.0,95.161,0.0,4.839,92.841,1.277,58.182
+gbm_no_market,0.95,market,garri,Gombe,6,59.0,86.441,1.695,11.864,161.782,2.445,127.528
+gbm_no_market,0.95,market,garri,Ibadan,1,56.0,85.714,5.357,8.929,36.379,0.769,23.052
+gbm_no_market,0.95,market,garri,Ibadan,3,52.0,80.769,5.769,13.462,92.335,1.82,53.798
+gbm_no_market,0.95,market,garri,Ibadan,6,46.0,76.087,8.696,15.217,149.515,3.121,127.528
+gbm_no_market,0.95,market,garri,Kano,1,56.0,94.643,1.786,3.571,36.379,0.655,23.052
+gbm_no_market,0.95,market,garri,Kano,3,52.0,90.385,3.846,5.769,92.335,1.198,53.798
+gbm_no_market,0.95,market,garri,Kano,6,46.0,93.478,2.174,4.348,149.515,1.459,127.528
+gbm_no_market,0.95,market,garri,Kaura Namoda,1,56.0,92.857,3.571,3.571,36.379,0.62,23.052
+gbm_no_market,0.95,market,garri,Kaura Namoda,3,52.0,96.154,3.846,0.0,92.335,0.984,53.798
+gbm_no_market,0.95,market,garri,Kaura Namoda,6,46.0,91.304,6.522,2.174,149.515,1.407,127.528
+gbm_no_market,0.95,market,garri,Lagos,1,46.0,91.304,4.348,4.348,33.873,0.895,21.858
+gbm_no_market,0.95,market,garri,Lagos,3,44.0,86.364,6.818,6.818,89.378,1.715,52.353
+gbm_no_market,0.95,market,garri,Lagos,6,41.0,78.049,9.756,12.195,148.468,1.783,127.528
+gbm_no_market,0.95,market,garri,Monday,1,56.0,87.5,3.571,8.929,36.379,0.97,23.052
+gbm_no_market,0.95,market,garri,Monday,3,52.0,92.308,5.769,1.923,92.335,1.145,53.798
+gbm_no_market,0.95,market,garri,Monday,6,46.0,91.304,6.522,2.174,149.515,2.021,127.528
+gbm_no_market,0.95,market,maize,Giwa,1,46.0,82.609,8.696,8.696,45.306,1.08,23.489
+gbm_no_market,0.95,market,maize,Giwa,3,44.0,86.364,4.545,9.091,99.3,1.346,70.136
+gbm_no_market,0.95,market,maize,Giwa,6,41.0,85.366,4.878,9.756,151.122,1.956,117.028
+gbm_no_market,0.95,market,maize,Gombe,1,64.0,96.875,1.562,1.562,91.834,0.838,46.254
+gbm_no_market,0.95,market,maize,Gombe,3,62.0,93.548,1.613,4.839,131.292,1.045,112.259
+gbm_no_market,0.95,market,maize,Gombe,6,59.0,91.525,0.0,8.475,151.122,2.346,117.028
+gbm_no_market,0.95,market,maize,Ibadan,1,56.0,92.857,1.786,5.357,50.582,0.954,26.533
+gbm_no_market,0.95,market,maize,Ibadan,3,52.0,94.231,0.0,5.769,111.685,1.394,70.136
+gbm_no_market,0.95,market,maize,Ibadan,6,46.0,89.13,0.0,10.87,151.122,1.475,117.028
+gbm_no_market,0.95,market,maize,Kano,1,56.0,92.857,3.571,3.571,50.582,0.792,26.533
+gbm_no_market,0.95,market,maize,Kano,3,52.0,92.308,0.0,7.692,111.685,1.177,70.136
+gbm_no_market,0.95,market,maize,Kano,6,46.0,95.652,0.0,4.348,151.122,1.516,117.028
+gbm_no_market,0.95,market,maize,Kaura Namoda,1,56.0,87.5,5.357,7.143,50.582,0.839,26.533
+gbm_no_market,0.95,market,maize,Kaura Namoda,3,52.0,90.385,1.923,7.692,111.685,1.238,70.136
+gbm_no_market,0.95,market,maize,Kaura Namoda,6,46.0,91.304,0.0,8.696,151.122,1.659,117.028
+gbm_no_market,0.95,market,maize,Lagos,1,46.0,95.652,2.174,2.174,45.306,0.748,23.489
+gbm_no_market,0.95,market,maize,Lagos,3,44.0,95.455,2.273,2.273,99.3,1.201,70.136
+gbm_no_market,0.95,market,maize,Lagos,6,41.0,87.805,2.439,9.756,151.122,1.407,117.028
+gbm_no_market,0.95,market,maize,Monday,1,56.0,89.286,5.357,5.357,50.582,1.019,26.533
+gbm_no_market,0.95,market,maize,Monday,3,52.0,94.231,1.923,3.846,111.685,1.401,70.136
+gbm_no_market,0.95,market,maize,Monday,6,46.0,86.957,2.174,10.87,151.122,1.591,117.028
+gbm_no_market,0.95,market,rice,Bade (Gashua),1,51.0,94.118,3.922,1.961,144.607,1.828,126.282
+gbm_no_market,0.95,market,rice,Bade (Gashua),3,47.0,89.362,2.128,8.511,137.404,2.0,123.674
+gbm_no_market,0.95,market,rice,Bade (Gashua),6,45.0,91.111,0.0,8.889,134.805,1.993,79.841
+gbm_no_market,0.95,market,rice,Geidam,1,31.0,93.548,0.0,6.452,144.607,1.511,126.282
+gbm_no_market,0.95,market,rice,Geidam,3,31.0,87.097,0.0,12.903,137.404,1.839,123.674
+gbm_no_market,0.95,market,rice,Geidam,6,29.0,82.759,0.0,17.241,193.152,2.899,178.205
+gbm_no_market,0.95,market,rice,Gujba (Buni Yadi),1,45.0,88.889,4.444,6.667,172.592,3.145,126.282
+gbm_no_market,0.95,market,rice,Gujba (Buni Yadi),3,43.0,90.698,0.0,9.302,139.46,2.883,123.674
+gbm_no_market,0.95,market,rice,Gujba (Buni Yadi),6,41.0,80.488,0.0,19.512,193.152,2.727,178.205
+gbm_no_market,0.95,market,rice,Monday,1,49.0,97.959,2.041,0.0,108.27,1.726,52.807
+gbm_no_market,0.95,market,rice,Monday,3,43.0,93.023,2.326,4.651,114.522,1.745,46.194
+gbm_no_market,0.95,market,rice,Monday,6,37.0,89.189,5.405,5.405,134.805,2.079,79.841
+gbm_no_market,0.95,market,rice,Potiskum,1,63.0,95.238,3.175,1.587,118.967,1.552,52.807
+gbm_no_market,0.95,market,rice,Potiskum,3,61.0,93.443,1.639,4.918,114.522,1.703,46.194
+gbm_no_market,0.95,market,rice,Potiskum,6,58.0,89.655,1.724,8.621,134.805,2.048,72.484
+gbm_no_market,0.95,market,yam,Abba Gamaram,1,48.0,93.75,2.083,4.167,109.301,1.639,70.377
+gbm_no_market,0.95,market,yam,Abba Gamaram,3,42.0,83.333,9.524,7.143,228.651,3.122,199.73
+gbm_no_market,0.95,market,yam,Abba Gamaram,6,36.0,86.111,5.556,8.333,379.158,3.231,329.227
+gbm_no_market,0.95,market,yam,Bade (Gashua),1,52.0,96.154,1.923,1.923,118.132,1.256,86.887
+gbm_no_market,0.95,market,yam,Bade (Gashua),3,48.0,97.917,2.083,0.0,267.589,1.549,234.775
+gbm_no_market,0.95,market,yam,Bade (Gashua),6,45.0,100.0,0.0,0.0,378.79,1.976,329.227
+gbm_no_market,0.95,market,yam,Custom,1,48.0,91.667,2.083,6.25,109.301,1.69,70.377
+gbm_no_market,0.95,market,yam,Custom,3,42.0,88.095,2.381,9.524,228.651,1.884,199.73
+gbm_no_market,0.95,market,yam,Custom,6,35.0,94.286,0.0,5.714,379.526,2.265,329.227
+gbm_no_market,0.95,market,yam,Geidam,1,47.0,91.489,6.383,2.128,122.931,1.213,93.883
+gbm_no_market,0.95,market,yam,Geidam,3,43.0,90.698,9.302,0.0,262.461,3.371,234.775
+gbm_no_market,0.95,market,yam,Geidam,6,39.0,92.308,7.692,0.0,367.452,3.199,329.227
+gbm_no_market,0.95,market,yam,Gujba (Buni Yadi),1,57.0,96.491,1.754,1.754,120.858,1.312,91.709
+gbm_no_market,0.95,market,yam,Gujba (Buni Yadi),3,53.0,90.566,3.774,5.66,267.589,2.586,234.775
+gbm_no_market,0.95,market,yam,Gujba (Buni Yadi),6,49.0,85.714,4.082,10.204,378.79,2.344,329.227
+gbm_no_market,0.95,market,yam,Monday,1,50.0,96.0,2.0,2.0,109.771,1.481,74.352
+gbm_no_market,0.95,market,yam,Monday,3,44.0,88.636,9.091,2.273,259.458,2.6,234.775
+gbm_no_market,0.95,market,yam,Monday,6,38.0,86.842,10.526,2.632,378.79,3.349,329.227
+gbm_no_market,0.95,market,yam,Potiskum,1,63.0,93.651,1.587,4.762,122.931,1.671,94.564
+gbm_no_market,0.95,market,yam,Potiskum,3,61.0,93.443,1.639,4.918,262.193,2.054,234.775
+gbm_no_market,0.95,market,yam,Potiskum,6,58.0,93.103,1.724,5.172,378.79,2.175,329.227
+gbm_no_market,0.95,market,yam,Tashan Bama,1,45.0,95.556,2.222,2.222,101.072,1.653,66.403
+gbm_no_market,0.95,market,yam,Tashan Bama,3,39.0,94.872,2.564,2.564,265.595,1.826,234.775
+gbm_no_market,0.95,market,yam,Tashan Bama,6,32.0,96.875,3.125,0.0,379.158,2.196,329.227

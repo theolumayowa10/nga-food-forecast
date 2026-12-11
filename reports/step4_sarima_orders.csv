@@ -1,0 +1,385 @@
+commodity,mkt_name,year,order,seasonal_order,trend
+beans,Custom,2019,"(0, 1, 1)","(0, 0, 0, 12)",n
+beans,Custom,2020,"(0, 1, 1)","(0, 0, 0, 12)",n
+beans,Custom,2021,"(0, 1, 1)","(0, 0, 0, 12)",n
+beans,Custom,2022,"(1, 1, 0)","(0, 0, 0, 12)",n
+beans,Custom,2023,"(1, 1, 0)","(0, 0, 0, 12)",n
+beans,Custom,2024,"(1, 1, 0)","(0, 0, 0, 12)",n
+beans,Custom,2025,"(1, 1, 0)","(0, 0, 0, 12)",t
+beans,Custom,2026,"(1, 1, 0)","(0, 0, 0, 12)",n
+beans,Geidam,2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Geidam,2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Geidam,2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Geidam,2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Geidam,2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Geidam,2024,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Geidam,2025,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Geidam,2026,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Bade (Gashua),2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Bade (Gashua),2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Bade (Gashua),2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Bade (Gashua),2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Bade (Gashua),2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Bade (Gashua),2024,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Bade (Gashua),2025,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Bade (Gashua),2026,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Abba Gamaram,2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Abba Gamaram,2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Abba Gamaram,2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Abba Gamaram,2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Abba Gamaram,2023,"(1, 1, 1)","(0, 0, 0, 12)",n
+beans,Abba Gamaram,2024,"(1, 1, 1)","(0, 0, 0, 12)",n
+beans,Abba Gamaram,2025,"(0, 1, 0)","(0, 0, 0, 12)",t
+beans,Abba Gamaram,2026,"(1, 1, 1)","(0, 0, 0, 12)",n
+beans,Potiskum,2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Potiskum,2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Potiskum,2021,"(0, 1, 0)","(0, 0, 1, 12)",n
+beans,Potiskum,2022,"(0, 1, 0)","(0, 0, 1, 12)",n
+beans,Potiskum,2023,"(0, 1, 0)","(0, 0, 1, 12)",n
+beans,Potiskum,2024,"(0, 1, 0)","(0, 0, 1, 12)",n
+beans,Potiskum,2025,"(0, 1, 0)","(0, 0, 1, 12)",n
+beans,Potiskum,2026,"(0, 1, 0)","(0, 0, 1, 12)",n
+beans,Monday,2019,"(0, 1, 1)","(0, 0, 0, 12)",n
+beans,Monday,2020,"(1, 1, 0)","(0, 0, 0, 12)",n
+beans,Monday,2021,"(1, 1, 0)","(0, 0, 0, 12)",n
+beans,Monday,2022,"(1, 1, 0)","(0, 0, 0, 12)",n
+beans,Monday,2023,"(1, 1, 0)","(0, 0, 0, 12)",n
+beans,Monday,2024,"(0, 1, 0)","(0, 0, 0, 12)",t
+beans,Monday,2025,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Monday,2026,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Gujba (Buni Yadi),2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Gujba (Buni Yadi),2020,"(0, 1, 1)","(0, 0, 0, 12)",n
+beans,Gujba (Buni Yadi),2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Gujba (Buni Yadi),2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Gujba (Buni Yadi),2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Gujba (Buni Yadi),2024,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Gujba (Buni Yadi),2025,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Gujba (Buni Yadi),2026,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Tashan Bama,2019,"(0, 1, 1)","(0, 0, 0, 12)",n
+beans,Tashan Bama,2020,"(0, 1, 1)","(0, 0, 0, 12)",n
+beans,Tashan Bama,2021,"(0, 1, 1)","(0, 0, 0, 12)",n
+beans,Tashan Bama,2022,"(0, 1, 1)","(0, 0, 0, 12)",n
+beans,Tashan Bama,2023,"(0, 1, 1)","(0, 0, 0, 12)",n
+beans,Tashan Bama,2024,"(0, 1, 0)","(1, 0, 0, 12)",n
+beans,Tashan Bama,2025,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Tashan Bama,2026,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Gombe,2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Gombe,2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Gombe,2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Gombe,2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Gombe,2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Gombe,2024,"(0, 1, 0)","(0, 0, 0, 12)",t
+garri,Gombe,2025,"(0, 1, 0)","(0, 0, 0, 12)",t
+garri,Gombe,2026,"(1, 1, 1)","(0, 0, 0, 12)",n
+beans,Yusufari,2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Yusufari,2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Yusufari,2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Yusufari,2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Yusufari,2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Yusufari,2024,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Yusufari,2025,"(0, 1, 0)","(0, 0, 0, 12)",n
+beans,Yusufari,2026,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Abuja,2019,"(0, 1, 0)","(0, 0, 0, 12)",t
+garri,Abuja,2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Abuja,2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Abuja,2022,"(1, 1, 1)","(0, 0, 0, 12)",n
+garri,Abuja,2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Abuja,2024,"(0, 1, 0)","(0, 0, 0, 12)",t
+garri,Abuja,2025,"(0, 1, 0)","(0, 0, 0, 12)",t
+garri,Abuja,2026,"(1, 1, 1)","(0, 0, 0, 12)",n
+garri,Giwa,2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Giwa,2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Giwa,2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Giwa,2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Giwa,2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Giwa,2024,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Giwa,2025,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Giwa,2026,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Kano,2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Kano,2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Kano,2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Kano,2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Kano,2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Kano,2024,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Kano,2025,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Kano,2026,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Ibadan,2019,"(0, 1, 0)","(1, 0, 0, 12)",n
+garri,Ibadan,2020,"(0, 1, 0)","(1, 0, 0, 12)",n
+garri,Ibadan,2021,"(0, 1, 0)","(1, 0, 0, 12)",n
+garri,Ibadan,2022,"(0, 1, 0)","(1, 0, 0, 12)",n
+garri,Ibadan,2023,"(0, 1, 0)","(1, 0, 0, 12)",n
+garri,Ibadan,2024,"(0, 1, 0)","(1, 0, 0, 12)",n
+garri,Ibadan,2025,"(0, 1, 0)","(1, 0, 0, 12)",n
+garri,Ibadan,2026,"(1, 1, 0)","(1, 0, 0, 12)",n
+garri,Lagos,2019,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,Lagos,2020,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,Lagos,2021,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,Lagos,2022,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,Lagos,2023,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,Lagos,2024,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,Lagos,2025,"(1, 1, 0)","(0, 0, 0, 12)",t
+garri,Lagos,2026,"(1, 1, 0)","(0, 0, 0, 12)",t
+garri,Kaura Namoda,2019,"(0, 1, 1)","(0, 0, 0, 12)",n
+garri,Kaura Namoda,2020,"(0, 1, 1)","(0, 0, 0, 12)",n
+garri,Kaura Namoda,2021,"(0, 1, 1)","(0, 0, 0, 12)",n
+garri,Kaura Namoda,2022,"(0, 1, 1)","(0, 0, 0, 12)",n
+garri,Kaura Namoda,2023,"(0, 1, 1)","(0, 0, 0, 12)",n
+garri,Kaura Namoda,2024,"(0, 1, 1)","(0, 0, 0, 12)",t
+garri,Kaura Namoda,2025,"(0, 1, 1)","(0, 0, 0, 12)",t
+garri,Kaura Namoda,2026,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,North Central,2019,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,North Central,2020,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,North Central,2021,"(1, 1, 0)","(0, 0, 1, 12)",n
+garri,North Central,2022,"(1, 1, 0)","(0, 0, 1, 12)",n
+garri,North Central,2023,"(1, 1, 1)","(0, 0, 1, 12)",n
+garri,North Central,2024,"(1, 1, 1)","(0, 0, 1, 12)",n
+garri,North Central,2025,"(1, 1, 0)","(0, 0, 0, 12)",t
+garri,North Central,2026,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,North West,2019,"(0, 1, 1)","(0, 0, 0, 12)",n
+garri,North West,2020,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,North West,2021,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,North West,2022,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,North West,2023,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,North West,2024,"(1, 1, 0)","(0, 0, 0, 12)",t
+garri,North West,2025,"(0, 1, 0)","(0, 0, 0, 12)",t
+garri,North West,2026,"(1, 1, 1)","(0, 0, 0, 12)",n
+garri,Monday,2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Monday,2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Monday,2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Monday,2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Monday,2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Monday,2024,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,Monday,2025,"(0, 1, 0)","(0, 0, 0, 12)",t
+garri,Monday,2026,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,South East,2019,"(0, 1, 0)","(0, 0, 0, 12)",t
+garri,South East,2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,South East,2021,"(1, 1, 1)","(0, 0, 0, 12)",n
+garri,South East,2022,"(1, 1, 1)","(0, 0, 0, 12)",n
+garri,South East,2023,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,South East,2024,"(1, 1, 1)","(0, 0, 0, 12)",n
+garri,South East,2025,"(1, 1, 1)","(0, 0, 0, 12)",t
+garri,South East,2026,"(1, 1, 1)","(0, 0, 0, 12)",n
+garri,South West,2019,"(0, 1, 1)","(0, 0, 0, 12)",n
+garri,South West,2020,"(0, 1, 1)","(0, 0, 0, 12)",n
+garri,South West,2021,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,South West,2022,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,South West,2023,"(1, 1, 0)","(0, 0, 0, 12)",n
+garri,South West,2024,"(1, 1, 0)","(0, 0, 0, 12)",t
+garri,South West,2025,"(1, 1, 0)","(0, 0, 0, 12)",t
+garri,South West,2026,"(1, 1, 1)","(0, 0, 0, 12)",n
+garri,South South,2019,"(0, 1, 0)","(1, 0, 0, 12)",t
+garri,South South,2020,"(0, 1, 0)","(1, 0, 0, 12)",t
+garri,South South,2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,South South,2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,South South,2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+garri,South South,2024,"(0, 1, 0)","(0, 0, 0, 12)",t
+garri,South South,2025,"(0, 1, 0)","(0, 0, 0, 12)",t
+garri,South South,2026,"(1, 1, 1)","(0, 0, 0, 12)",n
+maize,Abuja,2019,"(0, 1, 1)","(0, 0, 0, 12)",n
+maize,Abuja,2020,"(0, 1, 1)","(0, 0, 0, 12)",n
+maize,Abuja,2021,"(1, 1, 0)","(0, 0, 1, 12)",n
+maize,Abuja,2022,"(1, 1, 0)","(0, 0, 0, 12)",t
+maize,Abuja,2023,"(1, 1, 0)","(0, 0, 1, 12)",t
+maize,Abuja,2024,"(1, 1, 0)","(0, 0, 1, 12)",t
+maize,Abuja,2025,"(0, 1, 0)","(1, 0, 0, 12)",t
+maize,Abuja,2026,"(1, 1, 1)","(0, 0, 1, 12)",n
+maize,Giwa,2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,Giwa,2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,Giwa,2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,Giwa,2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,Giwa,2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,Giwa,2024,"(0, 1, 0)","(0, 0, 0, 12)",t
+maize,Giwa,2025,"(0, 1, 0)","(0, 0, 0, 12)",t
+maize,Giwa,2026,"(0, 1, 0)","(0, 0, 0, 12)",t
+maize,Gombe,2019,"(0, 1, 1)","(0, 0, 1, 12)",t
+maize,Gombe,2020,"(0, 1, 1)","(0, 0, 0, 12)",t
+maize,Gombe,2021,"(1, 1, 0)","(0, 0, 1, 12)",n
+maize,Gombe,2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,Gombe,2023,"(1, 1, 0)","(0, 0, 0, 12)",t
+maize,Gombe,2024,"(0, 1, 0)","(0, 0, 1, 12)",t
+maize,Gombe,2025,"(0, 1, 0)","(1, 0, 0, 12)",t
+maize,Gombe,2026,"(0, 1, 0)","(1, 0, 0, 12)",t
+maize,Kano,2019,"(0, 1, 0)","(1, 0, 0, 12)",n
+maize,Kano,2020,"(0, 1, 0)","(1, 0, 0, 12)",n
+maize,Kano,2021,"(0, 1, 0)","(1, 0, 0, 12)",n
+maize,Kano,2022,"(0, 1, 0)","(0, 0, 1, 12)",n
+maize,Kano,2023,"(0, 1, 0)","(0, 0, 1, 12)",n
+maize,Kano,2024,"(0, 1, 0)","(0, 0, 1, 12)",t
+maize,Kano,2025,"(0, 1, 1)","(0, 0, 0, 12)",t
+maize,Kano,2026,"(1, 1, 0)","(0, 0, 0, 12)",n
+maize,Ibadan,2019,"(0, 1, 0)","(1, 0, 0, 12)",n
+maize,Ibadan,2020,"(0, 1, 0)","(1, 0, 0, 12)",n
+maize,Ibadan,2021,"(0, 1, 0)","(1, 0, 0, 12)",n
+maize,Ibadan,2022,"(0, 1, 0)","(1, 0, 0, 12)",n
+maize,Ibadan,2023,"(0, 1, 0)","(1, 0, 0, 12)",n
+maize,Ibadan,2024,"(0, 1, 0)","(1, 0, 0, 12)",n
+maize,Ibadan,2025,"(0, 1, 0)","(1, 0, 0, 12)",n
+maize,Ibadan,2026,"(0, 1, 0)","(1, 0, 0, 12)",n
+maize,Kaura Namoda,2019,"(0, 1, 0)","(0, 0, 1, 12)",n
+maize,Kaura Namoda,2020,"(0, 1, 0)","(0, 0, 1, 12)",n
+maize,Kaura Namoda,2021,"(0, 1, 0)","(0, 0, 1, 12)",n
+maize,Kaura Namoda,2022,"(0, 1, 0)","(0, 0, 1, 12)",n
+maize,Kaura Namoda,2023,"(0, 1, 0)","(0, 0, 1, 12)",n
+maize,Kaura Namoda,2024,"(0, 1, 0)","(1, 0, 0, 12)",t
+maize,Kaura Namoda,2025,"(0, 1, 1)","(0, 0, 1, 12)",n
+maize,Kaura Namoda,2026,"(0, 1, 1)","(0, 0, 1, 12)",n
+maize,North Central,2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,North Central,2020,"(0, 1, 1)","(0, 0, 1, 12)",t
+maize,North Central,2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,North Central,2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,North Central,2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,North Central,2024,"(0, 1, 0)","(0, 0, 0, 12)",t
+maize,North Central,2025,"(0, 1, 0)","(0, 0, 0, 12)",t
+maize,North Central,2026,"(1, 1, 0)","(0, 0, 0, 12)",n
+maize,North West,2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,North West,2020,"(1, 1, 0)","(0, 0, 0, 12)",n
+maize,North West,2021,"(1, 1, 0)","(0, 0, 0, 12)",n
+maize,North West,2022,"(1, 1, 0)","(0, 0, 0, 12)",t
+maize,North West,2023,"(1, 1, 0)","(0, 0, 0, 12)",t
+maize,North West,2024,"(0, 1, 0)","(0, 0, 0, 12)",t
+maize,North West,2025,"(0, 1, 0)","(0, 0, 0, 12)",t
+maize,North West,2026,"(0, 1, 0)","(0, 0, 0, 12)",t
+maize,Lagos,2019,"(0, 1, 1)","(0, 0, 0, 12)",n
+maize,Lagos,2020,"(0, 1, 1)","(0, 0, 0, 12)",n
+maize,Lagos,2021,"(0, 1, 1)","(0, 0, 0, 12)",n
+maize,Lagos,2022,"(0, 1, 1)","(0, 0, 0, 12)",n
+maize,Lagos,2023,"(0, 1, 1)","(0, 0, 0, 12)",n
+maize,Lagos,2024,"(0, 1, 1)","(0, 0, 0, 12)",n
+maize,Lagos,2025,"(0, 1, 1)","(0, 0, 0, 12)",t
+maize,Lagos,2026,"(0, 1, 1)","(0, 0, 0, 12)",t
+maize,Monday,2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,Monday,2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,Monday,2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,Monday,2022,"(0, 1, 0)","(0, 0, 0, 12)",t
+maize,Monday,2023,"(0, 1, 1)","(0, 0, 0, 12)",n
+maize,Monday,2024,"(0, 1, 1)","(0, 0, 0, 12)",t
+maize,Monday,2025,"(0, 1, 1)","(1, 0, 0, 12)",t
+maize,Monday,2026,"(1, 1, 0)","(1, 0, 0, 12)",n
+maize,South East,2019,"(0, 1, 1)","(0, 0, 0, 12)",t
+maize,South East,2020,"(0, 1, 1)","(0, 0, 0, 12)",n
+maize,South East,2021,"(0, 1, 1)","(0, 0, 0, 12)",t
+maize,South East,2022,"(0, 1, 1)","(0, 0, 0, 12)",t
+maize,South East,2023,"(0, 1, 1)","(0, 0, 0, 12)",t
+maize,South East,2024,"(0, 1, 0)","(0, 0, 0, 12)",t
+maize,South East,2025,"(0, 1, 0)","(0, 0, 0, 12)",t
+maize,South East,2026,"(1, 1, 1)","(0, 0, 0, 12)",n
+maize,South South,2019,"(0, 1, 1)","(0, 0, 0, 12)",n
+maize,South South,2020,"(0, 1, 1)","(0, 0, 0, 12)",n
+maize,South South,2021,"(0, 1, 1)","(0, 0, 0, 12)",t
+maize,South South,2022,"(0, 1, 1)","(0, 0, 0, 12)",t
+maize,South South,2023,"(0, 1, 1)","(0, 0, 0, 12)",t
+maize,South South,2024,"(0, 1, 1)","(0, 0, 0, 12)",t
+maize,South South,2025,"(0, 1, 0)","(0, 0, 0, 12)",t
+maize,South South,2026,"(1, 1, 1)","(0, 0, 0, 12)",n
+rice,Bade (Gashua),2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Bade (Gashua),2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Bade (Gashua),2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Bade (Gashua),2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Bade (Gashua),2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Bade (Gashua),2024,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Bade (Gashua),2025,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Bade (Gashua),2026,"(0, 1, 1)","(0, 0, 0, 12)",n
+maize,South West,2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,South West,2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,South West,2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,South West,2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+maize,South West,2023,"(0, 1, 0)","(0, 0, 0, 12)",t
+maize,South West,2024,"(0, 1, 0)","(0, 0, 0, 12)",t
+maize,South West,2025,"(0, 1, 0)","(0, 0, 0, 12)",t
+maize,South West,2026,"(0, 1, 0)","(0, 0, 0, 12)",t
+rice,Geidam,2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Geidam,2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Geidam,2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Geidam,2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Geidam,2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Geidam,2024,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Geidam,2025,"(0, 1, 0)","(0, 0, 0, 12)",t
+rice,Geidam,2026,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Gujba (Buni Yadi),2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Gujba (Buni Yadi),2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Gujba (Buni Yadi),2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Gujba (Buni Yadi),2022,"(0, 1, 0)","(0, 0, 1, 12)",n
+rice,Gujba (Buni Yadi),2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Gujba (Buni Yadi),2024,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Gujba (Buni Yadi),2025,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Gujba (Buni Yadi),2026,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Potiskum,2019,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Potiskum,2020,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Potiskum,2021,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Potiskum,2022,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Potiskum,2023,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Potiskum,2024,"(0, 1, 0)","(0, 0, 0, 12)",t
+rice,Potiskum,2025,"(0, 1, 0)","(0, 0, 0, 12)",t
+rice,Potiskum,2026,"(0, 1, 0)","(0, 0, 0, 12)",n
+rice,Monday,2019,"(0, 1, 1)","(0, 0, 0, 12)",n
+rice,Monday,2020,"(0, 1, 1)","(0, 0, 0, 12)",n
+rice,Monday,2021,"(0, 1, 1)","(0, 0, 0, 12)",n
+rice,Monday,2022,"(0, 1, 1)","(0, 0, 0, 12)",n
+rice,Monday,2023,"(0, 1, 1)","(0, 0, 0, 12)",t
+rice,Monday,2024,"(1, 1, 0)","(0, 0, 0, 12)",t
+rice,Monday,2025,"(0, 1, 1)","(0, 0, 0, 12)",t
+rice,Monday,2026,"(1, 1, 0)","(0, 0, 0, 12)",t
+yam,Abba Gamaram,2019,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Abba Gamaram,2020,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Abba Gamaram,2021,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Abba Gamaram,2022,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Abba Gamaram,2023,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Abba Gamaram,2024,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Abba Gamaram,2025,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Abba Gamaram,2026,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Custom,2019,"(1, 1, 0)","(1, 0, 0, 12)",n
+yam,Custom,2020,"(1, 1, 0)","(1, 0, 0, 12)",n
+yam,Custom,2021,"(1, 1, 0)","(1, 0, 0, 12)",n
+yam,Custom,2022,"(0, 1, 1)","(1, 0, 0, 12)",n
+yam,Custom,2023,"(1, 1, 0)","(1, 0, 0, 12)",n
+yam,Custom,2024,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Custom,2025,"(1, 1, 0)","(1, 0, 0, 12)",n
+yam,Custom,2026,"(1, 1, 0)","(0, 0, 1, 12)",n
+yam,Geidam,2019,"(1, 1, 1)","(0, 0, 0, 12)",n
+yam,Geidam,2020,"(1, 1, 1)","(0, 0, 0, 12)",n
+yam,Geidam,2021,"(1, 1, 1)","(0, 0, 0, 12)",n
+yam,Geidam,2022,"(0, 1, 1)","(0, 0, 0, 12)",n
+yam,Geidam,2023,"(0, 1, 1)","(0, 0, 0, 12)",n
+yam,Geidam,2024,"(0, 1, 1)","(0, 0, 0, 12)",t
+yam,Geidam,2025,"(0, 1, 1)","(0, 0, 0, 12)",t
+yam,Geidam,2026,"(0, 1, 1)","(0, 0, 0, 12)",n
+yam,Bade (Gashua),2019,"(0, 1, 1)","(0, 0, 0, 12)",n
+yam,Bade (Gashua),2020,"(0, 1, 1)","(0, 0, 0, 12)",n
+yam,Bade (Gashua),2021,"(1, 1, 1)","(0, 0, 1, 12)",n
+yam,Bade (Gashua),2022,"(1, 1, 1)","(0, 0, 1, 12)",n
+yam,Bade (Gashua),2023,"(1, 1, 1)","(0, 0, 1, 12)",n
+yam,Bade (Gashua),2024,"(1, 1, 1)","(0, 0, 1, 12)",t
+yam,Bade (Gashua),2025,"(0, 1, 1)","(1, 0, 0, 12)",t
+yam,Bade (Gashua),2026,"(0, 1, 1)","(0, 0, 1, 12)",n
+yam,Monday,2019,"(0, 1, 0)","(0, 0, 1, 12)",n
+yam,Monday,2020,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Monday,2021,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Monday,2022,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Monday,2023,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Monday,2024,"(1, 1, 0)","(0, 0, 0, 12)",t
+yam,Monday,2025,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Monday,2026,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Gujba (Buni Yadi),2019,"(0, 1, 1)","(0, 0, 0, 12)",n
+yam,Gujba (Buni Yadi),2020,"(0, 1, 1)","(0, 0, 0, 12)",n
+yam,Gujba (Buni Yadi),2021,"(0, 1, 1)","(0, 0, 0, 12)",n
+yam,Gujba (Buni Yadi),2022,"(0, 1, 1)","(0, 0, 0, 12)",n
+yam,Gujba (Buni Yadi),2023,"(0, 1, 1)","(1, 0, 0, 12)",n
+yam,Gujba (Buni Yadi),2024,"(1, 1, 1)","(0, 0, 0, 12)",t
+yam,Gujba (Buni Yadi),2025,"(0, 1, 1)","(0, 0, 0, 12)",t
+yam,Gujba (Buni Yadi),2026,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Tashan Bama,2019,"(0, 1, 1)","(0, 0, 1, 12)",t
+yam,Tashan Bama,2020,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Tashan Bama,2021,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Tashan Bama,2022,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Tashan Bama,2023,"(1, 1, 0)","(0, 0, 0, 12)",n
+yam,Tashan Bama,2024,"(0, 1, 1)","(1, 0, 0, 12)",t
+yam,Tashan Bama,2025,"(0, 1, 1)","(1, 0, 0, 12)",n
+yam,Tashan Bama,2026,"(0, 1, 1)","(1, 0, 0, 12)",n
+yam,Potiskum,2019,"(0, 1, 1)","(0, 0, 0, 12)",n
+yam,Potiskum,2020,"(1, 1, 1)","(0, 0, 0, 12)",n
+yam,Potiskum,2021,"(1, 1, 1)","(0, 0, 0, 12)",n
+yam,Potiskum,2022,"(1, 1, 1)","(0, 0, 0, 12)",t
+yam,Potiskum,2023,"(1, 1, 1)","(1, 0, 0, 12)",n
+yam,Potiskum,2024,"(1, 1, 1)","(1, 0, 0, 12)",t
+yam,Potiskum,2025,"(1, 1, 1)","(0, 0, 0, 12)",t
+yam,Potiskum,2026,"(1, 1, 1)","(0, 0, 1, 12)",t

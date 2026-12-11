@@ -1,0 +1,6 @@
+commodity,source_column,source,unit_kg,note
+rice,rice,WFP,2.8,rice type (local/imported) not stated in source
+maize,maize_fao,FAO,1.0,
+beans,beans,WFP,2.5,
+garri,gari_fao,FAO,1.0,
+yam,yam,WFP,2.5,

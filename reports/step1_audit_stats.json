@@ -1,0 +1,169 @@
+{
+ "rows": 17686,
+ "markets": 74,
+ "dates": [
+  "2007-01-01",
+  "2026-11-01",
+  239
+ ],
+ "duplicates": 0,
+ "spatially_interpolated": {
+  "0": 17686
+ },
+ "currency": [
+  "NGN"
+ ],
+ "products": {
+  "rice": {
+   "observed": 2706,
+   "obs_pct": 15.3,
+   "markets_with_obs": 64,
+   "first_obs": "2014-05-01",
+   "last_obs": "2026-11-01",
+   "obs_equals_close": 2364,
+   "outliers": 50,
+   "gap_months": 779,
+   "share_closer_to_interp": 0.6,
+   "eligible_markets": [
+    "Bade (Gashua)",
+    "Geidam",
+    "Gujba (Buni Yadi)",
+    "Monday",
+    "Potiskum"
+   ],
+   "eligible_aggregates": []
+  },
+  "rice_fao": {
+   "observed": 1711,
+   "obs_pct": 9.7,
+   "markets_with_obs": 13,
+   "first_obs": "2009-05-01",
+   "last_obs": "2026-09-01",
+   "obs_equals_close": 1529,
+   "outliers": 7,
+   "gap_months": 99,
+   "share_closer_to_interp": 0.66,
+   "eligible_markets": [
+    "Gombe"
+   ],
+   "eligible_aggregates": [
+    "Abuja",
+    "North Central",
+    "North West",
+    "South East",
+    "South South",
+    "South West"
+   ]
+  },
+  "maize_fao": {
+   "observed": 1886,
+   "obs_pct": 10.7,
+   "markets_with_obs": 13,
+   "first_obs": "2007-01-01",
+   "last_obs": "2026-09-01",
+   "obs_equals_close": 1669,
+   "outliers": 8,
+   "gap_months": 97,
+   "share_closer_to_interp": 0.53,
+   "eligible_markets": [
+    "Gombe"
+   ],
+   "eligible_aggregates": [
+    "Abuja",
+    "North Central",
+    "North West",
+    "South East",
+    "South South",
+    "South West"
+   ]
+  },
+  "maize_flour": {
+   "observed": 2221,
+   "obs_pct": 12.6,
+   "markets_with_obs": 51,
+   "first_obs": "2016-01-01",
+   "last_obs": "2026-11-01",
+   "obs_equals_close": 1931,
+   "outliers": 99,
+   "gap_months": 517,
+   "share_closer_to_interp": 0.7,
+   "eligible_markets": [
+    "Abba Gamaram",
+    "Bade (Gashua)",
+    "Geidam",
+    "Gujba (Buni Yadi)",
+    "Monday",
+    "Potiskum",
+    "Tashan Bama"
+   ],
+   "eligible_aggregates": []
+  },
+  "beans": {
+   "observed": 2263,
+   "obs_pct": 12.8,
+   "markets_with_obs": 51,
+   "first_obs": "2016-01-01",
+   "last_obs": "2026-11-01",
+   "obs_equals_close": 1923,
+   "outliers": 116,
+   "gap_months": 505,
+   "share_closer_to_interp": 0.72,
+   "eligible_markets": [
+    "Abba Gamaram",
+    "Bade (Gashua)",
+    "Custom",
+    "Geidam",
+    "Gujba (Buni Yadi)",
+    "Monday",
+    "Potiskum",
+    "Tashan Bama",
+    "Yusufari"
+   ],
+   "eligible_aggregates": []
+  },
+  "gari_fao": {
+   "observed": 1823,
+   "obs_pct": 10.3,
+   "markets_with_obs": 13,
+   "first_obs": "2007-01-01",
+   "last_obs": "2026-09-01",
+   "obs_equals_close": 1619,
+   "outliers": 8,
+   "gap_months": 97,
+   "share_closer_to_interp": 0.43,
+   "eligible_markets": [
+    "Gombe"
+   ],
+   "eligible_aggregates": [
+    "Abuja",
+    "North Central",
+    "North West",
+    "South East",
+    "South South",
+    "South West"
+   ]
+  },
+  "yam": {
+   "observed": 3352,
+   "obs_pct": 19.0,
+   "markets_with_obs": 65,
+   "first_obs": "2014-07-01",
+   "last_obs": "2026-11-01",
+   "obs_equals_close": 2863,
+   "outliers": 133,
+   "gap_months": 618,
+   "share_closer_to_interp": 0.67,
+   "eligible_markets": [
+    "Abba Gamaram",
+    "Bade (Gashua)",
+    "Custom",
+    "Geidam",
+    "Gujba (Buni Yadi)",
+    "Monday",
+    "Potiskum",
+    "Tashan Bama"
+   ],
+   "eligible_aggregates": []
+  }
+ }
+}

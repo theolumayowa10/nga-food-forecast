@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+reports/.sarima_cache/
+reports/.step4_cache.pkl
+# Raw data is not committed by default: see data/README.md
+data/raw/*
+!data/raw/.gitkeep

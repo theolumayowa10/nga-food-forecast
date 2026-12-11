@@ -1,0 +1,49 @@
+commodity,mkt_name,level
+beans,Abba Gamaram,market
+beans,Bade (Gashua),market
+beans,Custom,market
+beans,Geidam,market
+beans,Gujba (Buni Yadi),market
+beans,Monday,market
+beans,Potiskum,market
+beans,Tashan Bama,market
+beans,Yusufari,market
+garri,Abuja,aggregate
+garri,Giwa,market
+garri,Gombe,market
+garri,Ibadan,market
+garri,Kano,market
+garri,Kaura Namoda,market
+garri,Lagos,market
+garri,Monday,market
+garri,North Central,aggregate
+garri,North West,aggregate
+garri,South East,aggregate
+garri,South South,aggregate
+garri,South West,aggregate
+maize,Abuja,aggregate
+maize,Giwa,market
+maize,Gombe,market
+maize,Ibadan,market
+maize,Kano,market
+maize,Kaura Namoda,market
+maize,Lagos,market
+maize,Monday,market
+maize,North Central,aggregate
+maize,North West,aggregate
+maize,South East,aggregate
+maize,South South,aggregate
+maize,South West,aggregate
+rice,Bade (Gashua),market
+rice,Geidam,market
+rice,Gujba (Buni Yadi),market
+rice,Monday,market
+rice,Potiskum,market
+yam,Abba Gamaram,market
+yam,Bade (Gashua),market
+yam,Custom,market
+yam,Geidam,market
+yam,Gujba (Buni Yadi),market
+yam,Monday,market
+yam,Potiskum,market
+yam,Tashan Bama,market

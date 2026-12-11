@@ -1,0 +1,75 @@
+market,adm1_name,adm2_name,lat,lon,is_aggregate,evaluated_commodities
+Aba,Abia,Oboma Ngwa,5.15,7.36,False,
+Abba Gamaram,Borno,Konduga,11.86,13.15,False,"beans, yam"
+Abuja,National Average,Abuja,9.0579,7.4951,True,"garri, maize"
+Bade (Gashua),Yobe,Karasuwa,12.87,11.04,False,"beans, rice, yam"
+Baga Road,Borno,Konduga,11.87,13.12,False,
+Bama,Borno,Konduga,11.52,13.69,False,
+Banki,Borno,Konduga,11.54,13.7,False,
+Bayantasha,Yobe,Damaturu,11.75,11.96,False,
+Biriri,Yobe,Tarmuwa,12.15,11.76,False,
+Biu,Borno,Biu,10.61,12.19,False,
+Bolori Stores,Borno,Konduga,11.85,13.14,False,
+Budum,Borno,Maiduguri,11.85,13.16,False,
+Bullunkutu,Borno,Konduga,11.83,13.09,False,
+Bursari,Yobe,Borsari,12.5,11.5,False,
+Custom,Borno,Maiduguri,11.85,13.17,False,"beans, yam"
+Damagum,Yobe,Fune,11.68,11.34,False,
+Damassack (CBM),Borno,Mobbar,13.01,12.56,False,
+Damaturu,Yobe,Damaturu,11.74,11.96,False,
+Damaturu (Sunday Market),Yobe,Damaturu,11.74,11.97,False,
+Damboa,Borno,Damboa,11.16,12.76,False,
+Dandume,Katsina,Dandume,11.42,7.2,False,
+Dawanau,Kano,Dawakin Tofa,12.09,8.43,False,
+Dikwa Central,Borno,Mafa,12.04,13.91,False,
+Gajiram,Borno,Nganzai,12.49,13.21,False,
+Gamboru,Borno,Maiduguri,11.85,13.18,False,
+Geidam,Yobe,Geidam,12.89,11.92,False,"beans, rice, yam"
+Giwa,Kaduna,Giwa,11.28,7.42,False,"garri, maize"
+Gombe,Gombe,Akko,10.28,11.17,False,"garri, maize"
+Gombi,Adamawa,Girie,10.17,12.74,False,
+Gujba (Buni Yadi),Yobe,Gujba,11.29,12.0,False,"beans, rice, yam"
+Gujungu,Jigawa,Kaugama,12.36,9.58,False,
+Gulani (Tettaba),Yobe,Gulani,10.81,11.73,False,
+Gwandu,Kebbi,Gwandu,12.49,4.64,False,
+Gwoza Central,Borno,Gwoza,11.09,13.7,False,
+Ibadan,Oyo,Ibadan North,7.4,3.92,False,"garri, maize"
+Illela (CBM),Sokoto,Gada,13.64,5.28,False,
+Jakusko,Yobe,Jakusko,12.2,10.88,False,
+Jimeta Grain,Adamawa,Demsa,9.28,12.4,False,
+Kano,Kano State (1),Kano,12.0,8.53,False,"garri, maize"
+Kashuwan Shanu,Borno,Maiduguri,11.86,13.19,False,
+Kaura Namoda,Zamfara,Kaura Namoda,12.6,6.59,False,"garri, maize"
+Konduga,Borno,Konduga,11.66,13.42,False,
+Kusawam Shanu,Borno,Maiduguri,11.86,13.18,False,
+Lagos,Lagos,Kosofe,6.61,3.4,False,"garri, maize"
+Machina Central,Yobe,Machina,12.92,9.9,False,
+Madagali,Adamawa,Madagali,10.89,13.63,False,
+Mafa,Borno,Mafa,11.92,13.6,False,
+Magumeri Central,Borno,Magumeri,12.11,12.83,False,
+Mai Adoua (CBM),Katsina,Mai'Adua,13.18,8.23,False,
+Maiduguri,Borno,Maiduguri,11.83,13.15,False,
+Michika,Adamawa,Michika,10.57,13.53,False,
+Monday,Borno,Maiduguri,11.83,13.16,False,"beans, garri, maize, rice, yam"
+Monguno,Borno,Guzamala,12.67,13.62,False,
+Mubi,Adamawa,Hong,10.27,13.26,False,
+Mubi North,Adamawa,Hong,10.38,13.31,False,
+Nangere,Yobe,Nangere,11.86,11.07,False,
+Ngala,Borno,Ngala,12.37,14.22,False,
+Ngalang,Adamawa,Numan,9.46,12.03,False,
+Ngelzarma,Yobe,Fune,11.69,11.62,False,
+Nguru,Yobe,Nguru,12.87,10.45,False,
+North Central,Geopolitical Zone,Abuja,9.0723,7.4913,True,"garri, maize"
+North West,Geopolitical Zone,Kano,12.0001,8.5167,True,"garri, maize"
+Potiskum,Yobe,Potiskum,11.71,11.08,False,"beans, rice, yam"
+Pulka,Borno,Gwoza,11.23,13.78,False,
+Rann,Borno,Kala,12.02,14.49,False,
+Saminaka,Kaduna,Lere,10.42,8.68,False,
+Shani Main Market,Borno,Shani,10.22,12.05,False,
+South East,Geopolitical Zone,South East,6.2758,7.0068,True,"garri, maize"
+South South,Geopolitical Zone,South South,4.9057,7.8537,True,"garri, maize"
+South West,Geopolitical Zone,Lagos,6.4541,3.3947,True,"garri, maize"
+Tashan Bama,Borno,Maiduguri,11.81,13.18,False,"beans, yam"
+Yunusari,Yobe,Yunusari,13.15,11.54,False,
+Yusufari,Yobe,Yusufari,13.06,11.17,False,beans
+Market Average,Market Average,Market Average,,,True,
