@@ -15,6 +15,7 @@ Monthly price forecasts 1, 3 and 6 months ahead for rice, maize, beans, garri an
 - [Reproduce](#reproduce)
 - [Power BI](#power-bi)
 - [Repository layout](#repository-layout)
+- [Licence and data credit](#licence-and-data-credit)
 
 ## Data and the leakage problem
 Source: World Bank Microdata Library, catalogue 4503, Nigeria market-level file version 2026-11-17 (17,686 rows, 74 "markets", Jan 2007 to Nov 2026). See [data/README.md](data/README.md) for download and attribution.
@@ -117,3 +118,8 @@ reports/    result tables (.csv) and figures/
 powerbi/    Power BI-ready tables + data dictionary
 data/       raw data goes in data/raw/ (not committed)
 ```
+
+## Licence and data credit
+Code and write-ups: [MIT licence](LICENSE), by Mayowa ([@theolumayowa10](https://github.com/theolumayowa10)).
+
+Data: the price tables in `reports/` and `powerbi/` are derived from the World Bank's *Monthly food price estimates by product and market, Nigeria* (Andrée, B. P. J., World Bank Microdata Library, catalogue 4503, version 2026-11-17), used under the World Bank's terms of use. The raw file is not included; see [data/README.md](data/README.md). The World Bank is not responsible for this analysis.
