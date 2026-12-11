@@ -120,6 +120,6 @@ data/       raw data goes in data/raw/ (not committed)
 ```
 
 ## Licence and data credit
-Code and write-ups: [MIT licence](LICENSE), by Mayowa ([@theolumayowa10](https://github.com/theolumayowa10)).
+Code and write-ups: [MIT licence](LICENSE), by Mayowa Oluyole ([@theolumayowa10](https://github.com/theolumayowa10)).
 
 Data: the price tables in `reports/` and `powerbi/` are derived from the World Bank's *Monthly food price estimates by product and market, Nigeria* (Andrée, B. P. J., World Bank Microdata Library, catalogue 4503, version 2026-11-17), used under the World Bank's terms of use. The raw file is not included; see [data/README.md](data/README.md). The World Bank is not responsible for this analysis.
