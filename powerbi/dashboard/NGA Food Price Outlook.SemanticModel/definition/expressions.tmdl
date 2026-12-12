@@ -1,0 +1,3 @@
+expression CsvBaseUrl = "https://raw.githubusercontent.com/theolumayowa10/nga-food-forecast/main/powerbi/" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+
+	annotation PBI_ResultType = Text

@@ -1,0 +1,86 @@
+table Metrics
+
+	column commodity
+		dataType: string
+		summarizeBy: none
+		sourceColumn: commodity
+
+	column market
+		dataType: string
+		summarizeBy: none
+		sourceColumn: market
+
+	column level
+		dataType: string
+		summarizeBy: none
+		sourceColumn: level
+
+	column model
+		dataType: string
+		summarizeBy: none
+		sourceColumn: model
+
+	column horizon_months
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: horizon_months
+
+	column n
+		dataType: double
+		summarizeBy: none
+		sourceColumn: n
+
+	column MAE_ngn_per_kg
+		dataType: double
+		summarizeBy: none
+		sourceColumn: MAE_ngn_per_kg
+
+	column MASE
+		dataType: double
+		summarizeBy: none
+		sourceColumn: MASE
+
+	column bias_pct
+		dataType: double
+		summarizeBy: none
+		sourceColumn: bias_pct
+
+	column under10_share
+		dataType: double
+		summarizeBy: none
+		sourceColumn: under10_share
+
+	column events
+		dataType: double
+		summarizeBy: none
+		sourceColumn: events
+
+	column alerts
+		dataType: double
+		summarizeBy: none
+		sourceColumn: alerts
+
+	column precision
+		dataType: double
+		summarizeBy: none
+		sourceColumn: precision
+
+	column recall
+		dataType: double
+		summarizeBy: none
+		sourceColumn: recall
+
+	partition Metrics = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(CsvBaseUrl & "fact_metrics_by_market.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.TransformColumns(Promoted, {}, each if _ = "" then null else _),
+				    Kept = Table.SelectColumns(Blanks, {"commodity", "market", "level", "model", "horizon_months", "n", "MAE_ngn_per_kg", "MASE", "bias_pct", "under10_share", "events", "alerts", "precision", "recall"}),
+				    Typed = Table.TransformColumnTypes(Kept, {{"commodity", type text}, {"market", type text}, {"level", type text}, {"model", type text}, {"horizon_months", Int64.Type}, {"n", type number}, {"MAE_ngn_per_kg", type number}, {"MASE", type number}, {"bias_pct", type number}, {"under10_share", type number}, {"events", type number}, {"alerts", type number}, {"precision", type number}, {"recall", type number}}, "en-US"),
+				    S0 = Table.TransformColumns(Typed, {{"model", each if _ = "Benchmark (naive / naive + seasonal)" then "Benchmark" else if _ = "Switch (GBM if shock signal on)" then "Switch rule" else if _ = "Combination (average)" then "Combination" else _, type text}})
+				in
+				    S0
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,250 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "hero",
+  "position": {
+    "x": 108,
+    "y": 62,
+    "z": 3000,
+    "width": 748,
+    "height": 148,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Hero title"
+                }
+              },
+              "queryRef": "_Measures.Hero title",
+              "nativeQueryRef": "title",
+              "displayName": "title"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Hero subtitle"
+                }
+              },
+              "queryRef": "_Measures.Hero subtitle",
+              "nativeQueryRef": "subtitle",
+              "displayName": "subtitle"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Pill last"
+                }
+              },
+              "queryRef": "_Measures.Pill last",
+              "nativeQueryRef": "pill_last",
+              "displayName": "pill_last"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Pill forecast"
+                }
+              },
+              "queryRef": "_Measures.Pill forecast",
+              "nativeQueryRef": "pill_forecast",
+              "displayName": "pill_forecast"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Pill budget"
+                }
+              },
+              "queryRef": "_Measures.Pill budget",
+              "nativeQueryRef": "pill_budget",
+              "displayName": "pill_budget"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n \"$schema\": \"https://vega.github.io/schema/vega-lite/v5.json\",\n \"width\": 744,\n \"height\": 144,\n \"autosize\": \"none\",\n \"config\": {\n  \"font\": \"Segoe UI\",\n  \"background\": null,\n  \"view\": {\n   \"stroke\": null\n  },\n  \"padding\": 0,\n  \"axis\": {\n   \"labelColor\": \"#8B8AA6\",\n   \"labelFontSize\": 10,\n   \"domain\": false,\n   \"ticks\": false,\n   \"gridColor\": \"#2B2768\",\n   \"gridOpacity\": 0.07,\n   \"labelPadding\": 6,\n   \"title\": null,\n   \"labelFont\": \"Segoe UI\"\n  },\n  \"title\": {\n   \"font\": \"Segoe UI\",\n   \"fontSize\": 14,\n   \"fontWeight\": 700,\n   \"color\": \"#24234A\",\n   \"anchor\": \"start\",\n   \"subtitleFont\": \"Segoe UI\",\n   \"subtitleFontSize\": 11,\n   \"subtitleColor\": \"#8B8AA6\",\n   \"offset\": 10,\n   \"subtitlePadding\": 3\n  },\n  \"text\": {\n   \"font\": \"Segoe UI\"\n  },\n  \"legend\": {\n   \"labelFont\": \"Segoe UI\"\n  }\n },\n \"data\": {\n  \"name\": \"dataset\"\n },\n \"layer\": [\n  {\n   \"mark\": {\n    \"type\": \"text\",\n    \"align\": \"left\",\n    \"baseline\": \"top\",\n    \"fontSize\": 24,\n    \"fontWeight\": 800,\n    \"color\": \"#FFFFFF\",\n    \"limit\": 440\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 28\n    },\n    \"y\": {\n     \"value\": 38\n    },\n    \"text\": {\n     \"field\": \"title\"\n    }\n   }\n  },\n  {\n   \"mark\": {\n    \"type\": \"text\",\n    \"align\": \"left\",\n    \"baseline\": \"top\",\n    \"fontSize\": 12.5,\n    \"color\": \"#FFFFFF\",\n    \"opacity\": 0.95,\n    \"limit\": 440\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 28\n    },\n    \"y\": {\n     \"value\": 72\n    },\n    \"text\": {\n     \"field\": \"subtitle\"\n    }\n   }\n  },\n  {\n   \"mark\": {\n    \"type\": \"rect\",\n    \"cornerRadius\": 8,\n    \"fill\": \"rgba(255,255,255,0.22)\"\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 28\n    },\n    \"x2\": {\n     \"value\": 124\n    },\n    \"y\": {\n     \"value\": 100\n    },\n    \"y2\": {\n     \"value\": 126\n    }\n   }\n  },\n  {\n   \"mark\": {\n    \"type\": \"text\",\n    \"align\": \"center\",\n    \"baseline\": \"middle\",\n    \"fontSize\": 12,\n    \"fontWeight\": 600,\n    \"color\": \"#FFFFFF\"\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 76.0\n    },\n    \"y\": {\n     \"value\": 113\n    },\n    \"text\": {\n     \"field\": \"pill_last\"\n    }\n   }\n  },\n  {\n   \"mark\": {\n    \"type\": \"rect\",\n    \"cornerRadius\": 8,\n    \"fill\": \"rgba(255,255,255,0.22)\"\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 132\n    },\n    \"x2\": {\n     \"value\": 300\n    },\n    \"y\": {\n     \"value\": 100\n    },\n    \"y2\": {\n     \"value\": 126\n    }\n   }\n  },\n  {\n   \"mark\": {\n    \"type\": \"text\",\n    \"align\": \"center\",\n    \"baseline\": \"middle\",\n    \"fontSize\": 12,\n    \"fontWeight\": 600,\n    \"color\": \"#FFFFFF\"\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 216.0\n    },\n    \"y\": {\n     \"value\": 113\n    },\n    \"text\": {\n     \"field\": \"pill_forecast\"\n    }\n   }\n  },\n  {\n   \"mark\": {\n    \"type\": \"rect\",\n    \"cornerRadius\": 8,\n    \"fill\": \"#FFFFFF\"\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 308\n    },\n    \"x2\": {\n     \"value\": 462\n    },\n    \"y\": {\n     \"value\": 100\n    },\n    \"y2\": {\n     \"value\": 126\n    }\n   }\n  },\n  {\n   \"mark\": {\n    \"type\": \"text\",\n    \"align\": \"center\",\n    \"baseline\": \"middle\",\n    \"fontSize\": 12,\n    \"fontWeight\": 600,\n    \"color\": \"#F7931E\"\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 385.0\n    },\n    \"y\": {\n     \"value\": 113\n    },\n    \"text\": {\n     \"field\": \"pill_budget\"\n    }\n   }\n  }\n ]\n}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableHighlight": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "display": [
+        {
+          "properties": {
+            "scrollbarOpacity": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "scrollbarWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,18 @@
+table Calendar
+
+	column Month
+		dataType: dateTime
+		formatString: mmm yyyy
+		summarizeBy: none
+		sourceColumn: Month
+
+	partition Calendar = m
+		mode: import
+		source =
+				let
+				    Months = List.Generate(() => #date(2022, 1, 1), each _ <= #date(2027, 6, 1), each Date.AddMonths(_, 1)),
+				    Source = Table.FromList(Months, Splitter.SplitByNothing(), type table [Month = date])
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

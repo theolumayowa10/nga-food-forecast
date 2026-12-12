@@ -1,0 +1,325 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "markets_paper",
+  "position": {
+    "x": 880,
+    "y": 26,
+    "z": 8000,
+    "width": 374,
+    "height": 448,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "market"
+                }
+              },
+              "queryRef": "Market.market",
+              "nativeQueryRef": "market",
+              "displayName": "market"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market"
+                    }
+                  },
+                  "Property": "adm1_name"
+                }
+              },
+              "queryRef": "Market.adm1_name",
+              "nativeQueryRef": "adm1",
+              "displayName": "adm1"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Last observed"
+                }
+              },
+              "queryRef": "_Measures.Last observed",
+              "nativeQueryRef": "last",
+              "displayName": "last"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Forecast"
+                }
+              },
+              "queryRef": "_Measures.Forecast",
+              "nativeQueryRef": "fc",
+              "displayName": "fc"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Low 80"
+                }
+              },
+              "queryRef": "_Measures.Low 80",
+              "nativeQueryRef": "lo80",
+              "displayName": "lo80"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "High 80"
+                }
+              },
+              "queryRef": "_Measures.High 80",
+              "nativeQueryRef": "hi80",
+              "displayName": "hi80"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Budget on"
+                }
+              },
+              "queryRef": "_Measures.Budget on",
+              "nativeQueryRef": "budget",
+              "displayName": "budget"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Alert flag"
+                }
+              },
+              "queryRef": "_Measures.Alert flag",
+              "nativeQueryRef": "alert",
+              "displayName": "alert"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "GBM change"
+                }
+              },
+              "queryRef": "_Measures.GBM change",
+              "nativeQueryRef": "gbm",
+              "displayName": "gbm"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Markets subtitle"
+                }
+              },
+              "queryRef": "_Measures.Markets subtitle",
+              "nativeQueryRef": "subtitle",
+              "displayName": "subtitle"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n \"$schema\": \"https://vega.github.io/schema/vega-lite/v5.json\",\n \"width\": 370,\n \"height\": 444,\n \"autosize\": \"none\",\n \"config\": {\n  \"font\": \"Segoe UI\",\n  \"background\": null,\n  \"view\": {\n   \"stroke\": null\n  },\n  \"padding\": 0,\n  \"axis\": {\n   \"labelColor\": \"#4F4F48\",\n   \"labelFontSize\": 10,\n   \"domain\": false,\n   \"ticks\": false,\n   \"gridColor\": \"#121210\",\n   \"gridOpacity\": 0.07,\n   \"labelPadding\": 6,\n   \"title\": null,\n   \"labelFont\": \"Segoe UI\"\n  },\n  \"title\": {\n   \"font\": \"Segoe UI\",\n   \"fontSize\": 14,\n   \"fontWeight\": 700,\n   \"color\": \"#121210\",\n   \"anchor\": \"start\",\n   \"subtitleFont\": \"Segoe UI\",\n   \"subtitleFontSize\": 11,\n   \"subtitleColor\": \"#4F4F48\",\n   \"offset\": 10,\n   \"subtitlePadding\": 3\n  },\n  \"text\": {\n   \"font\": \"Segoe UI\"\n  },\n  \"legend\": {\n   \"labelFont\": \"Segoe UI\"\n  }\n },\n \"data\": {\n  \"name\": \"dataset\"\n },\n \"layer\": [\n  {\n   \"mark\": {\n    \"type\": \"text\",\n    \"align\": \"left\",\n    \"baseline\": \"top\",\n    \"fontSize\": 14,\n    \"fontWeight\": 700,\n    \"color\": \"#121210\"\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 14\n    },\n    \"y\": {\n     \"value\": 8\n    },\n    \"text\": {\n     \"value\": \"Markets to watch\"\n    }\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"window\": [\n      {\n       \"op\": \"row_number\",\n       \"as\": \"k\"\n      }\n     ]\n    },\n    {\n     \"filter\": \"datum.k == 1\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"text\",\n    \"align\": \"left\",\n    \"baseline\": \"top\",\n    \"fontSize\": 11,\n    \"color\": \"#4F4F48\"\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 14\n    },\n    \"y\": {\n     \"value\": 28\n    },\n    \"text\": {\n     \"field\": \"subtitle\"\n    }\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"window\": [\n      {\n       \"op\": \"row_number\",\n       \"as\": \"i\"\n      }\n     ],\n     \"sort\": [\n      {\n       \"field\": \"budget\",\n       \"order\": \"descending\"\n      }\n     ]\n    },\n    {\n     \"joinaggregate\": [\n      {\n       \"op\": \"max\",\n       \"field\": \"budget\",\n       \"as\": \"bmax\"\n      },\n      {\n       \"op\": \"sum\",\n       \"field\": \"alert\",\n       \"as\": \"nalerts\"\n      },\n      {\n       \"op\": \"count\",\n       \"as\": \"nrows\"\n      }\n     ]\n    },\n    {\n     \"calculate\": \"62 + (datum.i - 1) * 50\",\n     \"as\": \"y\"\n    },\n    {\n     \"calculate\": \"datum.y + 22\",\n     \"as\": \"yc\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.lo80 / (datum.bmax * 1.04)\",\n     \"as\": \"xl\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.hi80 / (datum.bmax * 1.04)\",\n     \"as\": \"xh\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.fc / (datum.bmax * 1.04)\",\n     \"as\": \"xf\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.last / (datum.bmax * 1.04)\",\n     \"as\": \"xlast\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.budget / (datum.bmax * 1.04)\",\n     \"as\": \"xb\"\n    },\n    {\n     \"calculate\": \"datum.alert == 1 ? ''▲ '' + format(datum.gbm, ''+.0%'') : ''no alert''\",\n     \"as\": \"badge\"\n    },\n    {\n     \"calculate\": \"''₦'' + format(datum.budget, '',.0f'')\",\n     \"as\": \"btxt\"\n    },\n    {\n     \"filter\": \"datum.i == 1\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"rect\",\n    \"cornerRadius\": 6,\n    \"color\": \"#121210\"\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 282\n    },\n    \"x2\": {\n     \"value\": 362\n    },\n    \"y\": {\n     \"value\": 10\n    },\n    \"y2\": {\n     \"value\": 32\n    },\n    \"opacity\": {\n     \"condition\": {\n      \"test\": \"datum.nalerts > 0\",\n      \"value\": 1\n     },\n     \"value\": 0\n    }\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"window\": [\n      {\n       \"op\": \"row_number\",\n       \"as\": \"i\"\n      }\n     ],\n     \"sort\": [\n      {\n       \"field\": \"budget\",\n       \"order\": \"descending\"\n      }\n     ]\n    },\n    {\n     \"joinaggregate\": [\n      {\n       \"op\": \"max\",\n       \"field\": \"budget\",\n       \"as\": \"bmax\"\n      },\n      {\n       \"op\": \"sum\",\n       \"field\": \"alert\",\n       \"as\": \"nalerts\"\n      },\n      {\n       \"op\": \"count\",\n       \"as\": \"nrows\"\n      }\n     ]\n    },\n    {\n     \"calculate\": \"62 + (datum.i - 1) * 50\",\n     \"as\": \"y\"\n    },\n    {\n     \"calculate\": \"datum.y + 22\",\n     \"as\": \"yc\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.lo80 / (datum.bmax * 1.04)\",\n     \"as\": \"xl\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.hi80 / (datum.bmax * 1.04)\",\n     \"as\": \"xh\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.fc / (datum.bmax * 1.04)\",\n     \"as\": \"xf\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.last / (datum.bmax * 1.04)\",\n     \"as\": \"xlast\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.budget / (datum.bmax * 1.04)\",\n     \"as\": \"xb\"\n    },\n    {\n     \"calculate\": \"datum.alert == 1 ? ''▲ '' + format(datum.gbm, ''+.0%'') : ''no alert''\",\n     \"as\": \"badge\"\n    },\n    {\n     \"calculate\": \"''₦'' + format(datum.budget, '',.0f'')\",\n     \"as\": \"btxt\"\n    },\n    {\n     \"filter\": \"datum.i == 1\"\n    },\n    {\n     \"calculate\": \"datum.nalerts == 1 ? '' alert'' : '' alerts''\",\n     \"as\": \"word\"\n    },\n    {\n     \"calculate\": \"datum.nalerts > 0 ? format(datum.nalerts, ''.0f'') + datum.word : ''''\",\n     \"as\": \"lab\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"text\",\n    \"fontSize\": 11,\n    \"fontWeight\": 700,\n    \"color\": \"#F8F7F3\",\n    \"baseline\": \"middle\"\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 322\n    },\n    \"y\": {\n     \"value\": 21\n    },\n    \"text\": {\n     \"field\": \"lab\"\n    }\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"window\": [\n      {\n       \"op\": \"row_number\",\n       \"as\": \"i\"\n      }\n     ],\n     \"sort\": [\n      {\n       \"field\": \"budget\",\n       \"order\": \"descending\"\n      }\n     ]\n    },\n    {\n     \"joinaggregate\": [\n      {\n       \"op\": \"max\",\n       \"field\": \"budget\",\n       \"as\": \"bmax\"\n      },\n      {\n       \"op\": \"sum\",\n       \"field\": \"alert\",\n       \"as\": \"nalerts\"\n      },\n      {\n       \"op\": \"count\",\n       \"as\": \"nrows\"\n      }\n     ]\n    },\n    {\n     \"calculate\": \"62 + (datum.i - 1) * 50\",\n     \"as\": \"y\"\n    },\n    {\n     \"calculate\": \"datum.y + 22\",\n     \"as\": \"yc\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.lo80 / (datum.bmax * 1.04)\",\n     \"as\": \"xl\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.hi80 / (datum.bmax * 1.04)\",\n     \"as\": \"xh\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.fc / (datum.bmax * 1.04)\",\n     \"as\": \"xf\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.last / (datum.bmax * 1.04)\",\n     \"as\": \"xlast\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.budget / (datum.bmax * 1.04)\",\n     \"as\": \"xb\"\n    },\n    {\n     \"calculate\": \"datum.alert == 1 ? ''▲ '' + format(datum.gbm, ''+.0%'') : ''no alert''\",\n     \"as\": \"badge\"\n    },\n    {\n     \"calculate\": \"''₦'' + format(datum.budget, '',.0f'')\",\n     \"as\": \"btxt\"\n    },\n    {\n     \"calculate\": \"datum.y + 44\",\n     \"as\": \"y2\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"rect\",\n    \"cornerRadius\": 10,\n    \"color\": \"#F8F7F3\"\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 4\n    },\n    \"x2\": {\n     \"value\": 370\n    },\n    \"y\": {\n     \"field\": \"y\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    },\n    \"y2\": {\n     \"field\": \"y2\"\n    },\n    \"tooltip\": [\n     {\n      \"field\": \"market\",\n      \"title\": \"Market\"\n     },\n     {\n      \"field\": \"adm1\",\n      \"title\": \"State\"\n     },\n     {\n      \"field\": \"last\",\n      \"format\": \",.0f\",\n      \"title\": \"Last observed ₦/kg\"\n     },\n     {\n      \"field\": \"fc\",\n      \"format\": \",.0f\",\n      \"title\": \"Forecast ₦/kg\"\n     },\n     {\n      \"field\": \"lo80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% low\"\n     },\n     {\n      \"field\": \"hi80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% high\"\n     },\n     {\n      \"field\": \"budget\",\n      \"format\": \",.0f\",\n      \"title\": \"Plan for ₦/kg\"\n     },\n     {\n      \"field\": \"gbm\",\n      \"format\": \"+.0%\",\n      \"title\": \"Gradient boosting expects\"\n     }\n    ]\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"window\": [\n      {\n       \"op\": \"row_number\",\n       \"as\": \"i\"\n      }\n     ],\n     \"sort\": [\n      {\n       \"field\": \"budget\",\n       \"order\": \"descending\"\n      }\n     ]\n    },\n    {\n     \"joinaggregate\": [\n      {\n       \"op\": \"max\",\n       \"field\": \"budget\",\n       \"as\": \"bmax\"\n      },\n      {\n       \"op\": \"sum\",\n       \"field\": \"alert\",\n       \"as\": \"nalerts\"\n      },\n      {\n       \"op\": \"count\",\n       \"as\": \"nrows\"\n      }\n     ]\n    },\n    {\n     \"calculate\": \"62 + (datum.i - 1) * 50\",\n     \"as\": \"y\"\n    },\n    {\n     \"calculate\": \"datum.y + 22\",\n     \"as\": \"yc\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.lo80 / (datum.bmax * 1.04)\",\n     \"as\": \"xl\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.hi80 / (datum.bmax * 1.04)\",\n     \"as\": \"xh\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.fc / (datum.bmax * 1.04)\",\n     \"as\": \"xf\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.last / (datum.bmax * 1.04)\",\n     \"as\": \"xlast\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.budget / (datum.bmax * 1.04)\",\n     \"as\": \"xb\"\n    },\n    {\n     \"calculate\": \"datum.alert == 1 ? ''▲ '' + format(datum.gbm, ''+.0%'') : ''no alert''\",\n     \"as\": \"badge\"\n    },\n    {\n     \"calculate\": \"''₦'' + format(datum.budget, '',.0f'')\",\n     \"as\": \"btxt\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"text\",\n    \"align\": \"left\",\n    \"baseline\": \"bottom\",\n    \"fontSize\": 12,\n    \"fontWeight\": 700,\n    \"color\": \"#121210\",\n    \"limit\": 124\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 18\n    },\n    \"y\": {\n     \"field\": \"yc\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    },\n    \"text\": {\n     \"field\": \"market\"\n    },\n    \"tooltip\": [\n     {\n      \"field\": \"market\",\n      \"title\": \"Market\"\n     },\n     {\n      \"field\": \"adm1\",\n      \"title\": \"State\"\n     },\n     {\n      \"field\": \"last\",\n      \"format\": \",.0f\",\n      \"title\": \"Last observed ₦/kg\"\n     },\n     {\n      \"field\": \"fc\",\n      \"format\": \",.0f\",\n      \"title\": \"Forecast ₦/kg\"\n     },\n     {\n      \"field\": \"lo80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% low\"\n     },\n     {\n      \"field\": \"hi80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% high\"\n     },\n     {\n      \"field\": \"budget\",\n      \"format\": \",.0f\",\n      \"title\": \"Plan for ₦/kg\"\n     },\n     {\n      \"field\": \"gbm\",\n      \"format\": \"+.0%\",\n      \"title\": \"Gradient boosting expects\"\n     }\n    ]\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"window\": [\n      {\n       \"op\": \"row_number\",\n       \"as\": \"i\"\n      }\n     ],\n     \"sort\": [\n      {\n       \"field\": \"budget\",\n       \"order\": \"descending\"\n      }\n     ]\n    },\n    {\n     \"joinaggregate\": [\n      {\n       \"op\": \"max\",\n       \"field\": \"budget\",\n       \"as\": \"bmax\"\n      },\n      {\n       \"op\": \"sum\",\n       \"field\": \"alert\",\n       \"as\": \"nalerts\"\n      },\n      {\n       \"op\": \"count\",\n       \"as\": \"nrows\"\n      }\n     ]\n    },\n    {\n     \"calculate\": \"62 + (datum.i - 1) * 50\",\n     \"as\": \"y\"\n    },\n    {\n     \"calculate\": \"datum.y + 22\",\n     \"as\": \"yc\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.lo80 / (datum.bmax * 1.04)\",\n     \"as\": \"xl\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.hi80 / (datum.bmax * 1.04)\",\n     \"as\": \"xh\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.fc / (datum.bmax * 1.04)\",\n     \"as\": \"xf\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.last / (datum.bmax * 1.04)\",\n     \"as\": \"xlast\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.budget / (datum.bmax * 1.04)\",\n     \"as\": \"xb\"\n    },\n    {\n     \"calculate\": \"datum.alert == 1 ? ''▲ '' + format(datum.gbm, ''+.0%'') : ''no alert''\",\n     \"as\": \"badge\"\n    },\n    {\n     \"calculate\": \"''₦'' + format(datum.budget, '',.0f'')\",\n     \"as\": \"btxt\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"text\",\n    \"align\": \"left\",\n    \"baseline\": \"top\",\n    \"fontSize\": 10,\n    \"color\": \"#4F4F48\",\n    \"dy\": 2\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 18\n    },\n    \"y\": {\n     \"field\": \"yc\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    },\n    \"text\": {\n     \"field\": \"adm1\"\n    }\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"window\": [\n      {\n       \"op\": \"row_number\",\n       \"as\": \"i\"\n      }\n     ],\n     \"sort\": [\n      {\n       \"field\": \"budget\",\n       \"order\": \"descending\"\n      }\n     ]\n    },\n    {\n     \"joinaggregate\": [\n      {\n       \"op\": \"max\",\n       \"field\": \"budget\",\n       \"as\": \"bmax\"\n      },\n      {\n       \"op\": \"sum\",\n       \"field\": \"alert\",\n       \"as\": \"nalerts\"\n      },\n      {\n       \"op\": \"count\",\n       \"as\": \"nrows\"\n      }\n     ]\n    },\n    {\n     \"calculate\": \"62 + (datum.i - 1) * 50\",\n     \"as\": \"y\"\n    },\n    {\n     \"calculate\": \"datum.y + 22\",\n     \"as\": \"yc\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.lo80 / (datum.bmax * 1.04)\",\n     \"as\": \"xl\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.hi80 / (datum.bmax * 1.04)\",\n     \"as\": \"xh\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.fc / (datum.bmax * 1.04)\",\n     \"as\": \"xf\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.last / (datum.bmax * 1.04)\",\n     \"as\": \"xlast\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.budget / (datum.bmax * 1.04)\",\n     \"as\": \"xb\"\n    },\n    {\n     \"calculate\": \"datum.alert == 1 ? ''▲ '' + format(datum.gbm, ''+.0%'') : ''no alert''\",\n     \"as\": \"badge\"\n    },\n    {\n     \"calculate\": \"''₦'' + format(datum.budget, '',.0f'')\",\n     \"as\": \"btxt\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"rule\",\n    \"strokeWidth\": 6,\n    \"strokeCap\": \"round\",\n    \"color\": \"#D8D7D1\"\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 140\n    },\n    \"x2\": {\n     \"value\": 234\n    },\n    \"y\": {\n     \"field\": \"yc\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    }\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"window\": [\n      {\n       \"op\": \"row_number\",\n       \"as\": \"i\"\n      }\n     ],\n     \"sort\": [\n      {\n       \"field\": \"budget\",\n       \"order\": \"descending\"\n      }\n     ]\n    },\n    {\n     \"joinaggregate\": [\n      {\n       \"op\": \"max\",\n       \"field\": \"budget\",\n       \"as\": \"bmax\"\n      },\n      {\n       \"op\": \"sum\",\n       \"field\": \"alert\",\n       \"as\": \"nalerts\"\n      },\n      {\n       \"op\": \"count\",\n       \"as\": \"nrows\"\n      }\n     ]\n    },\n    {\n     \"calculate\": \"62 + (datum.i - 1) * 50\",\n     \"as\": \"y\"\n    },\n    {\n     \"calculate\": \"datum.y + 22\",\n     \"as\": \"yc\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.lo80 / (datum.bmax * 1.04)\",\n     \"as\": \"xl\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.hi80 / (datum.bmax * 1.04)\",\n     \"as\": \"xh\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.fc / (datum.bmax * 1.04)\",\n     \"as\": \"xf\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.last / (datum.bmax * 1.04)\",\n     \"as\": \"xlast\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.budget / (datum.bmax * 1.04)\",\n     \"as\": \"xb\"\n    },\n    {\n     \"calculate\": \"datum.alert == 1 ? ''▲ '' + format(datum.gbm, ''+.0%'') : ''no alert''\",\n     \"as\": \"badge\"\n    },\n    {\n     \"calculate\": \"''₦'' + format(datum.budget, '',.0f'')\",\n     \"as\": \"btxt\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"rule\",\n    \"strokeWidth\": 6,\n    \"strokeCap\": \"round\",\n    \"color\": \"#8D8D86\",\n    \"opacity\": 0.6\n   },\n   \"encoding\": {\n    \"x\": {\n     \"field\": \"xl\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    },\n    \"x2\": {\n     \"field\": \"xh\"\n    },\n    \"y\": {\n     \"field\": \"yc\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    },\n    \"tooltip\": [\n     {\n      \"field\": \"market\",\n      \"title\": \"Market\"\n     },\n     {\n      \"field\": \"adm1\",\n      \"title\": \"State\"\n     },\n     {\n      \"field\": \"last\",\n      \"format\": \",.0f\",\n      \"title\": \"Last observed ₦/kg\"\n     },\n     {\n      \"field\": \"fc\",\n      \"format\": \",.0f\",\n      \"title\": \"Forecast ₦/kg\"\n     },\n     {\n      \"field\": \"lo80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% low\"\n     },\n     {\n      \"field\": \"hi80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% high\"\n     },\n     {\n      \"field\": \"budget\",\n      \"format\": \",.0f\",\n      \"title\": \"Plan for ₦/kg\"\n     },\n     {\n      \"field\": \"gbm\",\n      \"format\": \"+.0%\",\n      \"title\": \"Gradient boosting expects\"\n     }\n    ]\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"window\": [\n      {\n       \"op\": \"row_number\",\n       \"as\": \"i\"\n      }\n     ],\n     \"sort\": [\n      {\n       \"field\": \"budget\",\n       \"order\": \"descending\"\n      }\n     ]\n    },\n    {\n     \"joinaggregate\": [\n      {\n       \"op\": \"max\",\n       \"field\": \"budget\",\n       \"as\": \"bmax\"\n      },\n      {\n       \"op\": \"sum\",\n       \"field\": \"alert\",\n       \"as\": \"nalerts\"\n      },\n      {\n       \"op\": \"count\",\n       \"as\": \"nrows\"\n      }\n     ]\n    },\n    {\n     \"calculate\": \"62 + (datum.i - 1) * 50\",\n     \"as\": \"y\"\n    },\n    {\n     \"calculate\": \"datum.y + 22\",\n     \"as\": \"yc\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.lo80 / (datum.bmax * 1.04)\",\n     \"as\": \"xl\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.hi80 / (datum.bmax * 1.04)\",\n     \"as\": \"xh\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.fc / (datum.bmax * 1.04)\",\n     \"as\": \"xf\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.last / (datum.bmax * 1.04)\",\n     \"as\": \"xlast\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.budget / (datum.bmax * 1.04)\",\n     \"as\": \"xb\"\n    },\n    {\n     \"calculate\": \"datum.alert == 1 ? ''▲ '' + format(datum.gbm, ''+.0%'') : ''no alert''\",\n     \"as\": \"badge\"\n    },\n    {\n     \"calculate\": \"''₦'' + format(datum.budget, '',.0f'')\",\n     \"as\": \"btxt\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"tick\",\n    \"orient\": \"vertical\",\n    \"thickness\": 2,\n    \"size\": 12,\n    \"color\": \"#121210\"\n   },\n   \"encoding\": {\n    \"x\": {\n     \"field\": \"xlast\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    },\n    \"y\": {\n     \"field\": \"yc\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    },\n    \"tooltip\": [\n     {\n      \"field\": \"market\",\n      \"title\": \"Market\"\n     },\n     {\n      \"field\": \"adm1\",\n      \"title\": \"State\"\n     },\n     {\n      \"field\": \"last\",\n      \"format\": \",.0f\",\n      \"title\": \"Last observed ₦/kg\"\n     },\n     {\n      \"field\": \"fc\",\n      \"format\": \",.0f\",\n      \"title\": \"Forecast ₦/kg\"\n     },\n     {\n      \"field\": \"lo80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% low\"\n     },\n     {\n      \"field\": \"hi80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% high\"\n     },\n     {\n      \"field\": \"budget\",\n      \"format\": \",.0f\",\n      \"title\": \"Plan for ₦/kg\"\n     },\n     {\n      \"field\": \"gbm\",\n      \"format\": \"+.0%\",\n      \"title\": \"Gradient boosting expects\"\n     }\n    ]\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"window\": [\n      {\n       \"op\": \"row_number\",\n       \"as\": \"i\"\n      }\n     ],\n     \"sort\": [\n      {\n       \"field\": \"budget\",\n       \"order\": \"descending\"\n      }\n     ]\n    },\n    {\n     \"joinaggregate\": [\n      {\n       \"op\": \"max\",\n       \"field\": \"budget\",\n       \"as\": \"bmax\"\n      },\n      {\n       \"op\": \"sum\",\n       \"field\": \"alert\",\n       \"as\": \"nalerts\"\n      },\n      {\n       \"op\": \"count\",\n       \"as\": \"nrows\"\n      }\n     ]\n    },\n    {\n     \"calculate\": \"62 + (datum.i - 1) * 50\",\n     \"as\": \"y\"\n    },\n    {\n     \"calculate\": \"datum.y + 22\",\n     \"as\": \"yc\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.lo80 / (datum.bmax * 1.04)\",\n     \"as\": \"xl\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.hi80 / (datum.bmax * 1.04)\",\n     \"as\": \"xh\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.fc / (datum.bmax * 1.04)\",\n     \"as\": \"xf\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.last / (datum.bmax * 1.04)\",\n     \"as\": \"xlast\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.budget / (datum.bmax * 1.04)\",\n     \"as\": \"xb\"\n    },\n    {\n     \"calculate\": \"datum.alert == 1 ? ''▲ '' + format(datum.gbm, ''+.0%'') : ''no alert''\",\n     \"as\": \"badge\"\n    },\n    {\n     \"calculate\": \"''₦'' + format(datum.budget, '',.0f'')\",\n     \"as\": \"btxt\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"circle\",\n    \"size\": 40,\n    \"color\": \"#6E6E67\",\n    \"stroke\": \"#F8F7F3\",\n    \"strokeWidth\": 1.5,\n    \"opacity\": 1\n   },\n   \"encoding\": {\n    \"x\": {\n     \"field\": \"xf\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    },\n    \"y\": {\n     \"field\": \"yc\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    },\n    \"tooltip\": [\n     {\n      \"field\": \"market\",\n      \"title\": \"Market\"\n     },\n     {\n      \"field\": \"adm1\",\n      \"title\": \"State\"\n     },\n     {\n      \"field\": \"last\",\n      \"format\": \",.0f\",\n      \"title\": \"Last observed ₦/kg\"\n     },\n     {\n      \"field\": \"fc\",\n      \"format\": \",.0f\",\n      \"title\": \"Forecast ₦/kg\"\n     },\n     {\n      \"field\": \"lo80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% low\"\n     },\n     {\n      \"field\": \"hi80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% high\"\n     },\n     {\n      \"field\": \"budget\",\n      \"format\": \",.0f\",\n      \"title\": \"Plan for ₦/kg\"\n     },\n     {\n      \"field\": \"gbm\",\n      \"format\": \"+.0%\",\n      \"title\": \"Gradient boosting expects\"\n     }\n    ]\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"window\": [\n      {\n       \"op\": \"row_number\",\n       \"as\": \"i\"\n      }\n     ],\n     \"sort\": [\n      {\n       \"field\": \"budget\",\n       \"order\": \"descending\"\n      }\n     ]\n    },\n    {\n     \"joinaggregate\": [\n      {\n       \"op\": \"max\",\n       \"field\": \"budget\",\n       \"as\": \"bmax\"\n      },\n      {\n       \"op\": \"sum\",\n       \"field\": \"alert\",\n       \"as\": \"nalerts\"\n      },\n      {\n       \"op\": \"count\",\n       \"as\": \"nrows\"\n      }\n     ]\n    },\n    {\n     \"calculate\": \"62 + (datum.i - 1) * 50\",\n     \"as\": \"y\"\n    },\n    {\n     \"calculate\": \"datum.y + 22\",\n     \"as\": \"yc\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.lo80 / (datum.bmax * 1.04)\",\n     \"as\": \"xl\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.hi80 / (datum.bmax * 1.04)\",\n     \"as\": \"xh\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.fc / (datum.bmax * 1.04)\",\n     \"as\": \"xf\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.last / (datum.bmax * 1.04)\",\n     \"as\": \"xlast\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.budget / (datum.bmax * 1.04)\",\n     \"as\": \"xb\"\n    },\n    {\n     \"calculate\": \"datum.alert == 1 ? ''▲ '' + format(datum.gbm, ''+.0%'') : ''no alert''\",\n     \"as\": \"badge\"\n    },\n    {\n     \"calculate\": \"''₦'' + format(datum.budget, '',.0f'')\",\n     \"as\": \"btxt\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"tick\",\n    \"orient\": \"vertical\",\n    \"thickness\": 3,\n    \"size\": 14,\n    \"color\": \"#121210\"\n   },\n   \"encoding\": {\n    \"x\": {\n     \"field\": \"xb\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    },\n    \"y\": {\n     \"field\": \"yc\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    },\n    \"tooltip\": [\n     {\n      \"field\": \"market\",\n      \"title\": \"Market\"\n     },\n     {\n      \"field\": \"adm1\",\n      \"title\": \"State\"\n     },\n     {\n      \"field\": \"last\",\n      \"format\": \",.0f\",\n      \"title\": \"Last observed ₦/kg\"\n     },\n     {\n      \"field\": \"fc\",\n      \"format\": \",.0f\",\n      \"title\": \"Forecast ₦/kg\"\n     },\n     {\n      \"field\": \"lo80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% low\"\n     },\n     {\n      \"field\": \"hi80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% high\"\n     },\n     {\n      \"field\": \"budget\",\n      \"format\": \",.0f\",\n      \"title\": \"Plan for ₦/kg\"\n     },\n     {\n      \"field\": \"gbm\",\n      \"format\": \"+.0%\",\n      \"title\": \"Gradient boosting expects\"\n     }\n    ]\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"window\": [\n      {\n       \"op\": \"row_number\",\n       \"as\": \"i\"\n      }\n     ],\n     \"sort\": [\n      {\n       \"field\": \"budget\",\n       \"order\": \"descending\"\n      }\n     ]\n    },\n    {\n     \"joinaggregate\": [\n      {\n       \"op\": \"max\",\n       \"field\": \"budget\",\n       \"as\": \"bmax\"\n      },\n      {\n       \"op\": \"sum\",\n       \"field\": \"alert\",\n       \"as\": \"nalerts\"\n      },\n      {\n       \"op\": \"count\",\n       \"as\": \"nrows\"\n      }\n     ]\n    },\n    {\n     \"calculate\": \"62 + (datum.i - 1) * 50\",\n     \"as\": \"y\"\n    },\n    {\n     \"calculate\": \"datum.y + 22\",\n     \"as\": \"yc\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.lo80 / (datum.bmax * 1.04)\",\n     \"as\": \"xl\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.hi80 / (datum.bmax * 1.04)\",\n     \"as\": \"xh\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.fc / (datum.bmax * 1.04)\",\n     \"as\": \"xf\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.last / (datum.bmax * 1.04)\",\n     \"as\": \"xlast\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.budget / (datum.bmax * 1.04)\",\n     \"as\": \"xb\"\n    },\n    {\n     \"calculate\": \"datum.alert == 1 ? ''▲ '' + format(datum.gbm, ''+.0%'') : ''no alert''\",\n     \"as\": \"badge\"\n    },\n    {\n     \"calculate\": \"''₦'' + format(datum.budget, '',.0f'')\",\n     \"as\": \"btxt\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"text\",\n    \"align\": \"right\",\n    \"baseline\": \"middle\",\n    \"fontSize\": 12,\n    \"fontWeight\": 700,\n    \"color\": \"#121210\"\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 290\n    },\n    \"y\": {\n     \"field\": \"yc\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    },\n    \"text\": {\n     \"field\": \"btxt\"\n    },\n    \"tooltip\": [\n     {\n      \"field\": \"market\",\n      \"title\": \"Market\"\n     },\n     {\n      \"field\": \"adm1\",\n      \"title\": \"State\"\n     },\n     {\n      \"field\": \"last\",\n      \"format\": \",.0f\",\n      \"title\": \"Last observed ₦/kg\"\n     },\n     {\n      \"field\": \"fc\",\n      \"format\": \",.0f\",\n      \"title\": \"Forecast ₦/kg\"\n     },\n     {\n      \"field\": \"lo80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% low\"\n     },\n     {\n      \"field\": \"hi80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% high\"\n     },\n     {\n      \"field\": \"budget\",\n      \"format\": \",.0f\",\n      \"title\": \"Plan for ₦/kg\"\n     },\n     {\n      \"field\": \"gbm\",\n      \"format\": \"+.0%\",\n      \"title\": \"Gradient boosting expects\"\n     }\n    ]\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"window\": [\n      {\n       \"op\": \"row_number\",\n       \"as\": \"i\"\n      }\n     ],\n     \"sort\": [\n      {\n       \"field\": \"budget\",\n       \"order\": \"descending\"\n      }\n     ]\n    },\n    {\n     \"joinaggregate\": [\n      {\n       \"op\": \"max\",\n       \"field\": \"budget\",\n       \"as\": \"bmax\"\n      },\n      {\n       \"op\": \"sum\",\n       \"field\": \"alert\",\n       \"as\": \"nalerts\"\n      },\n      {\n       \"op\": \"count\",\n       \"as\": \"nrows\"\n      }\n     ]\n    },\n    {\n     \"calculate\": \"62 + (datum.i - 1) * 50\",\n     \"as\": \"y\"\n    },\n    {\n     \"calculate\": \"datum.y + 22\",\n     \"as\": \"yc\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.lo80 / (datum.bmax * 1.04)\",\n     \"as\": \"xl\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.hi80 / (datum.bmax * 1.04)\",\n     \"as\": \"xh\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.fc / (datum.bmax * 1.04)\",\n     \"as\": \"xf\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.last / (datum.bmax * 1.04)\",\n     \"as\": \"xlast\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.budget / (datum.bmax * 1.04)\",\n     \"as\": \"xb\"\n    },\n    {\n     \"calculate\": \"datum.alert == 1 ? ''▲ '' + format(datum.gbm, ''+.0%'') : ''no alert''\",\n     \"as\": \"badge\"\n    },\n    {\n     \"calculate\": \"''₦'' + format(datum.budget, '',.0f'')\",\n     \"as\": \"btxt\"\n    },\n    {\n     \"calculate\": \"datum.yc - 11\",\n     \"as\": \"by1\"\n    },\n    {\n     \"calculate\": \"datum.yc + 11\",\n     \"as\": \"by2\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"rect\",\n    \"cornerRadius\": 6\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 298\n    },\n    \"x2\": {\n     \"value\": 360\n    },\n    \"y\": {\n     \"field\": \"by1\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    },\n    \"y2\": {\n     \"field\": \"by2\"\n    },\n    \"color\": {\n     \"condition\": {\n      \"test\": \"datum.alert == 1\",\n      \"value\": \"#121210\"\n     },\n     \"value\": \"#D8D7D1\"\n    }\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"window\": [\n      {\n       \"op\": \"row_number\",\n       \"as\": \"i\"\n      }\n     ],\n     \"sort\": [\n      {\n       \"field\": \"budget\",\n       \"order\": \"descending\"\n      }\n     ]\n    },\n    {\n     \"joinaggregate\": [\n      {\n       \"op\": \"max\",\n       \"field\": \"budget\",\n       \"as\": \"bmax\"\n      },\n      {\n       \"op\": \"sum\",\n       \"field\": \"alert\",\n       \"as\": \"nalerts\"\n      },\n      {\n       \"op\": \"count\",\n       \"as\": \"nrows\"\n      }\n     ]\n    },\n    {\n     \"calculate\": \"62 + (datum.i - 1) * 50\",\n     \"as\": \"y\"\n    },\n    {\n     \"calculate\": \"datum.y + 22\",\n     \"as\": \"yc\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.lo80 / (datum.bmax * 1.04)\",\n     \"as\": \"xl\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.hi80 / (datum.bmax * 1.04)\",\n     \"as\": \"xh\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.fc / (datum.bmax * 1.04)\",\n     \"as\": \"xf\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.last / (datum.bmax * 1.04)\",\n     \"as\": \"xlast\"\n    },\n    {\n     \"calculate\": \"140 + 94 * datum.budget / (datum.bmax * 1.04)\",\n     \"as\": \"xb\"\n    },\n    {\n     \"calculate\": \"datum.alert == 1 ? ''▲ '' + format(datum.gbm, ''+.0%'') : ''no alert''\",\n     \"as\": \"badge\"\n    },\n    {\n     \"calculate\": \"''₦'' + format(datum.budget, '',.0f'')\",\n     \"as\": \"btxt\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"text\",\n    \"baseline\": \"middle\",\n    \"fontSize\": 10,\n    \"fontWeight\": 700\n   },\n   \"encoding\": {\n    \"x\": {\n     \"value\": 329\n    },\n    \"y\": {\n     \"field\": \"yc\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    },\n    \"text\": {\n     \"field\": \"badge\"\n    },\n    \"color\": {\n     \"condition\": {\n      \"test\": \"datum.alert == 1\",\n      \"value\": \"#F8F7F3\"\n     },\n     \"value\": \"#4F4F48\"\n    },\n    \"tooltip\": [\n     {\n      \"field\": \"market\",\n      \"title\": \"Market\"\n     },\n     {\n      \"field\": \"adm1\",\n      \"title\": \"State\"\n     },\n     {\n      \"field\": \"last\",\n      \"format\": \",.0f\",\n      \"title\": \"Last observed ₦/kg\"\n     },\n     {\n      \"field\": \"fc\",\n      \"format\": \",.0f\",\n      \"title\": \"Forecast ₦/kg\"\n     },\n     {\n      \"field\": \"lo80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% low\"\n     },\n     {\n      \"field\": \"hi80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% high\"\n     },\n     {\n      \"field\": \"budget\",\n      \"format\": \",.0f\",\n      \"title\": \"Plan for ₦/kg\"\n     },\n     {\n      \"field\": \"gbm\",\n      \"format\": \"+.0%\",\n      \"title\": \"Gradient boosting expects\"\n     }\n    ]\n   }\n  },\n  {\n   \"data\": {\n    \"values\": [\n     {\n      \"t\": \"│ last\",\n      \"x\": 14,\n      \"c\": \"#121210\"\n     },\n     {\n      \"t\": \"● forecast\",\n      \"x\": 58,\n      \"c\": \"#6E6E67\"\n     },\n     {\n      \"t\": \"━ 80% range\",\n      \"x\": 126,\n      \"c\": \"#8D8D86\"\n     },\n     {\n      \"t\": \"┃ plan for\",\n      \"x\": 206,\n      \"c\": \"#121210\"\n     },\n     {\n      \"t\": \"shared ₦ scale\",\n      \"x\": 284,\n      \"c\": \"#4F4F48\"\n     }\n    ]\n   },\n   \"mark\": {\n    \"type\": \"text\",\n    \"align\": \"left\",\n    \"baseline\": \"middle\",\n    \"fontSize\": 9.5\n   },\n   \"encoding\": {\n    \"x\": {\n     \"field\": \"x\",\n     \"type\": \"quantitative\",\n     \"scale\": null\n    },\n    \"y\": {\n     \"value\": 432\n    },\n    \"text\": {\n     \"field\": \"t\"\n    },\n    \"color\": {\n     \"field\": \"c\",\n     \"type\": \"nominal\",\n     \"scale\": null\n    }\n   }\n  }\n ]\n}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableHighlight": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "display": [
+        {
+          "properties": {
+            "scrollbarOpacity": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "scrollbarWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "fan_paper",
+  "position": {
+    "x": 108,
+    "y": 334,
+    "z": 5000,
+    "width": 404,
+    "height": 372,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Calendar"
+                    }
+                  },
+                  "Property": "Month"
+                }
+              },
+              "queryRef": "Calendar.Month",
+              "nativeQueryRef": "month",
+              "displayName": "month"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Observed price"
+                }
+              },
+              "queryRef": "_Measures.Observed price",
+              "nativeQueryRef": "obs",
+              "displayName": "obs"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Fan forecast"
+                }
+              },
+              "queryRef": "_Measures.Fan forecast",
+              "nativeQueryRef": "p50",
+              "displayName": "p50"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Fan low 80"
+                }
+              },
+              "queryRef": "_Measures.Fan low 80",
+              "nativeQueryRef": "lo80",
+              "displayName": "lo80"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Fan high 80"
+                }
+              },
+              "queryRef": "_Measures.Fan high 80",
+              "nativeQueryRef": "hi80",
+              "displayName": "hi80"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Fan low 95"
+                }
+              },
+              "queryRef": "_Measures.Fan low 95",
+              "nativeQueryRef": "lo95",
+              "displayName": "lo95"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Fan high 95"
+                }
+              },
+              "queryRef": "_Measures.Fan high 95",
+              "nativeQueryRef": "hi95",
+              "displayName": "hi95"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Fan budget"
+                }
+              },
+              "queryRef": "_Measures.Fan budget",
+              "nativeQueryRef": "budget",
+              "displayName": "budget"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Fan knot"
+                }
+              },
+              "queryRef": "_Measures.Fan knot",
+              "nativeQueryRef": "knot",
+              "displayName": "knot"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n \"$schema\": \"https://vega.github.io/schema/vega-lite/v5.json\",\n \"width\": \"container\",\n \"height\": \"container\",\n \"config\": {\n  \"font\": \"Segoe UI\",\n  \"background\": null,\n  \"view\": {\n   \"stroke\": null\n  },\n  \"padding\": 0,\n  \"axis\": {\n   \"labelColor\": \"#4F4F48\",\n   \"labelFontSize\": 10,\n   \"domain\": false,\n   \"ticks\": false,\n   \"gridColor\": \"#121210\",\n   \"gridOpacity\": 0.07,\n   \"labelPadding\": 6,\n   \"title\": null,\n   \"labelFont\": \"Segoe UI\"\n  },\n  \"title\": {\n   \"font\": \"Segoe UI\",\n   \"fontSize\": 14,\n   \"fontWeight\": 700,\n   \"color\": \"#121210\",\n   \"anchor\": \"start\",\n   \"subtitleFont\": \"Segoe UI\",\n   \"subtitleFontSize\": 11,\n   \"subtitleColor\": \"#4F4F48\",\n   \"offset\": 10,\n   \"subtitlePadding\": 3\n  },\n  \"text\": {\n   \"font\": \"Segoe UI\"\n  },\n  \"legend\": {\n   \"labelFont\": \"Segoe UI\"\n  }\n },\n \"data\": {\n  \"name\": \"dataset\"\n },\n \"padding\": {\n  \"left\": 18,\n  \"right\": 22,\n  \"top\": 16,\n  \"bottom\": 12\n },\n \"title\": {\n  \"text\": \"Price trend\",\n  \"subtitle\": [\n   \"Average price per kg. The shading shows the likely range ahead.\"\n  ]\n },\n \"transform\": [\n  {\n   \"calculate\": \"toDate(datum.month)\",\n   \"as\": \"m\"\n  },\n  {\n   \"filter\": \"datum.m >= datetime(2024, 0, 1)\"\n  }\n ],\n \"encoding\": {\n  \"x\": {\n   \"field\": \"m\",\n   \"type\": \"temporal\",\n   \"axis\": {\n    \"format\": \"%b %y\",\n    \"tickCount\": 6,\n    \"grid\": false\n   }\n  }\n },\n \"layer\": [\n  {\n   \"transform\": [\n    {\n     \"filter\": \"isValid(datum.obs)\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"area\",\n    \"interpolate\": \"monotone\",\n    \"opacity\": 1,\n    \"color\": {\n     \"gradient\": \"linear\",\n     \"x1\": 0,\n     \"y1\": 1,\n     \"x2\": 0,\n     \"y2\": 0,\n     \"stops\": [\n      {\n       \"offset\": 0,\n       \"color\": \"rgba(18,18,16,0)\"\n      },\n      {\n       \"offset\": 1,\n       \"color\": \"rgba(18,18,16,0.14)\"\n      }\n     ]\n    }\n   },\n   \"encoding\": {\n    \"y\": {\n     \"field\": \"obs\",\n     \"type\": \"quantitative\",\n     \"axis\": {\n      \"labelExpr\": \"''₦'' + format(datum.value, '',.0f'')\",\n      \"tickCount\": 4\n     }\n    }\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"filter\": \"isValid(datum.p50)\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"area\",\n    \"color\": \"#8D8D86\",\n    \"opacity\": 0.14,\n    \"interpolate\": \"monotone\"\n   },\n   \"encoding\": {\n    \"y\": {\n     \"field\": \"lo95\",\n     \"type\": \"quantitative\"\n    },\n    \"y2\": {\n     \"field\": \"hi95\"\n    }\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"filter\": \"isValid(datum.p50)\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"area\",\n    \"color\": \"#8D8D86\",\n    \"opacity\": 0.3,\n    \"interpolate\": \"monotone\"\n   },\n   \"encoding\": {\n    \"y\": {\n     \"field\": \"lo80\",\n     \"type\": \"quantitative\"\n    },\n    \"y2\": {\n     \"field\": \"hi80\"\n    }\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"calculate\": \"datum.obs\",\n     \"as\": \"Actual\"\n    },\n    {\n     \"calculate\": \"datum.p50\",\n     \"as\": \"Forecast\"\n    },\n    {\n     \"calculate\": \"datum.budget\",\n     \"as\": \"Plan for\"\n    },\n    {\n     \"fold\": [\n      \"Actual\",\n      \"Forecast\",\n      \"Plan for\"\n     ],\n     \"as\": [\n      \"series\",\n      \"v\"\n     ]\n    },\n    {\n     \"filter\": \"isValid(datum.v)\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"line\",\n    \"strokeWidth\": 2.5,\n    \"interpolate\": \"monotone\"\n   },\n   \"encoding\": {\n    \"y\": {\n     \"field\": \"v\",\n     \"type\": \"quantitative\"\n    },\n    \"color\": {\n     \"field\": \"series\",\n     \"type\": \"nominal\",\n     \"scale\": {\n      \"domain\": [\n       \"Actual\",\n       \"Forecast\",\n       \"Plan for\"\n      ],\n      \"range\": [\n       \"#121210\",\n       \"#6E6E67\",\n       \"#121210\"\n      ]\n     },\n     \"legend\": {\n      \"orient\": \"top\",\n      \"direction\": \"horizontal\",\n      \"title\": null,\n      \"symbolType\": \"stroke\",\n      \"symbolStrokeWidth\": 3,\n      \"labelColor\": \"#4F4F48\",\n      \"labelFontSize\": 10.5,\n      \"offset\": 4\n     }\n    },\n    \"strokeDash\": {\n     \"field\": \"series\",\n     \"type\": \"nominal\",\n     \"scale\": {\n      \"domain\": [\n       \"Actual\",\n       \"Forecast\",\n       \"Plan for\"\n      ],\n      \"range\": [\n       [\n        1,\n        0\n       ],\n       [\n        1,\n        0\n       ],\n       [\n        6,\n        4\n       ]\n      ]\n     }\n    },\n    \"tooltip\": [\n     {\n      \"field\": \"m\",\n      \"type\": \"temporal\",\n      \"format\": \"%b %Y\",\n      \"title\": \"Month\"\n     },\n     {\n      \"field\": \"series\",\n      \"title\": \"Series\"\n     },\n     {\n      \"field\": \"v\",\n      \"format\": \",.0f\",\n      \"title\": \"₦ per kg\"\n     }\n    ]\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"filter\": \"datum.knot == 1 && isValid(datum.p50)\"\n    },\n    {\n     \"fold\": [\n      \"p50\",\n      \"budget\"\n     ],\n     \"as\": [\n      \"s\",\n      \"v\"\n     ]\n    }\n   ],\n   \"mark\": {\n    \"type\": \"circle\",\n    \"size\": 70,\n    \"stroke\": \"#F8F7F3\",\n    \"strokeWidth\": 2.5,\n    \"opacity\": 1\n   },\n   \"encoding\": {\n    \"y\": {\n     \"field\": \"v\",\n     \"type\": \"quantitative\"\n    },\n    \"color\": {\n     \"condition\": {\n      \"test\": \"datum.s == ''budget''\",\n      \"value\": \"#121210\"\n     },\n     \"value\": \"#6E6E67\"\n    },\n    \"tooltip\": [\n     {\n      \"field\": \"m\",\n      \"type\": \"temporal\",\n      \"format\": \"%b %Y\",\n      \"title\": \"Forecast for\"\n     },\n     {\n      \"field\": \"p50\",\n      \"format\": \",.0f\",\n      \"title\": \"Forecast ₦/kg\"\n     },\n     {\n      \"field\": \"lo80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% low\"\n     },\n     {\n      \"field\": \"hi80\",\n      \"format\": \",.0f\",\n      \"title\": \"80% high\"\n     },\n     {\n      \"field\": \"budget\",\n      \"format\": \",.0f\",\n      \"title\": \"Plan for ₦/kg\"\n     }\n    ]\n   }\n  },\n  {\n   \"transform\": [\n    {\n     \"filter\": \"isValid(datum.p50)\"\n    },\n    {\n     \"joinaggregate\": [\n      {\n       \"op\": \"max\",\n       \"field\": \"m\",\n       \"as\": \"mx\"\n      }\n     ]\n    },\n    {\n     \"filter\": \"datum.m == datum.mx\"\n    },\n    {\n     \"fold\": [\n      \"p50\",\n      \"budget\"\n     ],\n     \"as\": [\n      \"s\",\n      \"v\"\n     ]\n    },\n    {\n     \"calculate\": \"''₦'' + format(datum.v, '',.0f'')\",\n     \"as\": \"lab\"\n    }\n   ],\n   \"mark\": {\n    \"type\": \"text\",\n    \"align\": \"left\",\n    \"dx\": 9,\n    \"fontSize\": 12,\n    \"fontWeight\": 700\n   },\n   \"encoding\": {\n    \"y\": {\n     \"field\": \"v\",\n     \"type\": \"quantitative\"\n    },\n    \"text\": {\n     \"field\": \"lab\"\n    },\n    \"color\": {\n     \"condition\": {\n      \"test\": \"datum.s == ''budget''\",\n      \"value\": \"#121210\"\n     },\n     \"value\": \"#6E6E67\"\n    }\n   }\n  }\n ]\n}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableHighlight": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "display": [
+        {
+          "properties": {
+            "scrollbarOpacity": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "scrollbarWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,44 @@
+table Commodity
+
+	column commodity
+		dataType: string
+		summarizeBy: none
+		sourceColumn: commodity
+
+	column Food
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Food
+		sortByColumn: food_order
+
+	column food_order
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: food_order
+
+	column source
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source
+
+	column unit_kg
+		dataType: double
+		summarizeBy: none
+		sourceColumn: unit_kg
+
+	partition Commodity = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(CsvBaseUrl & "dim_commodity.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.TransformColumns(Promoted, {}, each if _ = "" then null else _),
+				    Kept = Table.SelectColumns(Blanks, {"commodity", "source", "unit_kg"}),
+				    Typed = Table.TransformColumnTypes(Kept, {{"commodity", type text}, {"source", type text}, {"unit_kg", type number}}, "en-US"),
+				    S0 = Table.AddColumn(Typed, "Food", each Text.Proper([commodity]), type text),
+				    S1 = Table.AddColumn(S0, "food_order", each List.PositionOf({"rice", "maize", "beans", "garri", "yam"}, [commodity]) + 1, Int64.Type)
+				in
+				    S1
+
+	annotation PBI_ResultType = Table

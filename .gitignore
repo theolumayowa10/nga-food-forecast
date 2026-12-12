@@ -6,3 +6,6 @@ reports/.step4_cache.pkl
 # Raw data is not committed by default: see data/README.md
 data/raw/*
 !data/raw/.gitkeep
+# Power BI Desktop local files
+powerbi/dashboard/**/.pbi/localSettings.json
+powerbi/dashboard/**/.pbi/cache.abf

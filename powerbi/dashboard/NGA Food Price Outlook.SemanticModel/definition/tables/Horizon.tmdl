@@ -1,0 +1,27 @@
+table Horizon
+
+	column horizon_months
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: horizon_months
+
+	column Horizon
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Horizon
+		sortByColumn: horizon_months
+
+	column Target
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Target
+
+	partition Horizon = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [horizon_months = Int64.Type, Horizon = text, Target = text], {{1, "1 month", "Dec 2026"}, {3, "3 months", "Feb 2027"}, {6, "6 months", "May 2027"}})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table

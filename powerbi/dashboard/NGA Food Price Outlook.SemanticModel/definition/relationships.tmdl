@@ -1,0 +1,51 @@
+relationship r00_Forecast_Commodity
+	fromColumn: Forecast.commodity
+	toColumn: Commodity.commodity
+
+relationship r01_Forecast_Market
+	fromColumn: Forecast.market
+	toColumn: Market.market
+
+relationship r02_Forecast_Horizon
+	fromColumn: Forecast.horizon_months
+	toColumn: Horizon.horizon_months
+
+relationship r03_Forecast_Calendar
+	fromColumn: Forecast.target_date
+	toColumn: Calendar.Month
+
+relationship r04_Prices_Commodity
+	fromColumn: Prices.commodity
+	toColumn: Commodity.commodity
+
+relationship r05_Prices_Market
+	fromColumn: Prices.market
+	toColumn: Market.market
+
+relationship r06_Prices_Calendar
+	fromColumn: Prices.month_date
+	toColumn: Calendar.Month
+
+relationship r07_Backtest_Commodity
+	fromColumn: Backtest.commodity
+	toColumn: Commodity.commodity
+
+relationship r08_Backtest_Market
+	fromColumn: Backtest.market
+	toColumn: Market.market
+
+relationship r09_Backtest_Horizon
+	fromColumn: Backtest.horizon_months
+	toColumn: Horizon.horizon_months
+
+relationship r10_Metrics_Commodity
+	fromColumn: Metrics.commodity
+	toColumn: Commodity.commodity
+
+relationship r11_Metrics_Market
+	fromColumn: Metrics.market
+	toColumn: Market.market
+
+relationship r12_Metrics_Horizon
+	fromColumn: Metrics.horizon_months
+	toColumn: Horizon.horizon_months

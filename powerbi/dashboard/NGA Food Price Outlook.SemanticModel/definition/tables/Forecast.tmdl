@@ -1,0 +1,139 @@
+table Forecast
+
+	column commodity
+		dataType: string
+		summarizeBy: none
+		sourceColumn: commodity
+
+	column market
+		dataType: string
+		summarizeBy: none
+		sourceColumn: market
+
+	column level
+		dataType: string
+		summarizeBy: none
+		sourceColumn: level
+
+	column origin_month
+		dataType: string
+		summarizeBy: none
+		sourceColumn: origin_month
+
+	column target_month
+		dataType: string
+		summarizeBy: none
+		sourceColumn: target_month
+
+	column status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column recommended_model
+		dataType: string
+		summarizeBy: none
+		sourceColumn: recommended_model
+
+	column budget_bound_rule
+		dataType: string
+		summarizeBy: none
+		sourceColumn: budget_bound_rule
+
+	column rule_model
+		dataType: string
+		summarizeBy: none
+		sourceColumn: rule_model
+
+	column horizon_months
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: horizon_months
+
+	column shock_signal_on
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: shock_signal_on
+
+	column gbm_rise_alert
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: gbm_rise_alert
+
+	column last_observed_price_per_kg
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: last_observed_price_per_kg
+
+	column forecast_recommended_per_kg
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: forecast_recommended_per_kg
+
+	column recommended_p10_per_kg
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: recommended_p10_per_kg
+
+	column recommended_p90_per_kg
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: recommended_p90_per_kg
+
+	column recommended_p025_per_kg
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: recommended_p025_per_kg
+
+	column recommended_p975_per_kg
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: recommended_p975_per_kg
+
+	column budget_bound_per_kg
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: budget_bound_per_kg
+
+	column gbm_expected_change_pct
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: gbm_expected_change_pct
+
+	column origin_date
+		dataType: dateTime
+		formatString: mmm yyyy
+		summarizeBy: none
+		sourceColumn: origin_date
+
+	column target_date
+		dataType: dateTime
+		formatString: mmm yyyy
+		summarizeBy: none
+		sourceColumn: target_date
+
+	partition Forecast = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(CsvBaseUrl & "fact_forecast_latest.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.TransformColumns(Promoted, {}, each if _ = "" then null else _),
+				    Kept = Table.SelectColumns(Blanks, {"commodity", "market", "level", "origin_month", "target_month", "status", "recommended_model", "budget_bound_rule", "horizon_months", "shock_signal_on", "gbm_rise_alert", "last_observed_price_per_kg", "forecast_recommended_per_kg", "recommended_p10_per_kg", "recommended_p90_per_kg", "recommended_p025_per_kg", "recommended_p975_per_kg", "budget_bound_per_kg", "gbm_expected_change_pct"}),
+				    Typed = Table.TransformColumnTypes(Kept, {{"commodity", type text}, {"market", type text}, {"level", type text}, {"origin_month", type text}, {"target_month", type text}, {"status", type text}, {"recommended_model", type text}, {"budget_bound_rule", type text}, {"horizon_months", Int64.Type}, {"last_observed_price_per_kg", type number}, {"forecast_recommended_per_kg", type number}, {"recommended_p10_per_kg", type number}, {"recommended_p90_per_kg", type number}, {"recommended_p025_per_kg", type number}, {"recommended_p975_per_kg", type number}, {"budget_bound_per_kg", type number}, {"gbm_expected_change_pct", type number}}, "en-US"),
+				    S0 = Table.TransformColumns(Typed, {{"shock_signal_on", each if _ = "True" then 1 else if _ = "False" then 0 else null, Int64.Type}, {"gbm_rise_alert", each if _ = "True" then 1 else if _ = "False" then 0 else null, Int64.Type}, {"recommended_model", each if _ = "Benchmark (naive / naive + seasonal)" then "Benchmark" else if _ = "Switch (GBM if shock signal on)" then "Switch rule" else if _ = "Combination (average)" then "Combination" else _, type text}}),
+				    S1 = Table.AddColumn(S0, "rule_model", each if [recommended_model] = null then null else if [recommended_model] = "Benchmark" then (if [horizon_months] = 1 then "Naive" else "Naive + seasonal") else [recommended_model], type text),
+				    S2 = Table.AddColumn(S1, "origin_date", each Date.FromText([origin_month] & "-01"), type date),
+				    S3 = Table.AddColumn(S2, "target_date", each Date.FromText([target_month] & "-01"), type date)
+				in
+				    S3
+
+	annotation PBI_ResultType = Table

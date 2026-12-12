@@ -1,0 +1,45 @@
+table Prices
+
+	column market
+		dataType: string
+		summarizeBy: none
+		sourceColumn: market
+
+	column commodity
+		dataType: string
+		summarizeBy: none
+		sourceColumn: commodity
+
+	column month
+		dataType: string
+		summarizeBy: none
+		sourceColumn: month
+
+	column observed_price_per_kg
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: observed_price_per_kg
+
+	column month_date
+		dataType: dateTime
+		formatString: mmm yyyy
+		summarizeBy: none
+		sourceColumn: month_date
+
+	partition Prices = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(CsvBaseUrl & "fact_prices_history.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.TransformColumns(Promoted, {}, each if _ = "" then null else _),
+				    Kept = Table.SelectColumns(Blanks, {"market", "commodity", "month", "is_observed", "observed_price_per_kg"}),
+				    Typed = Table.TransformColumnTypes(Kept, {{"market", type text}, {"commodity", type text}, {"month", type text}, {"is_observed", type text}, {"observed_price_per_kg", type number}}, "en-US"),
+				    S0 = Table.SelectRows(Typed, each [is_observed] = "True" and [month] >= "2022-01"),
+				    S1 = Table.RemoveColumns(S0, {"is_observed"}),
+				    S2 = Table.AddColumn(S1, "month_date", each Date.FromText([month] & "-01"), type date)
+				in
+				    S2
+
+	annotation PBI_ResultType = Table
