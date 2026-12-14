@@ -1,10 +1,16 @@
 # Forecasting Nigerian food prices by market: an honest backtest
 
-Monthly price forecasts 1, 3 and 6 months ahead for rice, maize, beans, garri and yam across Nigerian markets, built on the World Bank's Real-Time Food Prices data. The project is designed to answer the questions a food-security analyst or buyer actually has: *how much will prices move, how sure are we, when should I worry, and how much should I budget?*
+Monthly price forecasts 1, 3 and 6 months ahead for rice, maize, beans, garri and yam across Nigerian markets, built on the World Bank's Real-Time Food Prices data. It answers what a food buyer or analyst needs to know: *how much will prices move, how sure are we, when should I worry, and how much should I budget?*
 
-**Main findings, in one paragraph.** Simple forecasts are hard to beat. At 3 to 6 months ahead, gradient boosting improves maize and garri forecasts by 5-16%, and is the only method that warns of large price rises in advance (it catches 1 in 5 at 3-6 months, and 6 in 10 of its alerts are right). Elsewhere it ties the baselines, and after correcting for multiple tests only one improvement is statistically significant. SARIMA is worse than a naive forecast almost everywhere. Prediction ranges are well calibrated in calm markets but under-cover at turning points (nominal 80% ranges held 74% of outcomes over 2021-26). Using the World Bank's own modelled estimates as inputs would have made the models look 67-92% better than they are: that is leakage, and it is the most important lesson in the project.
+## Main findings
 
-![Models vs baseline](reports/figures/fig6_models_vs_baseline.png)
+- **Simple forecasts are hard to beat.** At 3 to 6 months ahead, gradient boosting improves maize and garri forecasts by 5-16%. Elsewhere it ties the simple benchmarks, and only one improvement is statistically significant after correcting for multiple tests.
+- **It gives some early warning of large price rises**, and is the only method that does. At 3 to 6 months it catches 1 in 5, and 6 in 10 of its alerts are right.
+- **Data leakage would have flattered the models.** Using the World Bank's own modelled estimates as inputs makes them look 67-92% better than they are, so only observed prices are used.
+
+![Power BI dashboard: yam, 6-month outlook](powerbi/dashboard_screenshot.png)
+
+*The dashboard above shows one selection (yam, 6 months), so its alert figures differ from the pooled ones in the findings.*
 
 ## Contents
 - [Data and the leakage problem](#data-and-the-leakage-problem)
@@ -52,6 +58,10 @@ Design choices a reviewer should check:
 - **Leakage tests** (`tests/`): rewriting the future must not change any feature, seasonal factor or training history at an origin.
 
 ## Results
+SARIMA is worse than a naive forecast almost everywhere. Prediction ranges are well calibrated in calm markets but under-cover at turning points (nominal 80% ranges held 74% of outcomes over 2021-26).
+
+![Models vs baseline](reports/figures/fig6_models_vs_baseline.png)
+
 **Accuracy** (MASE, % vs best simple baseline; negative = better; full tables in `reports/step5_*`):
 
 | Series | 1 month | 3 months | 6 months |
@@ -106,8 +116,6 @@ bash run_all.sh        # about 10 minutes on 4 cores; ends by running the leakag
 Every number in the docs comes from `reports/*.csv` produced by this pipeline.
 
 ## Power BI
-![Power BI dashboard: yam, 6-month outlook](powerbi/dashboard_screenshot.png)
-
 A Power BI report built on the same results: one page, plus the same page in a grayscale "Paper Quiet" theme (sidebar buttons switch between them). Pick a food and a horizon (1, 3 or 6 months) to see:
 - the headline: how many markets have a rise alert, and the figure to budget on;
 - the price path with the forecast and its 80% and 95% ranges;
